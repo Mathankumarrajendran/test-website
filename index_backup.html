@@ -1,0 +1,2145 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innoverse 360 | AI-Powered Supply Chain, Smart Factory & ERP Platform</title>
+<meta name="description" content="Innoverse 360 transforms enterprise operations with AI-powered supply chain management, digital twin technology, smart factory automation, and Industry 4.0 ERP solutions. From logistics to autonomous manufacturing.">
+<meta name="keywords" content="AI supply chain management, smart factory automation, Industry 4.0, digital twin manufacturing, ERP implementation, warehouse automation, AGV AMR logistics, predictive maintenance, Microsoft Dynamics 365, SAP, digital transformation, Innoverse 360">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.innoverse.in/">
+<meta property="og:title" content="Innoverse 360 | AI Supply Chain & Smart Factory Platform">
+<meta property="og:description" content="Transform your supply chain and manufacturing with Innoverse 360's AI-powered platform. Real-time visibility, digital twins, autonomous robots, and predictive analytics for Fortune 500 enterprises.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.innoverse.in/">
+<meta property="og:image" content="https://www.innoverse.in/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Innoverse 360 | AI Supply Chain & Smart Factory Platform">
+<meta name="twitter:description" content="From the first mile to the autonomous factory floor. One AI platform. Total enterprise intelligence.">
+
+<!-- Schema: Organization -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Innoverse 360",
+  "url":"https://www.innoverse.in",
+  "description":"Global ERP, AI Supply Chain, and Smart Factory solutions provider. Microsoft Dynamics 365, SAP, ERPNext, Odoo, Digital Twin, Industry 4.0.",
+  "areaServed":"Worldwide",
+  "serviceType":["AI Supply Chain Management","Smart Factory Automation","ERP Implementation","Digital Twin","Warehouse Management","Predictive Analytics","Industry 4.0 Consulting"],
+  "address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},
+  "sameAs":["https://www.linkedin.com/company/innoverse360"]
+}
+</script>
+
+<!-- Schema: FAQPage (AEO) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"What is AI-powered supply chain management?","acceptedAnswer":{"@type":"Answer","text":"AI-powered supply chain management uses machine learning and real-time data to automate decision-making across logistics, inventory, and fulfillment. It enables predictive ETA calculation, dynamic route optimization, anomaly detection, and demand forecasting â€” reducing costs by 15-40% and improving on-time delivery above 99%."}},
+    {"@type":"Question","name":"How does Innoverse 360 improve warehouse operations?","acceptedAnswer":{"@type":"Answer","text":"Innoverse 360 integrates AGVs (Automated Guided Vehicles), AMRs (Autonomous Mobile Robots), barcode vision scanning, and AI-powered WMS to achieve 99.7% inventory accuracy, 3x faster picking speeds, and real-time digital twin visibility of all warehouse operations."}},
+    {"@type":"Question","name":"What is a Digital Twin in manufacturing?","acceptedAnswer":{"@type":"Answer","text":"A Digital Twin is a real-time virtual replica of a physical factory, machine, or supply chain. Innoverse 360 uses digital twin technology to simulate production scenarios, predict equipment failures before they occur, optimize energy consumption, and mirror live factory conditions for remote monitoring and AI decision-support."}},
+    {"@type":"Question","name":"How do AGVs and AMRs optimize logistics?","acceptedAnswer":{"@type":"Answer","text":"AGVs (Automated Guided Vehicles) follow fixed paths for heavy load transport while AMRs (Autonomous Mobile Robots) navigate dynamically using AI and LiDAR. Together they eliminate manual handling errors, operate 24/7 without fatigue, and can be redeployed instantly via software â€” reducing labor costs by up to 60% in warehouse operations."}},
+    {"@type":"Question","name":"What are the benefits of predictive maintenance in Industry 4.0?","acceptedAnswer":{"@type":"Answer","text":"Predictive maintenance uses IoT sensor data, vibration analysis, thermal imaging, and AI algorithms to detect equipment anomalies before failure. Innoverse 360's predictive maintenance platform reduces unplanned downtime by up to 45%, extends machine life by 20%, and cuts maintenance costs by 25% compared to traditional time-based maintenance."}},
+    {"@type":"Question","name":"How does Industry 4.0 transform factory operations?","acceptedAnswer":{"@type":"Answer","text":"Industry 4.0 connects every machine, robot, sensor, and system through the Industrial IoT, enabling real-time production visibility, AI-driven quality control, autonomous material handling, and digital twin simulation. Innoverse 360 implements full Industry 4.0 transformations covering MES, SCADA, ERP integration, and AI analytics â€” typically achieving 30-50% OEE improvement within 12 months."}}
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+<!-- CDN Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+<style>
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   DESIGN SYSTEM â€” INNOVERSE 360
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+:root{
+  --bg:#040404;
+  --primary:#00C8FF;
+  --secondary:#4B7BFF;
+  --accent:#7E5CFF;
+  --glass:rgba(255,255,255,.06);
+  --glass-b:rgba(255,255,255,.1);
+  --glow:rgba(0,200,255,.45);
+  --text:#fff;
+  --muted:rgba(255,255,255,.55);
+  --dim:rgba(255,255,255,.3);
+  --green:#22c55e;
+  --amber:#f59e0b;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
+  cursor:none;
+  line-height:1.6;
+}
+h1,h2,h3,h4,h5{font-family:'Syne',sans-serif;line-height:1.1}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font-family:'DM Sans',sans-serif}
+
+/* â•â•â• LOADING SCREEN â•â•â• */
+#loader{
+  position:fixed;inset:0;z-index:9999;
+  background:#000;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;
+  transition:opacity .9s ease,visibility .9s ease;
+}
+#loader.gone{opacity:0;visibility:hidden;pointer-events:none}
+.ld-logo{
+  font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;
+  letter-spacing:-.04em;color:#fff;
+  display:flex;align-items:center;gap:12px;
+}
+.ld-logo-box{
+  width:40px;height:40px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:flex;align-items:center;justify-content:center;
+  font-size:.75rem;font-weight:800;color:#fff;
+}
+.ld-logo span{color:var(--primary)}
+.ld-bar-wrap{
+  width:240px;height:2px;border-radius:2px;
+  background:rgba(255,255,255,.08);overflow:hidden;
+}
+.ld-bar{
+  height:100%;width:0%;border-radius:2px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  transition:width .08s linear;
+}
+.ld-status{
+  font-size:.7rem;color:rgba(255,255,255,.35);
+  letter-spacing:.12em;text-transform:uppercase;
+  display:flex;gap:.5rem;
+}
+.ld-pct{color:var(--primary)}
+
+/* â•â•â• CURSOR â•â•â• */
+#cg{
+  position:fixed;width:500px;height:500px;border-radius:50%;
+  pointer-events:none;z-index:9990;
+  background:radial-gradient(circle,rgba(0,200,255,.07) 0%,transparent 70%);
+  transform:translate(-50%,-50%);
+  transition:opacity .3s;
+}
+#cd{
+  position:fixed;width:7px;height:7px;border-radius:50%;
+  background:var(--primary);pointer-events:none;z-index:9991;
+  transform:translate(-50%,-50%);
+  box-shadow:0 0 12px var(--primary),0 0 24px rgba(0,200,255,.4);
+  transition:transform .15s,width .2s,height .2s;
+}
+body.btn-hover #cd{width:40px;height:40px;background:rgba(0,200,255,.2);box-shadow:0 0 30px rgba(0,200,255,.5)}
+
+/* â•â•â• PROGRESS BAR â•â•â• */
+#pb{
+  position:fixed;top:0;left:0;height:2px;z-index:1001;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  width:0%;transition:width .05s linear;
+}
+
+/* â•â•â• NAVIGATION â•â•â• */
+#nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:0 5%;height:72px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:background .4s,backdrop-filter .4s,border-color .4s;
+  border-bottom:1px solid transparent;
+}
+#nav.scrolled{
+  background:rgba(4,4,4,.88);
+  backdrop-filter:blur(28px) saturate(1.5);
+  border-bottom-color:rgba(255,255,255,.06);
+}
+.nav-logo{
+  display:flex;align-items:center;gap:10px;
+  font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;
+  letter-spacing:-.04em;color:#fff;
+}
+.nav-logo-box{
+  width:36px;height:36px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:flex;align-items:center;justify-content:center;
+  font-size:.65rem;font-weight:800;color:#fff;flex-shrink:0;
+}
+.nav-logo span{color:var(--primary)}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{
+  font-size:.82rem;font-weight:500;
+  color:rgba(255,255,255,.6);transition:color .2s;
+}
+.nav-links a:hover{color:#fff}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:#fff;padding:9px 24px;border-radius:50px;
+  font-size:.82rem;font-weight:600;font-family:'Syne',sans-serif;
+  transition:all .3s;
+  box-shadow:0 0 24px rgba(0,200,255,.2);
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 0 40px rgba(0,200,255,.4)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:5px}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+.mob-menu{
+  display:none;position:fixed;top:72px;left:0;right:0;
+  background:rgba(4,4,4,.97);backdrop-filter:blur(28px);
+  z-index:999;padding:1.5rem 5%;border-bottom:1px solid rgba(255,255,255,.06);
+}
+.mob-menu.open{display:flex;flex-direction:column;gap:1rem}
+.mob-menu a{
+  color:rgba(255,255,255,.7);font-size:1rem;font-weight:500;
+  padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+/* â•â•â• HERO â•â•â• */
+#hero{
+  height:100vh;position:relative;
+  display:flex;align-items:center;overflow:hidden;
+}
+#hero-canvas{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .05s linear;
+  transform-origin:center;
+  will-change:transform;
+}
+.hero-ov{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(135deg,rgba(4,4,4,.9) 0%,rgba(4,4,4,.65) 50%,rgba(0,20,50,.4) 100%);
+}
+.hero-aurora{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 60% at 85% 15%,rgba(0,200,255,.1) 0%,transparent 70%),
+    radial-gradient(ellipse 60% 50% at 15% 85%,rgba(126,92,255,.1) 0%,transparent 70%),
+    radial-gradient(ellipse 40% 30% at 50% 50%,rgba(75,123,255,.05) 0%,transparent 70%);
+}
+.hero-noise{
+  position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.03;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:200px 200px;
+}
+.hero-content{
+  position:relative;z-index:3;
+  max-width:1280px;margin:0 auto;padding:0 5%;width:100%;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(0,200,255,.1);border:1px solid rgba(0,200,255,.25);
+  color:var(--primary);font-size:.68rem;font-weight:600;
+  padding:6px 16px;border-radius:50px;
+  text-transform:uppercase;letter-spacing:.12em;
+  margin-bottom:1.5rem;opacity:0;transform:translateY(20px);
+}
+.badge-dot{
+  width:6px;height:6px;border-radius:50%;
+  background:var(--primary);animation:blink 2s infinite;
+}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.hero-h1{
+  font-size:clamp(2.8rem,5.5vw,5.2rem);font-weight:800;
+  letter-spacing:-.05em;line-height:1.02;
+  color:#fff;margin-bottom:1.5rem;max-width:720px;
+  opacity:0;transform:translateY(40px);
+}
+.hero-h1 .grad{
+  background:linear-gradient(130deg,var(--primary) 0%,var(--secondary) 50%,var(--accent) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero-sub{
+  font-size:1.05rem;color:var(--muted);line-height:1.75;
+  max-width:500px;margin-bottom:2.5rem;font-weight:300;
+  opacity:0;transform:translateY(30px);
+}
+.hero-btns{
+  display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem;
+  opacity:0;transform:translateY(20px);
+}
+.btn-p{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:#fff;padding:14px 32px;border-radius:50px;
+  font-size:.9rem;font-weight:600;font-family:'Syne',sans-serif;
+  border:none;cursor:none;
+  transition:all .3s;box-shadow:0 0 30px rgba(0,200,255,.25);
+}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 0 50px rgba(0,200,255,.5)}
+.btn-g{
+  display:inline-flex;align-items:center;gap:10px;
+  border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.8);
+  padding:14px 32px;border-radius:50px;
+  font-size:.9rem;font-weight:500;cursor:none;
+  transition:all .3s;background:rgba(255,255,255,.04);
+}
+.btn-g:hover{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.08)}
+.hero-chips{
+  display:flex;gap:12px;flex-wrap:wrap;
+  opacity:0;transform:translateY(15px);
+}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  padding:6px 14px;border-radius:50px;
+  font-size:.72rem;font-weight:500;color:var(--muted);
+}
+.chip-dot{width:5px;height:5px;border-radius:50%;background:var(--primary)}
+.scroll-ind{
+  position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);
+  z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:rgba(255,255,255,.25);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;
+}
+.scroll-mouse{
+  width:22px;height:34px;border:1.5px solid rgba(255,255,255,.2);
+  border-radius:11px;display:flex;justify-content:center;padding-top:7px;
+}
+.scroll-wheel{
+  width:4px;height:4px;border-radius:50%;background:var(--primary);
+  animation:wheel 2s infinite;
+}
+@keyframes wheel{0%{opacity:1;transform:translateY(0)}80%{opacity:0;transform:translateY(12px)}100%{opacity:0}}
+
+/* â•â•â• SECTION COMMONS â•â•â• */
+.s-wrap{max-width:1280px;margin:0 auto;padding:120px 5%}
+.s-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  color:var(--primary);font-size:.68rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.14em;margin-bottom:1rem;
+}
+.s-tag::before{content:'';width:28px;height:1px;background:var(--primary)}
+.s-h2{
+  font-size:clamp(2rem,3.5vw,3.2rem);font-weight:800;
+  letter-spacing:-.04em;margin-bottom:1.2rem;
+}
+.s-h2 .grad{
+  background:linear-gradient(130deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.s-sub{font-size:.95rem;color:var(--muted);line-height:1.75;max-width:500px}
+.fade-up{opacity:0;transform:translateY(50px)}
+.fade-in{opacity:0}
+
+/* â•â•â• DIGITAL VISIBILITY â•â•â• */
+#dv{background:rgba(255,255,255,.01);border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04)}
+.dv-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.dv-img{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/11}
+.dv-img img{width:100%;height:100%;object-fit:cover}
+.dv-img::after{
+  content:'';position:absolute;inset:0;border-radius:20px;
+  border:1px solid rgba(255,255,255,.1);pointer-events:none;
+}
+.dv-glow{
+  position:absolute;bottom:-50px;right:-50px;
+  width:250px;height:250px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(0,200,255,.25) 0%,transparent 70%);
+}
+.dv-glow-b{
+  position:absolute;top:-30px;left:-30px;
+  width:180px;height:180px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(126,92,255,.2) 0%,transparent 70%);
+}
+.floating-badge{
+  position:absolute;background:rgba(4,4,4,.85);
+  border:1px solid rgba(0,200,255,.25);border-radius:10px;
+  padding:10px 14px;backdrop-filter:blur(20px);
+  animation:float 4s ease-in-out infinite;
+}
+.floating-badge.top-r{top:20px;right:20px;animation-delay:.5s}
+.floating-badge.bot-l{bottom:20px;left:20px;animation-delay:1.5s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fb-label{font-size:.58rem;color:var(--primary);text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+.fb-val{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:800;color:#fff}
+.stat-list{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+.stat-row{
+  display:flex;align-items:center;gap:1rem;
+  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);
+  border-radius:12px;padding:1rem 1.25rem;
+  transition:all .3s;
+}
+.stat-row:hover{background:rgba(0,200,255,.06);border-color:rgba(0,200,255,.2)}
+.st-icon{
+  width:44px;height:44px;border-radius:11px;flex-shrink:0;
+  background:linear-gradient(135deg,rgba(0,200,255,.12),rgba(75,123,255,.12));
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+}
+.st-num{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--primary)}
+.st-lbl{font-size:.78rem;color:var(--muted)}
+
+/* â•â•â• CINEMATIC SCROLL SEQUENCE â•â•â• */
+#cseq{position:relative}
+#cpin{
+  position:sticky;top:0;height:100vh;
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+}
+#seq-img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;z-index:0;
+  transition:opacity .05s linear;
+}
+.seq-ov{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(
+    to bottom,
+    rgba(4,4,4,.35) 0%,
+    rgba(4,4,4,.05) 40%,
+    rgba(4,4,4,.05) 60%,
+    rgba(4,4,4,.75) 100%
+  );
+}
+.seq-text-wrap{
+  position:relative;z-index:2;
+  text-align:center;padding:0 5%;
+  max-width:800px;
+}
+.seq-chapter-tag{
+  font-size:.65rem;font-weight:600;color:var(--primary);
+  text-transform:uppercase;letter-spacing:.18em;
+  margin-bottom:1rem;display:block;
+  text-shadow:0 0 20px rgba(0,200,255,.5);
+  opacity:0;transform:translateY(20px);transition:all .6s;
+}
+.seq-h2{
+  font-size:clamp(2.2rem,4.5vw,4.2rem);font-weight:800;
+  letter-spacing:-.04em;color:#fff;margin-bottom:1.2rem;
+  text-shadow:0 4px 40px rgba(0,0,0,.6);
+  opacity:0;transform:translateY(30px);transition:all .6s .1s;
+}
+.seq-h2 .grad{
+  background:linear-gradient(130deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.seq-sub{
+  font-size:.95rem;color:rgba(255,255,255,.7);
+  max-width:540px;margin:0 auto;line-height:1.75;
+  text-shadow:0 2px 20px rgba(0,0,0,.8);
+  opacity:0;transform:translateY(20px);transition:all .6s .2s;
+}
+.seq-text-wrap.visible .seq-chapter-tag,
+.seq-text-wrap.visible .seq-h2,
+.seq-text-wrap.visible .seq-sub{
+  opacity:1;transform:translateY(0);
+}
+.seq-progress{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  z-index:2;display:flex;gap:8px;align-items:center;
+}
+.seq-pip{
+  height:3px;border-radius:2px;
+  background:rgba(255,255,255,.2);transition:all .4s;
+  width:20px;
+}
+.seq-pip.active{background:var(--primary);width:36px}
+.seq-frame-num{
+  position:absolute;top:24px;right:24px;z-index:2;
+  font-family:'Syne',sans-serif;font-size:.7rem;font-weight:700;
+  color:rgba(255,255,255,.3);letter-spacing:.1em;
+}
+/* Glow effect for "AI Awakening" chapter */
+.seq-glow-burst{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  z-index:1;pointer-events:none;
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,200,255,0) 0%,transparent 70%);
+  transition:background 1s;
+}
+.seq-glow-burst.active{
+  background:radial-gradient(circle,rgba(0,200,255,.25) 0%,transparent 70%);
+  animation:burst 3s ease-in-out infinite;
+}
+@keyframes burst{
+  0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.6}
+  50%{transform:translate(-50%,-50%) scale(1.3);opacity:.3}
+}
+
+/* â•â•â• PACKAGE INTELLIGENCE â•â•â• */
+#pkg{
+  position:relative;min-height:100vh;
+  display:flex;align-items:center;overflow:hidden;
+}
+.pkg-bg{position:absolute;inset:0}
+.pkg-bg img{width:100%;height:100%;object-fit:cover}
+.pkg-bg::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(
+    to right,
+    rgba(4,4,4,.25) 0%,
+    rgba(4,4,4,.15) 40%,
+    rgba(4,4,4,.92) 100%
+  );
+}
+.pkg-cont{
+  position:relative;z-index:2;width:100%;
+  max-width:1280px;margin:0 auto;padding:80px 5%;
+  display:flex;flex-direction:column;align-items:flex-end;
+}
+.pkg-header{text-align:right;margin-bottom:2.5rem;max-width:480px}
+.pkg-header .s-sub{margin-left:auto}
+.ai-cards-grid{
+  display:grid;grid-template-columns:repeat(3,210px);
+  gap:10px;
+}
+.ai-card{
+  background:rgba(4,4,4,.82);
+  border:1px solid rgba(0,200,255,.18);
+  border-radius:12px;padding:14px 16px;
+  backdrop-filter:blur(24px);
+  opacity:0;transform:translateY(25px) scale(.96);
+  transition:all .5s cubic-bezier(.22,1,.36,1);
+  position:relative;overflow:hidden;
+}
+.ai-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--primary),transparent);
+  opacity:.4;
+}
+.ai-card.vis{opacity:1;transform:translateY(0) scale(1)}
+.ai-card:hover{border-color:rgba(0,200,255,.35);transform:translateY(-3px) scale(1)!important}
+.ac-lbl{
+  font-size:.58rem;font-weight:600;text-transform:uppercase;
+  letter-spacing:.12em;color:var(--primary);margin-bottom:5px;
+}
+.ac-val{
+  font-family:'Syne',sans-serif;font-size:.95rem;
+  font-weight:700;color:#fff;line-height:1.2;
+}
+.ac-sub{font-size:.7rem;color:var(--muted);margin-top:2px}
+.ac-badge{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:.65rem;padding:2px 8px;border-radius:50px;
+  margin-top:5px;font-weight:600;
+}
+.ok{background:rgba(34,197,94,.12);color:var(--green)}
+.warn{background:rgba(245,158,11,.12);color:var(--amber)}
+.ai{background:rgba(0,200,255,.12);color:var(--primary)}
+
+/* â•â•â• CONNECTED INTELLIGENCE â•â•â• */
+#ci{padding:120px 5%}
+.ci-grid{
+  max-width:1280px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;
+}
+.ci-img{position:relative;border-radius:20px;overflow:hidden}
+.ci-img img{width:100%;display:block}
+.ci-img::after{
+  content:'';position:absolute;inset:0;border-radius:20px;
+  border:1px solid rgba(255,255,255,.1);pointer-events:none;
+}
+.ci-oc{
+  position:absolute;background:rgba(4,4,4,.88);
+  border:1px solid rgba(0,200,255,.22);border-radius:10px;
+  padding:10px 14px;backdrop-filter:blur(24px);
+  animation:float 5s ease-in-out infinite;
+}
+.ci-oc.tl{top:16px;left:16px;animation-delay:0s}
+.ci-oc.tr{top:16px;right:16px;animation-delay:1.2s}
+.ci-oc.bl{bottom:16px;left:16px;animation-delay:2.5s}
+.ci-oc-lbl{font-size:.58rem;color:var(--primary);text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin-bottom:3px}
+.ci-oc-val{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:800;color:#fff}
+.metrics-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.m-card{
+  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+  border-radius:14px;padding:1.25rem;transition:all .3s;
+}
+.m-card:hover{
+  background:rgba(0,200,255,.05);border-color:rgba(0,200,255,.15);
+  transform:translateY(-3px);
+}
+.m-num{
+  font-family:'Syne',sans-serif;font-size:2rem;
+  font-weight:800;color:var(--primary);line-height:1;margin-bottom:4px;
+}
+.m-unit{font-size:.85rem;color:var(--muted);font-weight:400}
+.m-lbl{font-size:.78rem;color:var(--muted)}
+.m-chg{font-size:.68rem;color:var(--green);margin-top:4px;display:flex;align-items:center;gap:4px}
+
+/* â•â•â• SMART FACTORY â•â•â• */
+#sf{
+  position:relative;min-height:100vh;
+  display:flex;align-items:center;overflow:hidden;
+}
+.sf-bg{position:absolute;inset:0}
+.sf-bg img{width:100%;height:100%;object-fit:cover}
+.sf-ov{
+  position:absolute;inset:0;
+  background:rgba(4,4,4,.72);
+}
+.sf-cont{
+  position:relative;z-index:2;width:100%;
+  max-width:1280px;margin:0 auto;padding:80px 5%;
+}
+.sf-header{text-align:center;margin-bottom:4rem}
+.machine-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.mc{
+  background:rgba(0,200,255,.04);
+  border:1px solid rgba(0,200,255,.14);
+  border-radius:14px;padding:1.5rem 1rem;
+  text-align:center;backdrop-filter:blur(20px);
+  transition:all .35s;position:relative;overflow:hidden;
+  cursor:default;
+}
+.mc::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .45s;
+}
+.mc:hover::before{transform:scaleX(1)}
+.mc:hover{
+  background:rgba(0,200,255,.1);
+  border-color:rgba(0,200,255,.3);
+  transform:translateY(-5px);
+  box-shadow:0 20px 50px rgba(0,200,255,.1);
+}
+.mc-icon{font-size:2.2rem;margin-bottom:.75rem}
+.mc-name{
+  font-family:'Syne',sans-serif;font-size:.88rem;
+  font-weight:700;color:#fff;margin-bottom:5px;
+}
+.mc-status{
+  font-size:.68rem;color:var(--green);
+  display:flex;align-items:center;justify-content:center;gap:5px;
+}
+.sp{width:5px;height:5px;border-radius:50%;background:var(--green);animation:blink 1.5s infinite}
+.mc-count{
+  font-family:'Syne',sans-serif;font-size:1.6rem;
+  font-weight:800;color:var(--primary);margin-top:.5rem;
+}
+.mc-unit{font-size:.68rem;color:var(--muted)}
+
+/* â•â•â• AUTONOMOUS ENTERPRISE â•â•â• */
+#auto{
+  padding:120px 5%;position:relative;overflow:hidden;
+}
+.auto-bg-img{position:absolute;inset:0;pointer-events:none}
+.auto-bg-img img{width:100%;height:100%;object-fit:cover;opacity:.08}
+.auto-wrap{position:relative;z-index:2;max-width:1280px;margin:0 auto;text-align:center}
+.auto-aurora{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 50%,rgba(0,200,255,.07) 0%,transparent 70%),
+    radial-gradient(ellipse 60% 50% at 80% 50%,rgba(126,92,255,.07) 0%,transparent 70%);
+}
+.systems-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1rem;margin-top:4rem;
+}
+.sys-node{
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:18px;padding:2rem 1rem;
+  transition:all .3s;cursor:default;
+}
+.sys-node:hover{
+  background:rgba(75,123,255,.08);
+  border-color:rgba(75,123,255,.25);
+  transform:translateY(-4px);
+  box-shadow:0 20px 50px rgba(75,123,255,.1);
+}
+.sn-icon{font-size:2.2rem;margin-bottom:.75rem}
+.sn-name{
+  font-family:'Syne',sans-serif;font-size:.9rem;
+  font-weight:700;color:#fff;margin-bottom:6px;
+}
+.sn-desc{font-size:.75rem;color:var(--muted);line-height:1.55}
+.connector-row{
+  display:flex;align-items:center;justify-content:center;
+  gap:0;margin-top:1.5rem;flex-wrap:wrap;
+}
+.c-chip{
+  background:rgba(0,200,255,.08);
+  border:1px solid rgba(0,200,255,.18);
+  border-radius:6px;padding:6px 14px;
+  font-size:.72rem;font-weight:600;color:var(--primary);
+  font-family:'Syne',sans-serif;
+}
+.c-arrow{
+  font-size:1rem;color:rgba(0,200,255,.4);
+  margin:0 8px;
+}
+
+/* â•â•â• ANALYTICS â•â•â• */
+#analytics{
+  padding:120px 5%;
+  background:rgba(255,255,255,.012);
+  border-top:1px solid rgba(255,255,255,.05);
+}
+.a-wrap{max-width:1280px;margin:0 auto}
+.kpi-row{
+  display:grid;grid-template-columns:repeat(6,1fr);
+  gap:1rem;margin-bottom:3rem;
+}
+.kpi{
+  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+  border-radius:12px;padding:1.25rem;text-align:center;transition:all .3s;
+}
+.kpi:hover{background:rgba(0,200,255,.05);border-color:rgba(0,200,255,.15)}
+.kpi-n{
+  font-family:'Syne',sans-serif;font-size:1.9rem;
+  font-weight:800;color:var(--primary);display:block;
+}
+.kpi-l{
+  font-size:.67rem;color:var(--muted);
+  text-transform:uppercase;letter-spacing:.08em;margin-top:4px;
+}
+.charts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.cc{
+  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+  border-radius:16px;padding:1.5rem;
+}
+.cc-title{
+  font-family:'Syne',sans-serif;font-size:.82rem;
+  font-weight:700;color:#fff;margin-bottom:1rem;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.cc-badge{
+  font-size:.6rem;padding:2px 8px;border-radius:50px;
+  background:rgba(0,200,255,.12);color:var(--primary);font-weight:600;
+}
+.cc-wrap{position:relative;height:170px}
+
+/* â•â•â• FAQ â•â•â• */
+#faq{padding:120px 5%}
+.faq-wrap{max-width:800px;margin:0 auto}
+.faq-hd{text-align:center;margin-bottom:4rem}
+.faq-hd .s-sub{margin:0 auto}
+.faq-item{border-bottom:1px solid rgba(255,255,255,.06)}
+.faq-q{
+  width:100%;background:none;border:none;color:#fff;
+  font-family:'Syne',sans-serif;font-size:.95rem;font-weight:600;
+  text-align:left;padding:1.5rem 0;cursor:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-ic{font-size:1.1rem;flex-shrink:0;color:var(--primary);transition:transform .35s}
+.faq-q.open .faq-ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq-a-in{
+  padding-bottom:1.5rem;font-size:.88rem;
+  color:var(--muted);line-height:1.75;
+}
+
+/* â•â•â• CTA â•â•â• */
+#cta{
+  padding:140px 5%;position:relative;overflow:hidden;
+  border-top:1px solid rgba(255,255,255,.05);
+}
+.cta-aurora{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 50% 60% at 25% 50%,rgba(0,200,255,.1) 0%,transparent 70%),
+    radial-gradient(ellipse 50% 60% at 75% 50%,rgba(126,92,255,.1) 0%,transparent 70%);
+}
+.cta-grid-bg{
+  position:absolute;inset:0;pointer-events:none;opacity:.03;
+  background-image:linear-gradient(rgba(0,200,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(0,200,255,.5) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.cta-cont{
+  position:relative;z-index:2;
+  max-width:700px;margin:0 auto;text-align:center;
+}
+.cta-h2{
+  font-size:clamp(2.5rem,4.5vw,4rem);font-weight:800;
+  letter-spacing:-.05em;line-height:1.05;margin-bottom:1.2rem;
+}
+.cta-sub{font-size:1rem;color:var(--muted);margin-bottom:3rem;line-height:1.75}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.cta-trust{
+  display:flex;align-items:center;justify-content:center;
+  gap:2rem;margin-top:3rem;flex-wrap:wrap;
+}
+.ct-item{
+  display:flex;align-items:center;gap:8px;
+  font-size:.75rem;color:var(--muted);
+}
+.ct-icon{font-size:1rem}
+
+/* â•â•â• FOOTER â•â•â• */
+footer{
+  background:rgba(255,255,255,.015);
+  border-top:1px solid rgba(255,255,255,.06);
+  padding:4rem 5% 2rem;
+}
+.ft-grid{
+  max-width:1280px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:3rem;margin-bottom:3rem;
+}
+.ft-brand p{font-size:.82rem;color:var(--muted);line-height:1.7;margin-top:1rem;max-width:280px}
+.ft-col h4{
+  font-family:'Syne',sans-serif;font-size:.72rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.1em;
+  color:rgba(255,255,255,.35);margin-bottom:1.2rem;
+}
+.ft-col ul{list-style:none}
+.ft-col li{margin-bottom:.55rem}
+.ft-col a{font-size:.82rem;color:rgba(255,255,255,.45);transition:color .2s}
+.ft-col a:hover{color:var(--primary)}
+.ft-bot{
+  max-width:1280px;margin:0 auto;padding-top:2rem;
+  border-top:1px solid rgba(255,255,255,.05);
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
+}
+.ft-copy{font-size:.75rem;color:rgba(255,255,255,.2)}
+.ft-links{display:flex;gap:1.5rem}
+.ft-links a{font-size:.75rem;color:rgba(255,255,255,.2);transition:color .2s}
+.ft-links a:hover{color:var(--muted)}
+
+/* â•â•â• GLASS CARD COMPONENT â•â•â• */
+.gc{
+  background:var(--glass);border:1px solid var(--glass-b);
+  backdrop-filter:blur(24px);border-radius:16px;padding:1.5rem;
+}
+
+/* â•â•â• DIVIDER â•â•â• */
+.div-line{
+  max-width:1280px;margin:0 auto;padding:0 5%;
+}
+.div-line hr{border:none;border-top:1px solid rgba(255,255,255,.05)}
+
+/* â•â•â• SCROLLBAR â•â•â• */
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:#040404}
+::-webkit-scrollbar-thumb{background:rgba(0,200,255,.3);border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:rgba(0,200,255,.5)}
+
+/* â•â•â• RESPONSIVE â•â•â• */
+@media(max-width:1024px){
+  .dv-grid,.ci-grid{grid-template-columns:1fr;gap:3rem}
+  .kpi-row{grid-template-columns:repeat(3,1fr)}
+  .charts-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .hero-h1{font-size:2.6rem}
+  .hero-sub{font-size:.92rem}
+  .machine-grid{grid-template-columns:repeat(2,1fr)}
+  .systems-grid{grid-template-columns:repeat(2,1fr)}
+  .kpi-row{grid-template-columns:repeat(2,1fr)}
+  .charts-grid{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+  .ai-cards-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .s-wrap{padding:80px 5%}
+  .metrics-grid{grid-template-columns:1fr 1fr}
+  .pkg-cont{align-items:flex-start}
+  .pkg-header{text-align:left}
+  .pkg-header .s-sub{margin-left:0}
+}
+@media(max-width:480px){
+  .ai-cards-grid{grid-template-columns:1fr}
+  .kpi-row{grid-template-columns:repeat(2,1fr)}
+  .machine-grid{grid-template-columns:1fr 1fr}
+  .systems-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• LOADING SCREEN â•â•â•â•â•â•â•â•â•â•â• -->
+<div id="loader" role="status" aria-label="Loading Innoverse 360">
+  <div class="ld-logo">
+    <div class="ld-logo-box">360</div>
+    INNOVERSE <span>&nbsp;360</span>
+  </div>
+  <div class="ld-bar-wrap"><div class="ld-bar" id="ld-bar"></div></div>
+  <div class="ld-status">
+    <span>Loading Intelligence</span>
+    <span class="ld-pct" id="ld-pct">0%</span>
+  </div>
+</div>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CURSOR â•â•â•â•â•â•â•â•â•â•â• -->
+<div id="cg" aria-hidden="true"></div>
+<div id="cd" aria-hidden="true"></div>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• PROGRESS BAR â•â•â•â•â•â•â•â•â•â•â• -->
+<div id="pb" role="progressbar" aria-label="Page scroll progress"></div>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• NAVIGATION â•â•â•â•â•â•â•â•â•â•â• -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo" aria-label="Innoverse 360 Home">
+    <div class="nav-logo-box" aria-hidden="true">360</div>
+    INNOVERSE <span>&nbsp;360</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#dv">Solutions</a></li>
+    <li><a href="#cseq">Journey</a></li>
+    <li><a href="#sf">Factory</a></li>
+    <li><a href="#analytics">Analytics</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#cta" class="nav-cta">Schedule Demo</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" aria-label="Open menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<nav class="mob-menu" id="mob-menu" aria-label="Mobile navigation">
+  <a href="#dv">Solutions</a>
+  <a href="#cseq">The Journey</a>
+  <a href="#sf">Smart Factory</a>
+  <a href="#analytics">Analytics</a>
+  <a href="#faq">FAQ</a>
+  <a href="#cta">Schedule Demo â†’</a>
+</nav>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 1: HERO â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="hero" aria-label="Hero - Physical Logistics">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-bg" aria-hidden="true">
+    <img src="./Source/ezgif-frame-001.jpg" alt="" id="hero-img" loading="eager">
+  </div>
+  <div class="hero-ov" aria-hidden="true"></div>
+  <div class="hero-aurora" aria-hidden="true"></div>
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge" id="hero-badge">
+      <span class="badge-dot"></span>
+      Industry 4.0 â€” Enterprise AI Platform
+    </div>
+
+    <h1 class="hero-h1" id="hero-h1">
+      Where Physical<br>
+      Meets <span class="grad">Digital Intelligence</span>
+    </h1>
+
+    <p class="hero-sub" id="hero-sub">
+      Innoverse 360 transforms enterprise operations from the first mile to the autonomous factory floor. One AI platform. Total supply chain intelligence.
+    </p>
+
+    <div class="hero-btns" id="hero-btns">
+      <a href="#cseq" class="btn-p" id="btn-journey">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        Explore the Journey
+      </a>
+      <a href="#cta" class="btn-g" id="btn-demo">
+        Schedule Demo
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-chips" id="hero-chips">
+      <span class="chip"><span class="chip-dot"></span>297+ Enterprise Clients</span>
+      <span class="chip"><span class="chip-dot"></span>40+ Countries</span>
+      <span class="chip"><span class="chip-dot"></span>99.7% Uptime SLA</span>
+      <span class="chip"><span class="chip-dot"></span>Microsoft Gold Partner</span>
+    </div>
+  </div>
+
+  <div class="scroll-ind" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to Explore</span>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 2: DIGITAL VISIBILITY â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="dv" aria-labelledby="dv-h2">
+  <div class="s-wrap">
+    <div class="dv-grid">
+
+      <div class="dv-img fade-in" id="dv-img-wrap">
+        <img src="./Source/ezgif-frame-050.jpg" alt="White semi-truck driving on desert highway â€” full digital visibility tracking" loading="lazy">
+        <div class="dv-glow" aria-hidden="true"></div>
+        <div class="dv-glow-b" aria-hidden="true"></div>
+        <div class="floating-badge top-r">
+          <div class="fb-label">Live GPS</div>
+          <div class="fb-val">â—&nbsp; In Transit</div>
+        </div>
+        <div class="floating-badge bot-l">
+          <div class="fb-label">AI ETA</div>
+          <div class="fb-val">04:22 PM</div>
+        </div>
+      </div>
+
+      <div class="dv-text">
+        <div class="s-tag fade-up">Digital Visibility</div>
+        <h2 class="s-h2 fade-up" id="dv-h2">
+          See Every Shipment.<br><span class="grad">Before It Arrives.</span>
+        </h2>
+        <p class="s-sub fade-up">
+          Real-time GPS, predictive ETAs, anomaly detection, and AI-driven route optimization â€” from the moment cargo leaves origin until final delivery confirmation.
+        </p>
+
+        <div class="stat-list">
+          <div class="stat-row fade-up">
+            <div class="st-icon" aria-hidden="true">ðŸ›°ï¸</div>
+            <div>
+              <div class="st-num">99.7%</div>
+              <div class="st-lbl">On-time delivery accuracy across global routes</div>
+            </div>
+          </div>
+          <div class="stat-row fade-up">
+            <div class="st-icon" aria-hidden="true">ðŸ¤–</div>
+            <div>
+              <div class="st-num">&lt;4 min</div>
+              <div class="st-lbl">AI-predicted ETA precision window</div>
+            </div>
+          </div>
+          <div class="stat-row fade-up">
+            <div class="st-icon" aria-hidden="true">ðŸŒ</div>
+            <div>
+              <div class="st-num">190+</div>
+              <div class="st-lbl">Countries with real-time tracking coverage</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 3: CINEMATIC SCROLL SEQUENCE â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="cseq" aria-label="Cinematic journey â€” scroll to explore">
+  <div id="cpin">
+    <img src="./Source/ezgif-frame-001.jpg" alt="Cinematic supply chain journey" id="seq-img" loading="eager">
+    <div class="seq-ov" aria-hidden="true"></div>
+    <div class="seq-glow-burst" id="seq-glow" aria-hidden="true"></div>
+
+    <div class="seq-text-wrap visible" id="seq-text">
+      <span class="seq-chapter-tag" id="seq-ch-tag">Chapter 01 â€” Physical Logistics</span>
+      <h2 class="seq-h2" id="seq-h2">Every Journey<br>Begins Here</h2>
+      <p class="seq-sub" id="seq-sub">A truck on a desert highway carries more than cargo. It carries the weight of enterprise decisions, supply chain commitments, and customer trust.</p>
+    </div>
+
+    <div class="seq-progress" aria-hidden="true">
+      <div class="seq-pip active" id="pip0"></div>
+      <div class="seq-pip" id="pip1"></div>
+      <div class="seq-pip" id="pip2"></div>
+      <div class="seq-pip" id="pip3"></div>
+      <div class="seq-pip" id="pip4"></div>
+      <div class="seq-pip" id="pip5"></div>
+    </div>
+
+    <div class="seq-frame-num" id="seq-fn" aria-hidden="true">001 / 297</div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 4: PACKAGE INTELLIGENCE â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="pkg" aria-labelledby="pkg-h2">
+  <div class="pkg-bg" aria-hidden="true">
+    <img src="./Source/ezgif-frame-150.jpg" alt="" loading="lazy">
+  </div>
+  <div class="pkg-cont">
+    <div class="pkg-header">
+      <div class="s-tag fade-up" style="justify-content:flex-end">Package Intelligence</div>
+      <h2 class="s-h2 fade-up" id="pkg-h2">Every Package<br>Has a <span class="grad">Digital Identity</span></h2>
+      <p class="s-sub fade-up">The moment AI scans a barcode, a complete digital profile activates â€” tracking 15 intelligence layers in milliseconds.</p>
+    </div>
+
+    <div class="ai-cards-grid" id="ai-cards">
+      <div class="ai-card" data-delay="0">
+        <div class="ac-lbl">Package ID</div>
+        <div class="ac-val">PKG-INV-00847</div>
+        <div class="ac-sub">Barcode Verified</div>
+        <span class="ac-badge ok">âœ“ Authenticated</span>
+      </div>
+      <div class="ai-card" data-delay="100">
+        <div class="ac-lbl">AI Score</div>
+        <div class="ac-val">98.4 / 100</div>
+        <div class="ac-sub">Confidence Index</div>
+        <span class="ac-badge ai">â¬¡ AI Verified</span>
+      </div>
+      <div class="ai-card" data-delay="200">
+        <div class="ac-lbl">ETA Status</div>
+        <div class="ac-val">On Schedule</div>
+        <div class="ac-sub">Arrival: 04:22 PM</div>
+        <span class="ac-badge ok">âœ“ On Track</span>
+      </div>
+      <div class="ai-card" data-delay="300">
+        <div class="ac-lbl">Carbon Score</div>
+        <div class="ac-val">A+ Rating</div>
+        <div class="ac-sub">12.4 kg COâ‚‚ eq.</div>
+        <span class="ac-badge ok">ðŸŒ± Low Impact</span>
+      </div>
+      <div class="ai-card" data-delay="400">
+        <div class="ac-lbl">Vision Inspection</div>
+        <div class="ac-val">Passed</div>
+        <div class="ac-sub">6-point AI scan</div>
+        <span class="ac-badge ok">âœ“ Intact</span>
+      </div>
+      <div class="ai-card" data-delay="500">
+        <div class="ac-lbl">Weight</div>
+        <div class="ac-val">12.4 kg</div>
+        <div class="ac-sub">Â±0.02 kg tolerance</div>
+        <span class="ac-badge ok">âœ“ Verified</span>
+      </div>
+      <div class="ai-card" data-delay="600">
+        <div class="ac-lbl">Digital Twin</div>
+        <div class="ac-val">Active</div>
+        <div class="ac-sub">Live mirror: Node 7B</div>
+        <span class="ac-badge ai">â¬¡ Synced</span>
+      </div>
+      <div class="ai-card" data-delay="700">
+        <div class="ac-lbl">Risk Analysis</div>
+        <div class="ac-val">Low Risk</div>
+        <div class="ac-sub">Probability: 1.2%</div>
+        <span class="ac-badge ok">âœ“ Cleared</span>
+      </div>
+      <div class="ai-card" data-delay="800">
+        <div class="ac-lbl">Temperature</div>
+        <div class="ac-val">18Â°C</div>
+        <div class="ac-sub">Range: 15â€“22Â°C</div>
+        <span class="ac-badge ok">âœ“ Optimal</span>
+      </div>
+      <div class="ai-card" data-delay="900">
+        <div class="ac-lbl">Route Optimized</div>
+        <div class="ac-val">Rerouted</div>
+        <div class="ac-sub">Via NH-44 corridor</div>
+        <span class="ac-badge ai">â¬¡ AI Adjusted</span>
+      </div>
+      <div class="ai-card" data-delay="1000">
+        <div class="ac-lbl">Customer Priority</div>
+        <div class="ac-val">PLATINUM</div>
+        <div class="ac-sub">SLA: Same-day</div>
+        <span class="ac-badge warn">âš¡ Expedited</span>
+      </div>
+      <div class="ai-card" data-delay="1100">
+        <div class="ac-lbl">Warehouse Zone</div>
+        <div class="ac-val">Zone Delta-3</div>
+        <div class="ac-sub">AGV Bay: 12</div>
+        <span class="ac-badge ai">â¬¡ Pre-assigned</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 5: CONNECTED INTELLIGENCE â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="ci" aria-labelledby="ci-h2">
+  <div class="ci-grid">
+    <div class="ci-img fade-in" id="ci-img">
+      <img src="./Source/ezgif-frame-200.jpg" alt="AI intelligence dashboards floating inside smart truck â€” route maps, AI vision, destination panels" loading="lazy">
+      <div class="ci-oc tl">
+        <div class="ci-oc-lbl">AI Vision</div>
+        <div class="ci-oc-val">Active</div>
+      </div>
+      <div class="ci-oc tr">
+        <div class="ci-oc-lbl">Route Optimize</div>
+        <div class="ci-oc-val">Running</div>
+      </div>
+      <div class="ci-oc bl">
+        <div class="ci-oc-lbl">Digital Twin</div>
+        <div class="ci-oc-val">Synced</div>
+      </div>
+    </div>
+
+    <div class="ci-text">
+      <div class="s-tag fade-up">Connected Intelligence</div>
+      <h2 class="s-h2 fade-up" id="ci-h2">
+        Data Flows<br><span class="grad">Like Light</span>
+      </h2>
+      <p class="s-sub fade-up" style="margin-bottom:2rem">
+        Every shipment becomes a live intelligence node. AI panels stream route analysis, quality scores, and predictive insights â€” all unified in Innoverse 360.
+      </p>
+
+      <div class="metrics-grid">
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="99.7">0</span><span class="m-unit">%</span></div>
+          <div class="m-lbl">Delivery Accuracy</div>
+          <div class="m-chg">â–² +2.1% vs last quarter</div>
+        </div>
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="45">0</span><span class="m-unit">%</span></div>
+          <div class="m-lbl">Cost Reduction</div>
+          <div class="m-chg">â–² AI-optimized routing</div>
+        </div>
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="3">0</span><span class="m-unit">Ã—</span></div>
+          <div class="m-lbl">Faster Processing</div>
+          <div class="m-chg">â–² vs manual operations</div>
+        </div>
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="30">0</span><span class="m-unit">+</span></div>
+          <div class="m-lbl">ERP Systems Integrated</div>
+          <div class="m-chg">â–² Dynamics, SAP, Odoo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 6: SMART FACTORY â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="sf" aria-labelledby="sf-h2">
+  <div class="sf-bg" aria-hidden="true">
+    <img src="./Source/ezgif-frame-250.jpg" alt="" loading="lazy">
+  </div>
+  <div class="sf-ov" aria-hidden="true"></div>
+  <div class="sf-cont">
+    <div class="sf-header">
+      <div class="s-tag fade-up" style="justify-content:center">Smart Factory</div>
+      <h2 class="s-h2 fade-up" id="sf-h2">The Floor That<br><span class="grad">Thinks For Itself</span></h2>
+      <p class="s-sub fade-up" style="max-width:560px;margin:0 auto">
+        Robot arms, AMRs, AI conveyors, and digital twin overlays â€” all orchestrated by Innoverse 360 into a single autonomous enterprise intelligence layer.
+      </p>
+    </div>
+
+    <div class="machine-grid">
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸ¤–</div>
+        <div class="mc-name">Robot Arm Fleet</div>
+        <div class="mc-status"><span class="sp"></span> Active â€” 6-Axis</div>
+        <div class="mc-count">24</div>
+        <div class="mc-unit">Units Operational</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸš—</div>
+        <div class="mc-name">AMR Navigation</div>
+        <div class="mc-status"><span class="sp"></span> Autonomous</div>
+        <div class="mc-count">48</div>
+        <div class="mc-unit">Mobile Robots</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">âš™ï¸</div>
+        <div class="mc-name">Smart Conveyors</div>
+        <div class="mc-status"><span class="sp"></span> AI Sorting</div>
+        <div class="mc-count">98%</div>
+        <div class="mc-unit">Sort Accuracy</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸ“·</div>
+        <div class="mc-name">Vision Inspection</div>
+        <div class="mc-status"><span class="sp"></span> Scanning Live</div>
+        <div class="mc-count">0.3s</div>
+        <div class="mc-unit">Per Inspection</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸ“Š</div>
+        <div class="mc-name">MES Dashboard</div>
+        <div class="mc-status"><span class="sp"></span> Real-time</div>
+        <div class="mc-count">100%</div>
+        <div class="mc-unit">OEE Visibility</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸ­</div>
+        <div class="mc-name">SCADA Integration</div>
+        <div class="mc-status"><span class="sp"></span> Connected</div>
+        <div class="mc-count">360Â°</div>
+        <div class="mc-unit">Plant Visibility</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸ”®</div>
+        <div class="mc-name">Digital Twin</div>
+        <div class="mc-status"><span class="sp"></span> Synchronized</div>
+        <div class="mc-count">Live</div>
+        <div class="mc-unit">Virtual Mirror</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">ðŸ§ </div>
+        <div class="mc-name">Edge AI Engine</div>
+        <div class="mc-status"><span class="sp"></span> Processing</div>
+        <div class="mc-count">12ms</div>
+        <div class="mc-unit">Inference Latency</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 7: AUTONOMOUS ENTERPRISE â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="auto" aria-labelledby="auto-h2">
+  <div class="auto-bg-img" aria-hidden="true">
+    <img src="./Source/ezgif-frame-297.jpg" alt="" loading="lazy">
+  </div>
+  <div class="auto-aurora" aria-hidden="true"></div>
+  <div class="auto-wrap">
+    <div class="s-tag fade-up" style="justify-content:center">Autonomous Enterprise</div>
+    <h2 class="s-h2 fade-up" id="auto-h2" style="text-align:center">
+      One Platform.<br><span class="grad">Every System. Connected.</span>
+    </h2>
+    <p class="s-sub fade-up" style="text-align:center;margin:0 auto 3rem">
+      Innoverse 360 unifies your entire enterprise â€” from ERP and MES to AI analytics and digital twin â€” into one intelligent operating system.
+    </p>
+
+    <div class="connector-row fade-up">
+      <span class="c-chip">ERP</span>
+      <span class="c-arrow">â†’</span>
+      <span class="c-chip">MES</span>
+      <span class="c-arrow">â†’</span>
+      <span class="c-chip">SCADA</span>
+      <span class="c-arrow">â†’</span>
+      <span class="c-chip">IoT</span>
+      <span class="c-arrow">â†’</span>
+      <span class="c-chip">Digital Twin</span>
+      <span class="c-arrow">â†’</span>
+      <span class="c-chip">AI Engine</span>
+    </div>
+
+    <div class="systems-grid">
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸ—ï¸</div>
+        <div class="sn-name">ERP Core</div>
+        <div class="sn-desc">Microsoft Dynamics 365, SAP, ERPNext, Odoo â€” unified financials, production, and supply chain.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸ­</div>
+        <div class="sn-name">Smart MES</div>
+        <div class="sn-desc">Real-time production execution with AI scheduling, quality gates, and OEE optimization.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸ“¡</div>
+        <div class="sn-name">Industrial IoT</div>
+        <div class="sn-desc">10,000+ sensor nodes. Edge AI inference. Predictive maintenance alerts before failures occur.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸ”®</div>
+        <div class="sn-name">Digital Twin</div>
+        <div class="sn-desc">Live virtual mirror of your factory. Simulate changes, forecast outcomes, optimize without risk.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸ§ </div>
+        <div class="sn-name">AI Analytics</div>
+        <div class="sn-desc">Demand forecasting, anomaly detection, computer vision quality â€” all powered by industrial AI.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">â˜ï¸</div>
+        <div class="sn-name">Cloud & Edge</div>
+        <div class="sn-desc">Azure, AWS, hybrid deployments. 99.9% uptime SLA with enterprise-grade security and compliance.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸš›</div>
+        <div class="sn-name">Supply Chain AI</div>
+        <div class="sn-desc">End-to-end visibility from supplier to customer. Real-time logistics orchestration and route AI.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">ðŸ“Š</div>
+        <div class="sn-name">Command Center</div>
+        <div class="sn-desc">Executive dashboard with AI-curated insights, KPI monitoring, and real-time business intelligence.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 8: ANALYTICS DASHBOARD â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="analytics" aria-labelledby="analytics-h2">
+  <div class="a-wrap">
+    <div class="s-tag fade-up" style="justify-content:center">Enterprise Analytics</div>
+    <h2 class="s-h2 fade-up" id="analytics-h2" style="text-align:center;margin-bottom:.5rem">
+      Intelligence at <span class="grad">Every Layer</span>
+    </h2>
+    <p class="s-sub fade-up" style="text-align:center;margin:0 auto 3rem">
+      Real-time KPIs, animated dashboards, and AI-driven forecasts â€” giving executives and operators a single source of truth.
+    </p>
+
+    <div class="kpi-row">
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="94">0</span>%</span>
+        <div class="kpi-l">OEE Score</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="12">0</span>s</span>
+        <div class="kpi-l">Avg Cycle Time</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="45">0</span>%</span>
+        <div class="kpi-l">Downtime Reduced</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="99">0</span>%</span>
+        <div class="kpi-l">Yield Rate</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="3200">0</span></span>
+        <div class="kpi-l">Units/Hour</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="97">0</span>%</span>
+        <div class="kpi-l">AI Accuracy</div>
+      </div>
+    </div>
+
+    <div class="charts-grid">
+      <div class="cc fade-up">
+        <div class="cc-title">OEE Trend<span class="cc-badge">Live</span></div>
+        <div class="cc-wrap"><canvas id="chart-oee"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Production Throughput<span class="cc-badge">AI Forecast</span></div>
+        <div class="cc-wrap"><canvas id="chart-tp"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Inventory Distribution<span class="cc-badge">Real-time</span></div>
+        <div class="cc-wrap"><canvas id="chart-inv"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Machine Health Index<span class="cc-badge">Predictive</span></div>
+        <div class="cc-wrap"><canvas id="chart-mh"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Fulfillment Rate<span class="cc-badge">Monthly</span></div>
+        <div class="cc-wrap"><canvas id="chart-fl"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Carbon Footprint<span class="cc-badge">ESG</span></div>
+        <div class="cc-wrap"><canvas id="chart-co"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 9: AEO FAQ â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="faq" aria-labelledby="faq-h2">
+  <div class="faq-wrap">
+    <div class="faq-hd">
+      <div class="s-tag fade-up" style="justify-content:center">Knowledge Base</div>
+      <h2 class="s-h2 fade-up" id="faq-h2" style="text-align:center">
+        Enterprise Questions,<br><span class="grad">Authoritative Answers</span>
+      </h2>
+      <p class="s-sub fade-up" style="text-align:center">
+        Everything decision-makers need to know about AI supply chain, smart factory, and Industry 4.0 transformation.
+      </p>
+    </div>
+
+    <div id="faq-list">
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          What is AI-powered supply chain management?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            AI-powered supply chain management uses machine learning and real-time data to automate decision-making across logistics, inventory, and fulfillment. Innoverse 360 enables predictive ETA calculation, dynamic route optimization, anomaly detection, and demand forecasting â€” reducing costs by 15â€“40% and improving on-time delivery above 99.7%. Unlike traditional ERP, AI continuously learns from operational patterns to improve every decision.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          How does Innoverse 360 improve warehouse operations?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Innoverse 360 integrates AGVs (Automated Guided Vehicles), AMRs (Autonomous Mobile Robots), barcode vision scanning, and AI-powered WMS to achieve 99.7% inventory accuracy, 3Ã— faster picking speeds, and real-time digital twin visibility of all warehouse operations. Our platform connects to existing ERP systems (Dynamics 365, SAP, Odoo) without rip-and-replace, deploying in as little as 12 weeks.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          What is a Digital Twin in manufacturing?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            A Digital Twin is a real-time virtual replica of a physical factory, machine, or supply chain. Innoverse 360 uses digital twin technology to simulate production scenarios, predict equipment failures before they occur, optimize energy consumption, and mirror live factory conditions for remote monitoring. Our digital twin platform reduces production risk by 60% and enables "what-if" scenario planning without disrupting physical operations.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          How do AGVs and AMRs optimize logistics operations?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            AGVs (Automated Guided Vehicles) follow fixed paths for heavy load transport while AMRs (Autonomous Mobile Robots) navigate dynamically using AI and LiDAR sensors. Together they eliminate manual handling errors, operate 24/7 without fatigue, and can be redeployed instantly via software â€” reducing labor costs by up to 60%. Innoverse 360 manages the full fleet through our MES integration layer, providing real-time visibility of every robot's location, task, and performance.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          What are the benefits of predictive maintenance in Industry 4.0?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Predictive maintenance uses IoT sensor data, vibration analysis, thermal imaging, and AI to detect equipment anomalies before failure. Innoverse 360's predictive maintenance platform reduces unplanned downtime by up to 45%, extends machine life by 20%, and cuts maintenance costs by 25% versus traditional time-based maintenance. Alerts are delivered to technicians with AI-diagnosed root causes and recommended actions â€” before production is ever impacted.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          How does Industry 4.0 transform factory operations?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Industry 4.0 connects every machine, robot, sensor, and system through the Industrial IoT, enabling real-time production visibility, AI-driven quality control, autonomous material handling, and digital twin simulation. Innoverse 360 implements full Industry 4.0 transformations covering MES, SCADA, ERP integration, and AI analytics â€” typically achieving 30â€“50% OEE improvement within 12 months. Our implementations across 40+ countries have consistently delivered ROI within 18 months.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• CHAPTER 10: CTA â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="cta" aria-labelledby="cta-h2">
+  <div class="cta-aurora" aria-hidden="true"></div>
+  <div class="cta-grid-bg" aria-hidden="true"></div>
+  <div class="cta-cont">
+    <div class="s-tag fade-up" style="justify-content:center">Start Your Transformation</div>
+    <h2 class="cta-h2 fade-up" id="cta-h2">
+      Your Factory.<br>
+      <span class="grad">Our Intelligence.</span>
+    </h2>
+    <p class="cta-sub fade-up">
+      From logistics visibility to autonomous manufacturing â€” Innoverse 360 has transformed operations for 297+ enterprises across 40+ countries. Your journey starts with a single conversation.
+    </p>
+    <div class="cta-btns fade-up">
+      <a href="mailto:hello@innoverse.in" class="btn-p">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Schedule a Demo
+      </a>
+      <a href="#dv" class="btn-g">Explore Solutions</a>
+    </div>
+    <div class="cta-trust fade-up">
+      <span class="ct-item"><span class="ct-icon">ðŸ†</span> Microsoft Gold Partner</span>
+      <span class="ct-item"><span class="ct-icon">ðŸ”’</span> ISO 27001 Certified</span>
+      <span class="ct-item"><span class="ct-icon">ðŸŒ</span> 40+ Countries</span>
+      <span class="ct-item"><span class="ct-icon">âš¡</span> 12-Week Deployment</span>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â• -->
+<footer role="contentinfo">
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="nav-logo" style="font-size:1.1rem">
+        <div class="nav-logo-box" aria-hidden="true">360</div>
+        INNOVERSE <span>&nbsp;360</span>
+      </div>
+      <p>Transforming enterprise operations with AI-powered supply chain, smart factory automation, and Industry 4.0 ERP solutions for manufacturers and distributors worldwide.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="#dv">AI Supply Chain</a></li>
+        <li><a href="#pkg">Package Intelligence</a></li>
+        <li><a href="#sf">Smart Factory</a></li>
+        <li><a href="#auto">Digital Twin</a></li>
+        <li><a href="#analytics">Analytics</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Platform</h4>
+      <ul>
+        <li><a href="#auto">Microsoft Dynamics 365</a></li>
+        <li><a href="#auto">SAP Integration</a></li>
+        <li><a href="#auto">ERPNext / Odoo</a></li>
+        <li><a href="#auto">Azure & AWS</a></li>
+        <li><a href="#auto">IoT & Edge AI</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Case Studies</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#cta">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div class="ft-copy">Â© 2025 Innoverse 360. All rights reserved. Chennai, India.</div>
+    <div class="ft-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     JAVASCRIPT ENGINE
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<script>
+(function() {
+  'use strict';
+
+  /* â”€â”€â”€ CONSTANTS â”€â”€â”€ */
+  const TOTAL_FRAMES = 297;
+  const FRAME_BASE   = './Source/ezgif-frame-';
+
+  /* â”€â”€â”€ STORY CHAPTERS â”€â”€â”€ */
+  const CHAPTERS = [
+    { start: 0,    end: 0.15, tag: 'Chapter 01 â€” Physical Logistics',     h2: 'Every Journey<br>Begins Here',                      sub: 'A truck on a desert highway carries more than cargo. It carries the weight of enterprise decisions and customer trust.', glow: false, pip: 0 },
+    { start: 0.15, end: 0.28, tag: 'Chapter 02 â€” Digital Visibility',     h2: 'See Everything.<br><span class="grad">In Real Time.</span>', sub: 'GPS precision meets predictive AI. Every shipment tracked, every anomaly detected before it causes disruption.', glow: false, pip: 1 },
+    { start: 0.28, end: 0.44, tag: 'Chapter 03 â€” AI Awakening',           h2: 'The Moment<br><span class="grad">Intelligence Activates</span>', sub: 'When the doors open, a new world appears. Physical cargo transforms into live enterprise intelligence.', glow: true, pip: 2 },
+    { start: 0.44, end: 0.62, tag: 'Chapter 04 â€” Package Intelligence',   h2: 'Every Package<br><span class="grad">Has a Story</span>', sub: 'Barcode. Destination. Risk. Quality. Carbon. AI reads 15 intelligence layers in milliseconds.', glow: false, pip: 3 },
+    { start: 0.62, end: 0.80, tag: 'Chapter 05 â€” Connected Intelligence', h2: 'Data Flows<br><span class="grad">Like Light</span>', sub: 'AI panels stream route analysis, quality scores, and predictive insights â€” unified in one platform.', glow: false, pip: 4 },
+    { start: 0.80, end: 1.00, tag: 'Chapter 06 â€” Autonomous Factory',     h2: 'The Factory<br><span class="grad">of the Future</span>', sub: 'Robots, AMRs, conveyors, digital twins â€” all orchestrated by Innoverse 360 into one seamless enterprise.', glow: false, pip: 5 }
+  ];
+
+  /* â”€â”€â”€ STATE â”€â”€â”€ */
+  let loadedImages   = {};
+  let loadedCount    = 0;
+  let currentChapter = 0;
+  let currentFrame   = 1;
+  let mouseX = window.innerWidth / 2;
+  let mouseY = window.innerHeight / 2;
+  let rafRunning     = false;
+  let chartsInited   = false;
+
+  /* â”€â”€â”€ HELPERS â”€â”€â”€ */
+  function frameSrc(n) {
+    return FRAME_BASE + String(n).padStart(3, '0') + '.jpg';
+  }
+
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+  /* â”€â”€â”€ LOADING â”€â”€â”€ */
+  const loaderEl = document.getElementById('loader');
+  const barEl    = document.getElementById('ld-bar');
+  const pctEl    = document.getElementById('ld-pct');
+
+  function updateLoader(p) {
+    const pct = Math.floor(p * 100);
+    barEl.style.width = pct + '%';
+    pctEl.textContent = pct + '%';
+  }
+
+  function hideLoader() {
+    loaderEl.classList.add('gone');
+    setTimeout(() => { loaderEl.style.display = 'none'; }, 1000);
+    startApp();
+  }
+
+  // Preload frames in priority order: key frames first, then fill
+  function preloadFrames() {
+    const KEY_FRAMES = [1,15,30,50,70,90,100,110,120,140,150,165,180,200,210,225,240,250,265,280,297];
+    let phase2Started = false;
+
+    function phaseTwo() {
+      for (let i = 1; i <= TOTAL_FRAMES; i++) {
+        if (!loadedImages[i]) loadOne(i);
+      }
+    }
+
+    function loadOne(i) {
+      const img = new Image();
+      img.onload = img.onerror = () => {
+        loadedImages[i] = img;
+        loadedCount++;
+        updateLoader(loadedCount / TOTAL_FRAMES);
+        if (loadedCount >= KEY_FRAMES.length && !phase2Started) {
+          phase2Started = true;
+          hideLoader(); // Show page after key frames
+          phaseTwo();
+        }
+        if (loadedCount >= TOTAL_FRAMES) { /* all done */ }
+      };
+      img.src = frameSrc(i);
+    }
+
+    KEY_FRAMES.forEach(i => loadOne(i));
+  }
+
+  /* â”€â”€â”€ START APP â”€â”€â”€ */
+  function startApp() {
+    initLenis();
+    initGSAP();
+    initParticles();
+    initNav();
+    initCursor();
+    initProgressBar();
+    initFAQ();
+    initMagneticButtons();
+    initHeroParallax();
+  }
+
+  /* â”€â”€â”€ LENIS SMOOTH SCROLL â”€â”€â”€ */
+  let lenis;
+  function initLenis() {
+    // Use simple smooth scroll if Lenis unavailable
+    try {
+      if (window.Lenis) {
+        lenis = new Lenis({ lerp: 0.08, smoothWheel: true });
+        function raf(time) {
+          lenis.raf(time);
+          if (typeof gsap !== 'undefined') ScrollTrigger.update();
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      }
+    } catch(e) {}
+  }
+
+  /* â”€â”€â”€ GSAP ANIMATIONS â”€â”€â”€ */
+  function initGSAP() {
+    if (typeof gsap === 'undefined') { fallbackAnimate(); return; }
+    gsap.registerPlugin(ScrollTrigger);
+
+    /* Hero entrance */
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.to('#hero-badge', { opacity:1, y:0, duration:.8 }, .3)
+      .to('.hero-h1',    { opacity:1, y:0, duration:.9 }, .5)
+      .to('.hero-sub',   { opacity:1, y:0, duration:.8 }, .7)
+      .to('.hero-btns',  { opacity:1, y:0, duration:.7 }, .85)
+      .to('.hero-chips', { opacity:1, y:0, duration:.7 }, .95);
+
+    /* Scroll-driven Image Sequence */
+    const seqEl  = document.getElementById('cseq');
+    const seqImg = document.getElementById('seq-img');
+    const seqText= document.getElementById('seq-text');
+    const seqGlow= document.getElementById('seq-glow');
+    const seqFn  = document.getElementById('seq-fn');
+
+    // Set cinematic sequence height dynamically
+    seqEl.style.height = (TOTAL_FRAMES * 18) + 'px'; // ~5346px for smooth scrub
+
+    ScrollTrigger.create({
+      trigger: '#cseq',
+      start: 'top top',
+      end: 'bottom bottom',
+      pin: '#cpin',
+      anticipatePin: 1,
+      scrub: 0.3,
+      onUpdate(self) {
+        const p = self.progress;
+        const frameNum = clamp(Math.round(p * (TOTAL_FRAMES - 1)) + 1, 1, TOTAL_FRAMES);
+
+        // Update image
+        if (frameNum !== currentFrame) {
+          currentFrame = frameNum;
+          const imgObj = loadedImages[frameNum];
+          if (imgObj) seqImg.src = imgObj.src;
+          else seqImg.src = frameSrc(frameNum);
+          if (seqFn) seqFn.textContent = String(frameNum).padStart(3,'0') + ' / 297';
+        }
+
+        // Determine chapter
+        const ch = CHAPTERS.findIndex(c => p >= c.start && p < c.end);
+        const idx = ch === -1 ? CHAPTERS.length - 1 : ch;
+
+        if (idx !== currentChapter) {
+          currentChapter = idx;
+          updateChapter(CHAPTERS[idx]);
+        }
+
+        // Glow for AI Awakening
+        if (seqGlow) {
+          if (p > 0.28 && p < 0.44) seqGlow.classList.add('active');
+          else seqGlow.classList.remove('active');
+        }
+      }
+    });
+
+    /* Fade-up elements */
+    document.querySelectorAll('.fade-up').forEach(el => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 88%',
+        onEnter() {
+          gsap.to(el, { opacity:1, y:0, duration:.8, ease:'power3.out' });
+        }
+      });
+    });
+
+    /* Fade-in elements */
+    document.querySelectorAll('.fade-in').forEach(el => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 85%',
+        onEnter() {
+          gsap.to(el, { opacity:1, duration:1, ease:'power2.out' });
+        }
+      });
+    });
+
+    /* Package AI cards stagger */
+    ScrollTrigger.create({
+      trigger: '#ai-cards',
+      start: 'top 75%',
+      onEnter() {
+        document.querySelectorAll('.ai-card').forEach((card, i) => {
+          const delay = parseInt(card.dataset.delay || 0);
+          setTimeout(() => card.classList.add('vis'), delay);
+        });
+      }
+    });
+
+    /* Counter animations */
+    document.querySelectorAll('.counter').forEach(el => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 85%',
+        once: true,
+        onEnter() { animateCounter(el); }
+      });
+    });
+
+    /* Charts init on scroll */
+    ScrollTrigger.create({
+      trigger: '#analytics',
+      start: 'top 80%',
+      once: true,
+      onEnter() {
+        if (!chartsInited) { chartsInited = true; initCharts(); }
+      }
+    });
+
+  }
+
+  /* â”€â”€â”€ CHAPTER TRANSITION â”€â”€â”€ */
+  function updateChapter(ch) {
+    const tagEl = document.getElementById('seq-ch-tag');
+    const h2El  = document.getElementById('seq-h2');
+    const subEl = document.getElementById('seq-sub');
+    const textWrap = document.getElementById('seq-text');
+
+    // Quick fade out
+    textWrap.classList.remove('visible');
+
+    setTimeout(() => {
+      if (tagEl) tagEl.textContent = ch.tag;
+      if (h2El)  h2El.innerHTML   = ch.h2;
+      if (subEl) subEl.textContent = ch.sub;
+      textWrap.classList.add('visible');
+    }, 180);
+
+    // Update pips
+    for (let i = 0; i < 6; i++) {
+      const pip = document.getElementById('pip' + i);
+      if (pip) pip.classList.toggle('active', i === ch.pip);
+    }
+  }
+
+  /* â”€â”€â”€ COUNTER ANIMATION â”€â”€â”€ */
+  function animateCounter(el) {
+    const target = parseFloat(el.dataset.target);
+    const dur = 2000;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / dur, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = target % 1 === 0
+        ? Math.round(ease * target).toLocaleString()
+        : (ease * target).toFixed(1);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  /* â”€â”€â”€ THREE.JS PARTICLES â”€â”€â”€ */
+  function initParticles() {
+    if (typeof THREE === 'undefined') return;
+    const canvas = document.getElementById('hero-canvas');
+    if (!canvas) return;
+
+    const scene    = new THREE.Scene();
+    const camera   = new THREE.PerspectiveCamera(60, canvas.offsetWidth / canvas.offsetHeight || 1, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(canvas.offsetWidth, canvas.offsetHeight);
+    camera.position.z = 6;
+
+    const COUNT = 1200;
+    const pos   = new Float32Array(COUNT * 3);
+    const col   = new Float32Array(COUNT * 3);
+    const vel   = new Float32Array(COUNT * 3);
+
+    for (let i = 0; i < COUNT; i++) {
+      pos[i*3]   = (Math.random() - .5) * 24;
+      pos[i*3+1] = (Math.random() - .5) * 14;
+      pos[i*3+2] = (Math.random() - .5) * 8;
+      vel[i*3]   = (Math.random() - .5) * .002;
+      vel[i*3+1] = (Math.random() - .5) * .002;
+      vel[i*3+2] = (Math.random() - .5) * .001;
+      const t = Math.random();
+      if (t < .5) { col[i*3]=0; col[i*3+1]=.78; col[i*3+2]=1; }
+      else if (t < .75) { col[i*3]=.29; col[i*3+1]=.36; col[i*3+2]=1; }
+      else { col[i*3]=.49; col[i*3+1]=.36; col[i*3+2]=1; }
+    }
+
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('color',    new THREE.BufferAttribute(col, 3));
+
+    const mat = new THREE.PointsMaterial({
+      size: .035, vertexColors: true,
+      transparent: true, opacity: .55,
+      blending: THREE.AdditiveBlending, depthWrite: false
+    });
+
+    const points = new THREE.Points(geo, mat);
+    scene.add(points);
+
+    let mx = 0, my = 0;
+    window.addEventListener('mousemove', e => {
+      mx = (e.clientX / window.innerWidth  - .5) * 2;
+      my = (e.clientY / window.innerHeight - .5) * 2;
+    });
+
+    function animate() {
+      if (!document.getElementById('hero')) return;
+      requestAnimationFrame(animate);
+      const p = geo.attributes.position;
+      for (let i = 0; i < COUNT; i++) {
+        p.array[i*3]   += vel[i*3];
+        p.array[i*3+1] += vel[i*3+1];
+        p.array[i*3+2] += vel[i*3+2];
+        if (Math.abs(p.array[i*3])   > 12) vel[i*3]   *= -1;
+        if (Math.abs(p.array[i*3+1]) > 7)  vel[i*3+1] *= -1;
+        if (Math.abs(p.array[i*3+2]) > 4)  vel[i*3+2] *= -1;
+      }
+      p.needsUpdate = true;
+      points.rotation.y += .00015 + mx * .00008;
+      points.rotation.x += .00008 + my * .00005;
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = canvas.offsetWidth / canvas.offsetHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(canvas.offsetWidth, canvas.offsetHeight);
+    });
+  }
+
+  /* â”€â”€â”€ NAV BEHAVIOR â”€â”€â”€ */
+  function initNav() {
+    const nav = document.getElementById('nav');
+    const ham = document.getElementById('hamburger');
+    const mob = document.getElementById('mob-menu');
+
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    if (ham) {
+      ham.addEventListener('click', () => {
+        mob.classList.toggle('open');
+        ham.classList.toggle('active');
+      });
+    }
+
+    mob && mob.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => mob.classList.remove('open'));
+    });
+  }
+
+  /* â”€â”€â”€ CUSTOM CURSOR â”€â”€â”€ */
+  function initCursor() {
+    const cg = document.getElementById('cg');
+    const cd = document.getElementById('cd');
+    if (!cg || !cd) return;
+
+    let cgX = mouseX, cgY = mouseY;
+    let cdX = mouseX, cdY = mouseY;
+
+    function moveCursor() {
+      cgX += (mouseX - cgX) * .08;
+      cgY += (mouseY - cgY) * .08;
+      cdX += (mouseX - cdX) * .18;
+      cdY += (mouseY - cdY) * .18;
+      cg.style.left = cgX + 'px';
+      cg.style.top  = cgY + 'px';
+      cd.style.left = cdX + 'px';
+      cd.style.top  = cdY + 'px';
+      requestAnimationFrame(moveCursor);
+    }
+    moveCursor();
+
+    window.addEventListener('mousemove', e => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+    });
+
+    document.querySelectorAll('a,button,.btn-p,.btn-g,.nav-cta,.mc,.sys-node,.m-card,.stat-row,.faq-q').forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('btn-hover'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('btn-hover'));
+    });
+  }
+
+  /* â”€â”€â”€ PROGRESS BAR â”€â”€â”€ */
+  function initProgressBar() {
+    const pb = document.getElementById('pb');
+    if (!pb) return;
+    window.addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      pb.style.width = (window.scrollY / max * 100) + '%';
+    });
+  }
+
+  /* â”€â”€â”€ HERO PARALLAX â”€â”€â”€ */
+  function initHeroParallax() {
+    const heroImg = document.getElementById('hero-img');
+    if (!heroImg) return;
+    window.addEventListener('mousemove', e => {
+      const x = (e.clientX / window.innerWidth  - .5) * 12;
+      const y = (e.clientY / window.innerHeight - .5) * 8;
+      heroImg.style.transform = `scale(1.08) translate(${x}px,${y}px)`;
+    });
+  }
+
+  /* â”€â”€â”€ FAQ ACCORDION â”€â”€â”€ */
+  function initFAQ() {
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const ans   = btn.nextElementSibling;
+        const isOpen = btn.classList.contains('open');
+        document.querySelectorAll('.faq-q.open').forEach(b => {
+          b.classList.remove('open');
+          b.setAttribute('aria-expanded','false');
+          b.nextElementSibling.style.maxHeight = '0';
+        });
+        if (!isOpen) {
+          btn.classList.add('open');
+          btn.setAttribute('aria-expanded','true');
+          ans.style.maxHeight = ans.scrollHeight + 'px';
+        }
+      });
+    });
+  }
+
+  /* â”€â”€â”€ MAGNETIC BUTTONS â”€â”€â”€ */
+  function initMagneticButtons() {
+    document.querySelectorAll('.btn-p,.btn-g,.nav-cta').forEach(btn => {
+      btn.addEventListener('mousemove', e => {
+        const r = btn.getBoundingClientRect();
+        const x = (e.clientX - r.left - r.width  / 2) * .25;
+        const y = (e.clientY - r.top  - r.height / 2) * .25;
+        btn.style.transform = `translate(${x}px,${y}px)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+  }
+
+  /* â”€â”€â”€ CHART.JS DASHBOARDS â”€â”€â”€ */
+  function initCharts() {
+    if (typeof Chart === 'undefined') return;
+
+    const G = Chart.defaults.color = 'rgba(255,255,255,.5)';
+    Chart.defaults.borderColor = 'rgba(255,255,255,.06)';
+    const P = '#00C8FF', S = '#4B7BFF', A = '#7E5CFF', G2 = '#22c55e', AM = '#f59e0b';
+
+    /* OEE Line Chart */
+    new Chart(document.getElementById('chart-oee'), {
+      type: 'line',
+      data: {
+        labels: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+        datasets: [{
+          label: 'OEE %', data: [78,81,80,84,86,85,89,90,88,92,93,94],
+          borderColor: P, backgroundColor: 'rgba(0,200,255,.08)',
+          fill: true, tension: .4, borderWidth: 2, pointRadius: 3, pointBackgroundColor: P
+        }]
+      },
+      options: { ...chartBase(), scales: { y: { min: 70, max: 100, ticks: { color: 'rgba(255,255,255,.4)', callback: v => v+'%' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+
+    /* Throughput Bar */
+    new Chart(document.getElementById('chart-tp'), {
+      type: 'bar',
+      data: {
+        labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+        datasets: [
+          { label: 'Actual', data: [2900,3100,2850,3200,3150,2700,3000], backgroundColor: 'rgba(0,200,255,.6)', borderRadius: 4 },
+          { label: 'Forecast', data: [3000,3050,3000,3100,3200,2800,3100], backgroundColor: 'rgba(126,92,255,.4)', borderRadius: 4 }
+        ]
+      },
+      options: { ...chartBase(), scales: { y: { ticks: { color: 'rgba(255,255,255,.4)' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+
+    /* Inventory Donut */
+    new Chart(document.getElementById('chart-inv'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Raw Materials','WIP','Finished Goods','Spare Parts'],
+        datasets: [{ data: [30,20,38,12], backgroundColor: [P, S, A, G2], borderWidth: 0, hoverOffset: 6 }]
+      },
+      options: { ...chartBase(), cutout: '68%', plugins: { legend: { display: true, position: 'bottom', labels: { color: 'rgba(255,255,255,.5)', padding: 14, font: { size: 11 } } } } }
+    });
+
+    /* Machine Health Radar */
+    new Chart(document.getElementById('chart-mh'), {
+      type: 'radar',
+      data: {
+        labels: ['Vibration','Temp','Pressure','Speed','Lubrication','Power'],
+        datasets: [
+          { label: 'Actual', data: [92,88,95,91,87,94], backgroundColor: 'rgba(0,200,255,.15)', borderColor: P, borderWidth: 2, pointBackgroundColor: P },
+          { label: 'Baseline', data: [80,80,80,80,80,80], backgroundColor: 'rgba(255,255,255,.04)', borderColor: 'rgba(255,255,255,.2)', borderWidth: 1, borderDash: [4,4], pointRadius: 0 }
+        ]
+      },
+      options: { ...chartBase(), scales: { r: { grid: { color: 'rgba(255,255,255,.07)' }, ticks: { display: false }, pointLabels: { color: 'rgba(255,255,255,.5)', font: { size: 11 } } } } }
+    });
+
+    /* Fulfillment Line */
+    new Chart(document.getElementById('chart-fl'), {
+      type: 'line',
+      data: {
+        labels: ['Q1 23','Q2 23','Q3 23','Q4 23','Q1 24','Q2 24'],
+        datasets: [{
+          label: 'On-Time %', data: [94,95.5,96,97,98.2,99.7],
+          borderColor: G2, backgroundColor: 'rgba(34,197,94,.08)',
+          fill: true, tension: .4, borderWidth: 2, pointRadius: 4, pointBackgroundColor: G2
+        }]
+      },
+      options: { ...chartBase(), scales: { y: { min: 90, max: 100, ticks: { color: 'rgba(255,255,255,.4)', callback: v => v+'%' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+
+    /* Carbon Bar */
+    new Chart(document.getElementById('chart-co'), {
+      type: 'bar',
+      data: {
+        labels: ['Logistics','Factory','Packaging','Data Ctrs','Office','Offset'],
+        datasets: [{
+          label: 'COâ‚‚ tonnes',
+          data: [420, 380, 95, 65, 30, -180],
+          backgroundColor: ctx => ctx.raw < 0 ? 'rgba(34,197,94,.7)' : 'rgba(0,200,255,.5)',
+          borderRadius: 4
+        }]
+      },
+      options: { ...chartBase(), scales: { y: { ticks: { color: 'rgba(255,255,255,.4)' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+  }
+
+  function chartBase() {
+    return {
+      responsive: true,
+      maintainAspectRatio: false,
+      animation: { duration: 1400, easing: 'easeOutQuart' },
+      plugins: { legend: { display: false } }
+    };
+  }
+
+  /* â”€â”€â”€ FALLBACK (no GSAP) â”€â”€â”€ */
+  function fallbackAnimate() {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.transition = 'opacity .8s ease, transform .8s ease';
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: .1 });
+    document.querySelectorAll('.fade-up,.fade-in').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(40px)';
+      obs.observe(el);
+    });
+    document.querySelectorAll('.hero-badge,.hero-h1,.hero-sub,.hero-btns,.hero-chips').forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+    });
+  }
+
+  /* â”€â”€â”€ BOOT â”€â”€â”€ */
+  preloadFrames();
+
+})();
+</script>
+
+</body>
+</html>
+

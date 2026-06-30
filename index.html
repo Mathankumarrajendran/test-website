@@ -1,0 +1,3478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innoverse 360 | Global ERP, Digital Transformation & Supply Chain Solutions</title>
+<meta name="description" content="Innoverse 360 is a leading digital transformation partner. We specialize in Microsoft Dynamics 365, SAP S/4HANA, ERPNext, Odoo, and custom enterprise AI solutions across India.">
+<meta name="keywords" content="Microsoft Dynamics 365, SAP S/4HANA, ERPNext, Odoo ERP, custom ERP, digital transformation, e-invoicing GST compliance, supply chain analytics, Chennai Tamil Nadu India">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.innoverse360.com/">
+<meta property="og:title" content="Innoverse 360 | Global ERP & Digital Transformation Solutions">
+<meta property="og:description" content="Transform your enterprise operations with certified experts across Dynamics 365, SAP, ERPNext, Odoo, and custom AI integrations. Book a free assessment today.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.innoverse360.com/">
+<meta property="og:image" content="https://www.innoverse360.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Innoverse 360 | Global ERP & Digital Transformation Solutions">
+<meta name="twitter:description" content="Orchestrate operations with a unified enterprise core. Dynamics 365, SAP, ERPNext, Odoo, and custom AI agents.">
+
+<!-- Schema: Organization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Innoverse 360",
+  "url": "https://www.innoverse360.com",
+  "description": "Global ERP implementation and digital transformation consulting. Certified partner for Microsoft Dynamics, SAP, Odoo, and ERPNext.",
+  "areaServed": "Worldwide",
+  "serviceType": ["ERP Implementation", "Supply Chain Optimization", "Warehouse Management", "Digital Transformation", "GST e-Invoicing Compliance"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "sameAs": ["https://www.linkedin.com/company/innoverse360"]
+}
+</script>
+
+<!-- Schema: FAQPage (AEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which ERP platforms does Innoverse 360 specialize in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Innoverse 360 provides certified implementation and consulting across Microsoft Dynamics 365, SAP S/4HANA, Odoo Enterprise, and ERPNext (Frappe). We also build bespoke Custom ERP systems when off-the-shelf software doesn't fit your proprietary workflows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a typical ERP implementation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Implementation timelines depend on complexity. A mid-market ERPNext or Odoo project typically takes 12–16 weeks. A large-scale enterprise Microsoft Dynamics 365 Finance & Operations or SAP S/4HANA migration ranges from 24–40 weeks, following our structured discovery, blueprinting, configuration, and UAT sprints."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does your ERP solution support Indian GST compliance natively?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, completely. Our implementations include full localizations for Indian statutory compliance: automated e-invoicing (NIC portal API), E-Way bill generation, GST ledger reconciliation (GSTR-1, GSTR-2B, GSTR-3B), TDS/TCS ledger routing, and localized payroll statutory calculations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Innoverse E-Invoicing and how does it integrate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Innoverse E-Invoicing is our proprietary compliance middleware. It integrates directly with government NIC/IRP portals via secure API nodes, allowing your ERP database to auto-generate IRN QR codes and register E-Way bills instantly upon booking sales invoices, without manual portal uploads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you integrate our ERP with external logistics providers and shipping aggregators?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our Shipping Integrations Hub connects major ERP databases with multiple domestic and global shipping carriers (including Delhivery, Shiprocket, Blue Dart, DHL). It automatically compares freight rates, creates booking labels, and syncs live shipment tracking coordinates back to your ERP sales records."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+<!-- CDN Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+<style>
+/* ── DESIGN SYSTEM — INNOVERSE 360 ── */
+:root {
+  --bg: #040404;
+  --primary: #00C8FF;
+  --secondary: #4B7BFF;
+  --accent: #7E5CFF;
+  --glass: rgba(255,255,255,.06);
+  --glass-b: rgba(255,255,255,.1);
+  --glow: rgba(0,200,255,.45);
+  --text: #fff;
+  --muted: rgba(255,255,255,.55);
+  --dim: rgba(255,255,255,.3);
+  --green: #22c55e;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --cyan: #06b6d4;
+  --blue2: #2563eb;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: auto; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  cursor: none;
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: 'Outfit', sans-serif; font-weight: 900; line-height: 1.05; letter-spacing: -.035em; }
+h4, h5 { font-family: 'Syne', sans-serif; line-height: 1.1; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+button { font-family: 'DM Sans', sans-serif; }
+
+/* ── LOADING SCREEN ── */
+#loader {
+  position: fixed; inset: 0; z-index: 9999;
+  background: #000;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
+  transition: opacity .9s ease, visibility .9s ease;
+}
+#loader.gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.ld-logo {
+  font-family: 'Syne', sans-serif; font-size: 1.8rem; font-weight: 800;
+  letter-spacing: -.04em; color: #fff;
+  display: flex; align-items: center; gap: 12px;
+}
+.ld-logo-box {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex; align-items: center; justify-content: center;
+  font-size: .75rem; font-weight: 800; color: #fff;
+}
+.ld-logo span { color: var(--primary); }
+.ld-bar-wrap {
+  width: 240px; height: 2px; border-radius: 2px;
+  background: rgba(255,255,255,.08); overflow: hidden;
+}
+.ld-bar {
+  height: 100%; width: 0%; border-radius: 2px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transition: width .08s linear;
+}
+.ld-status {
+  font-size: .7rem; color: rgba(255,255,255,.35);
+  letter-spacing: .12em; text-transform: uppercase;
+  display: flex; gap: .5rem;
+}
+.ld-pct { color: var(--primary); }
+
+/* ── CURSOR ── */
+#cg {
+  position: fixed; width: 500px; height: 500px; border-radius: 50%;
+  pointer-events: none; z-index: 9990;
+  background: radial-gradient(circle, rgba(0,200,255,.07) 0%, transparent 70%);
+  transform: translate(-50%,-50%);
+  transition: opacity .3s;
+}
+#cd {
+  position: fixed; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--primary); pointer-events: none; z-index: 9991;
+  transform: translate(-50%,-50%);
+  box-shadow: 0 0 12px var(--primary), 0 0 24px rgba(0,200,255,.4);
+  transition: transform .15s, width .2s, height .2s;
+}
+body.btn-hover #cd { width: 40px; height: 40px; background: rgba(0,200,255,.2); box-shadow: 0 0 30px rgba(0,200,255,.5); }
+
+/* ── PROGRESS BAR ── */
+#pb {
+  position: fixed; top: 0; left: 0; height: 2px; z-index: 1001;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  width: 0%; transition: width .05s linear;
+}
+
+/* ── NAVIGATION ── */
+#nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+  padding: 0 5%; height: 72px;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: background .4s, backdrop-filter .4s, border-color .4s;
+  border-bottom: 1px solid transparent;
+}
+#nav.scrolled {
+  background: rgba(4,4,4,.88);
+  backdrop-filter: blur(28px) saturate(1.5);
+  border-bottom-color: rgba(255,255,255,.06);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800;
+  letter-spacing: -.04em; color: #fff;
+}
+.nav-logo-box {
+  width: 36px; height: 36px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex; align-items: center; justify-content: center;
+  font-size: .65rem; font-weight: 800; color: #fff; flex-shrink: 0;
+}
+.nav-logo span { color: var(--primary); }
+.nav-links { display: flex; align-items: center; gap: 1.5rem; list-style: none; }
+.nav-links a {
+  font-size: .8rem; font-weight: 500;
+  color: rgba(255,255,255,.6); transition: color .2s;
+  cursor: pointer;
+}
+.nav-links a:hover { color: #fff; }
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff; padding: 9px 22px; border-radius: 50px;
+  font-size: .8rem; font-weight: 600; font-family: 'Syne', sans-serif;
+  transition: all .3s;
+  box-shadow: 0 0 24px rgba(0,200,255,.2);
+}
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 0 40px rgba(0,200,255,.4); }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 5px; background: none; border: none; }
+.hamburger span { display: block; width: 22px; height: 2px; background: #fff; border-radius: 2px; transition: all .3s; }
+.mob-menu {
+  display: none; position: fixed; top: 72px; left: 0; right: 0;
+  background: rgba(4,4,4,.97); backdrop-filter: blur(28px);
+  z-index: 899; padding: 1.5rem 5%; border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.mob-menu.open { display: flex; flex-direction: column; gap: 1rem; }
+.mob-menu a {
+  color: rgba(255,255,255,.7); font-size: 1rem; font-weight: 500;
+  padding: .6rem 0; border-bottom: 1px solid rgba(255,255,255,.05);
+}
+
+/* ── HERO ── */
+#hero {
+  height: 100vh; position: relative;
+  display: flex; align-items: center; overflow: hidden;
+}
+#hero-canvas { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.hero-bg { position: absolute; inset: 0; z-index: 0; }
+.hero-bg img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .05s linear;
+  transform-origin: center;
+  will-change: transform;
+}
+.hero-ov {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(135deg, rgba(4,4,4,.9) 0%, rgba(4,4,4,.65) 50%, rgba(0,20,50,.4) 100%);
+}
+.hero-aurora {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 60% at 85% 15%, rgba(0,200,255,.1) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 15% 85%, rgba(126,92,255,.1) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 30% at 50% 50%, rgba(75,123,255,.05) 0%, transparent 70%);
+}
+.hero-noise {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: .03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+.hero-content {
+  position: relative; z-index: 3;
+  max-width: 1280px; margin: 0 auto; padding: 0 5%; width: 100%;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(0,200,255,.1); border: 1px solid rgba(0,200,255,.25);
+  color: var(--primary); font-size: .68rem; font-weight: 600;
+  padding: 6px 16px; border-radius: 50px;
+  text-transform: uppercase; letter-spacing: .12em;
+  margin-bottom: 1.5rem; opacity: 0; transform: translateY(20px);
+}
+.badge-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--primary); animation: blink 2s infinite;
+}
+@keyframes blink { 0%, 100% { opacity: 1 } 50% { opacity: .2 } }
+.hero-h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.8rem, 5.5vw, 5.2rem); font-weight: 900;
+  letter-spacing: -.05em; line-height: 1.02;
+  color: rgba(255, 255, 255, 0.88); margin-bottom: 1.5rem; max-width: 720px;
+  opacity: 0; transform: translateY(40px);
+  text-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+}
+.hero-h1 .grad {
+  background: linear-gradient(135deg, #00C8FF 0%, #4B7BFF 50%, #7E5CFF 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  font-weight: 900;
+  opacity: 1;
+  filter: drop-shadow(0 2px 20px rgba(0, 200, 255, 0.45));
+}
+.hero-sub {
+  font-size: 1.05rem; color: var(--muted); line-height: 1.75;
+  max-width: 500px; margin-bottom: 2.5rem; font-weight: 300;
+  opacity: 0; transform: translateY(30px);
+}
+.hero-btns {
+  display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem;
+  opacity: 0; transform: translateY(20px);
+}
+.btn-p {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff; padding: 14px 32px; border-radius: 50px;
+  font-size: .9rem; font-weight: 600; font-family: 'Syne', sans-serif;
+  border: none; cursor: none;
+  transition: all .3s; box-shadow: 0 0 30px rgba(0,200,255,.25);
+}
+.btn-p:hover { transform: translateY(-2px); box-shadow: 0 0 50px rgba(0,200,255,.5); }
+.btn-g {
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1px solid rgba(255,255,255,.15); color: rgba(255,255,255,.8);
+  padding: 14px 32px; border-radius: 50px;
+  font-size: .9rem; font-weight: 500; cursor: none;
+  transition: all .3s; background: rgba(255,255,255,.04);
+}
+.btn-g:hover { border-color: rgba(255,255,255,.35); color: #fff; background: rgba(255,255,255,.08); }
+.hero-chips {
+  display: flex; gap: 12px; flex-wrap: wrap;
+  opacity: 0; transform: translateY(15px);
+}
+.chip {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08);
+  padding: 6px 14px; border-radius: 50px;
+  font-size: .72rem; font-weight: 500; color: var(--muted);
+}
+.chip-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--primary); }
+.scroll-ind {
+  position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
+  z-index: 3; display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,.25); font-size: .65rem; letter-spacing: .12em; text-transform: uppercase;
+}
+.scroll-mouse {
+  width: 22px; height: 34px; border: 1.5px solid rgba(255,255,255,.2);
+  border-radius: 11px; display: flex; justify-content: center; padding-top: 7px;
+}
+.scroll-wheel {
+  width: 4px; height: 4px; border-radius: 50%; background: var(--primary);
+  animation: wheel 2s infinite;
+}
+@keyframes wheel { 0% { opacity: 1; transform: translateY(0); } 80% { opacity: 0; transform: translateY(12px); } 100% { opacity: 0; } }
+
+/* ── SECTION COMMONS ── */
+.s-wrap { max-width: 1280px; margin: 0 auto; padding: 120px 5%; }
+.s-tag {
+  display: inline-flex; align-items: center; gap: 10px;
+  color: var(--primary); font-size: .68rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .14em; margin-bottom: 1rem;
+}
+.s-tag::before { content: ''; width: 28px; height: 1px; background: var(--primary); }
+.s-h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2rem, 3.5vw, 3.2rem); font-weight: 900;
+  letter-spacing: -.04em; margin-bottom: 1.2rem;
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+.s-h2 .grad {
+  background: linear-gradient(135deg, #00C8FF 0%, #7E5CFF 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  font-weight: 900;
+  opacity: 1;
+  filter: drop-shadow(0 2px 15px rgba(0, 200, 255, 0.4));
+}
+.s-sub { font-size: .95rem; color: var(--muted); line-height: 1.75; max-width: 500px; }
+.fade-up { opacity: 0; transform: translateY(50px); }
+.fade-in { opacity: 0; }
+
+/* ── CHALLENGE (DIGITAL VISIBILITY) ── */
+#dv { background: rgba(255,255,255,.01); border-top: 1px solid rgba(255,255,255,.04); border-bottom: 1px solid rgba(255,255,255,.04); }
+.dv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+.dv-img { position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 16/11; }
+.dv-img img { width: 100%; height: 100%; object-fit: cover; }
+.dv-img::after {
+  content: ''; position: absolute; inset: 0; border-radius: 20px;
+  border: 1px solid rgba(255,255,255,.1); pointer-events: none;
+}
+.dv-glow {
+  position: absolute; bottom: -50px; right: -50px;
+  width: 250px; height: 250px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(0,200,255,.25) 0%, transparent 70%);
+}
+.dv-glow-b {
+  position: absolute; top: -30px; left: -30px;
+  width: 180px; height: 180px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(126,92,255,.2) 0%, transparent 70%);
+}
+.floating-badge {
+  position: absolute; background: rgba(4,4,4,.85);
+  border: 1px solid rgba(0,200,255,.25); border-radius: 10px;
+  padding: 10px 14px; backdrop-filter: blur(20px);
+  animation: float 4s ease-in-out infinite;
+}
+.floating-badge.top-r { top: 20px; right: 20px; animation-delay: .5s; }
+.floating-badge.bot-l { bottom: 20px; left: 20px; animation-delay: 1.5s; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.fb-label { font-size: .58rem; color: var(--primary); text-transform: uppercase; letter-spacing: .1em; font-weight: 600; }
+.fb-val { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800; color: #fff; }
+.stat-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+.stat-row {
+  display: flex; align-items: center; gap: 1rem;
+  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.06);
+  border-radius: 12px; padding: 1rem 1.25rem;
+  transition: all .3s;
+}
+.stat-row:hover { background: rgba(0,200,255,.06); border-color: rgba(0,200,255,.2); }
+.st-icon {
+  width: 44px; height: 44px; border-radius: 11px; flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(0,200,255,.12), rgba(75,123,255,.12));
+  display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+}
+.st-num { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 800; color: var(--primary); }
+.st-lbl { font-size: .78rem; color: var(--muted); }
+
+/* ── CINEMATIC SCROLL SEQUENCE ── */
+#cseq { position: relative; }
+#cpin {
+  position: sticky; top: 0; height: 100vh;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+#seq-img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; z-index: 0;
+  transition: opacity .05s linear;
+}
+.seq-ov {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(4,4,4,.35) 0%,
+    rgba(4,4,4,.05) 40%,
+    rgba(4,4,4,.05) 60%,
+    rgba(4,4,4,.75) 100%
+  );
+}
+.seq-text-wrap {
+  position: relative; z-index: 2;
+  text-align: center; padding: 0 5%;
+  max-width: 800px;
+}
+.seq-chapter-tag {
+  font-size: .65rem; font-weight: 600; color: var(--primary);
+  text-transform: uppercase; letter-spacing: .18em;
+  margin-bottom: 1rem; display: block;
+  text-shadow: 0 0 20px rgba(0,200,255,.5);
+  opacity: 0; transform: translateY(20px); transition: all .6s;
+}
+.seq-h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.2rem, 4.5vw, 4.2rem); font-weight: 900;
+  letter-spacing: -.04em; color: rgba(255, 255, 255, 0.88); margin-bottom: 1.2rem;
+  text-shadow: 0 4px 40px rgba(0,0,0,.6);
+  opacity: 0; transform: translateY(30px); transition: all .6s .1s;
+}
+.seq-h2 .grad {
+  background: linear-gradient(135deg, #00C8FF 0%, #7E5CFF 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  font-weight: 900;
+  opacity: 1;
+  filter: drop-shadow(0 2px 20px rgba(0, 200, 255, 0.4));
+}
+.seq-sub {
+  font-size: .95rem; color: rgba(255,255,255,.7);
+  max-width: 540px; margin: 0 auto; line-height: 1.75;
+  text-shadow: 0 2px 20px rgba(0,0,0,.8);
+  opacity: 0; transform: translateY(20px); transition: all .6s .2s;
+}
+.seq-text-wrap.visible .seq-chapter-tag,
+.seq-text-wrap.visible .seq-h2,
+.seq-text-wrap.visible .seq-sub {
+  opacity: 1; transform: translateY(0);
+}
+.seq-progress {
+  position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+  z-index: 2; display: flex; gap: 8px; align-items: center;
+}
+.seq-pip {
+  height: 3px; border-radius: 2px;
+  background: rgba(255,255,255,.2); transition: all .4s;
+  width: 20px;
+}
+.seq-pip.active { background: var(--primary); width: 36px; }
+.seq-frame-num {
+  position: absolute; top: 24px; right: 24px; z-index: 2;
+  font-family: 'Syne', sans-serif; font-size: .7rem; font-weight: 700;
+  color: rgba(255,255,255,.3); letter-spacing: .1em;
+}
+.seq-glow-burst {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  z-index: 1; pointer-events: none;
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,200,255,0) 0%, transparent 70%);
+  transition: background 1s;
+}
+.seq-glow-burst.active {
+  background: radial-gradient(circle, rgba(0,200,255,.25) 0%, transparent 70%);
+  animation: burst 3s ease-in-out infinite;
+}
+@keyframes burst {
+  0%, 100% { transform: translate(-50%,-50%) scale(1); opacity: .6; }
+  50% { transform: translate(-50%,-50%) scale(1.3); opacity: .3; }
+}
+
+/* ── SUPPLY CHAIN (PACKAGE INTELLIGENCE) ── */
+#pkg {
+  position: relative; min-height: 100vh;
+  display: flex; align-items: center; overflow: hidden;
+}
+.pkg-bg { position: absolute; inset: 0; }
+.pkg-bg img { width: 100%; height: 100%; object-fit: cover; }
+.pkg-bg::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(4,4,4,.25) 0%,
+    rgba(4,4,4,.15) 40%,
+    rgba(4,4,4,.92) 100%
+  );
+}
+.pkg-cont {
+  position: relative; z-index: 2; width: 100%;
+  max-width: 1280px; margin: 0 auto; padding: 80px 5%;
+  display: flex; flex-direction: column; align-items: flex-end;
+}
+.pkg-header { text-align: right; margin-bottom: 2.5rem; max-width: 480px; }
+.pkg-header .s-sub { margin-left: auto; }
+.ai-cards-grid {
+  display: grid; grid-template-columns: repeat(3, 210px);
+  gap: 10px;
+}
+.ai-card {
+  background: rgba(4,4,4,.82);
+  border: 1px solid rgba(0,200,255,.18);
+  border-radius: 12px; padding: 14px 16px;
+  backdrop-filter: blur(24px);
+  opacity: 0; transform: translateY(25px) scale(.96);
+  transition: all .5s cubic-bezier(.22,1,.36,1);
+  position: relative; overflow: hidden;
+}
+.ai-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
+  opacity: .4;
+}
+.ai-card.vis { opacity: 1; transform: translateY(0) scale(1); }
+.ai-card:hover { border-color: rgba(0,200,255,.35); transform: translateY(-3px) scale(1)!important; }
+.ac-lbl {
+  font-size: .58rem; font-weight: 600; text-transform: uppercase;
+  letter-spacing: .12em; color: var(--primary); margin-bottom: 5px;
+}
+.ac-val {
+  font-family: 'Syne', sans-serif; font-size: .95rem;
+  font-weight: 700; color: #fff; line-height: 1.2;
+}
+.ac-sub { font-size: .7rem; color: var(--muted); margin-top: 2px; }
+.ac-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: .65rem; padding: 2px 8px; border-radius: 50px;
+  margin-top: 5px; font-weight: 600;
+}
+.ok { background: rgba(34,197,94,.12); color: var(--green); }
+.warn { background: rgba(245,158,11,.12); color: var(--amber); }
+.ai { background: rgba(0,200,255,.12); color: var(--primary); }
+
+/* ── PRODUCTION EXCELLENCE ── */
+#ci { padding: 120px 5%; }
+.ci-grid {
+  max-width: 1280px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;
+}
+.ci-img { position: relative; border-radius: 20px; overflow: hidden; }
+.ci-img img { width: 100%; display: block; }
+.ci-img::after {
+  content: ''; position: absolute; inset: 0; border-radius: 20px;
+  border: 1px solid rgba(255,255,255,.1); pointer-events: none;
+}
+.ci-oc {
+  position: absolute; background: rgba(4,4,4,.88);
+  border: 1px solid rgba(0,200,255,.22); border-radius: 10px;
+  padding: 10px 14px; backdrop-filter: blur(24px);
+  animation: float 5s ease-in-out infinite;
+}
+.ci-oc.tl { top: 16px; left: 16px; animation-delay: 0s; }
+.ci-oc.tr { top: 16px; right: 16px; animation-delay: 1.2s; }
+.ci-oc.bl { bottom: 16px; left: 16px; animation-delay: 2.5s; }
+.ci-oc-lbl { font-size: .58rem; color: var(--primary); text-transform: uppercase; letter-spacing: .1em; font-weight: 600; margin-bottom: 3px; }
+.ci-oc-val { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 800; color: #fff; }
+.metrics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.m-card {
+  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07);
+  border-radius: 14px; padding: 1.25rem; transition: all .3s;
+}
+.m-card:hover {
+  background: rgba(0,200,255,.05); border-color: rgba(0,200,255,.15);
+  transform: translateY(-3px);
+}
+.m-num {
+  font-family: 'Syne', sans-serif; font-size: 2rem;
+  font-weight: 800; color: var(--primary); line-height: 1; margin-bottom: 4px;
+}
+.m-unit { font-size: .85rem; color: var(--muted); font-weight: 400; }
+.m-lbl { font-size: .78rem; color: var(--muted); }
+.m-chg { font-size: .68rem; color: var(--green); margin-top: 4px; display: flex; align-items: center; gap: 4px; }
+
+/* ── WAREHOUSE MANAGEMENT ── */
+#sf {
+  position: relative; min-height: 100vh;
+  display: flex; align-items: center; overflow: hidden;
+}
+.sf-bg { position: absolute; inset: 0; }
+.sf-bg img { width: 100%; height: 100%; object-fit: cover; }
+.sf-ov {
+  position: absolute; inset: 0;
+  background: rgba(4,4,4,.72);
+}
+.sf-cont {
+  position: relative; z-index: 2; width: 100%;
+  max-width: 1280px; margin: 0 auto; padding: 80px 5%;
+}
+.sf-header { text-align: center; margin-bottom: 4rem; }
+.machine-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.mc {
+  background: rgba(0,200,255,.04);
+  border: 1px solid rgba(0,200,255,.14);
+  border-radius: 14px; padding: 1.5rem 1rem;
+  text-align: center; backdrop-filter: blur(20px);
+  transition: all .35s; position: relative; overflow: hidden;
+  cursor: default;
+}
+.mc::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .45s;
+}
+.mc:hover::before { transform: scaleX(1); }
+.mc:hover {
+  background: rgba(0,200,255,.1);
+  border-color: rgba(0,200,255,.3);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0,200,255,.1);
+}
+.mc-icon { font-size: 2.2rem; margin-bottom: .75rem; }
+.mc-name {
+  font-family: 'Syne', sans-serif; font-size: .88rem;
+  font-weight: 700; color: #fff; margin-bottom: 5px;
+}
+.mc-status {
+  font-size: .68rem; color: var(--green);
+  display: flex; align-items: center; justify-content: center; gap: 5px;
+}
+.sp { width: 5px; height: 5px; border-radius: 50%; background: var(--green); animation: blink 1.5s infinite; }
+.mc-count {
+  font-family: 'Syne', sans-serif; font-size: 1.6rem;
+  font-weight: 800; color: var(--primary); margin-top: .5rem;
+}
+.mc-unit { font-size: .68rem; color: var(--muted); }
+
+/* ── FINANCE & SYSTEMS INTEGRATION ── */
+#auto {
+  padding: 120px 5%; position: relative; overflow: hidden;
+}
+.auto-bg-img { position: absolute; inset: 0; pointer-events: none; }
+.auto-bg-img img { width: 100%; height: 100%; object-fit: cover; opacity: .08; }
+.auto-wrap { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; text-align: center; }
+.auto-aurora {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 50%, rgba(0,200,255,.07) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 80% 50%, rgba(126,92,255,.07) 0%, transparent 70%);
+}
+.systems-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1rem; margin-top: 4rem;
+}
+.sys-node {
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 18px; padding: 2rem 1rem;
+  transition: all .3s; cursor: default;
+  text-align: center;
+}
+.sys-node:hover {
+  background: rgba(75,123,255,.08);
+  border-color: rgba(75,123,255,.25);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(75,123,255,.1);
+}
+.sn-icon { font-size: 2.2rem; margin-bottom: .75rem; }
+.sn-name {
+  font-family: 'Syne', sans-serif; font-size: .9rem;
+  font-weight: 700; color: #fff; margin-bottom: 6px;
+}
+.sn-desc { font-size: .75rem; color: var(--muted); line-height: 1.55; }
+.connector-row {
+  display: flex; align-items: center; justify-content: center;
+  gap: 0; margin-top: 1.5rem; flex-wrap: wrap;
+}
+.c-chip {
+  background: rgba(0,200,255,.08);
+  border: 1px solid rgba(0,200,255,.18);
+  border-radius: 6px; padding: 6px 14px;
+  font-size: .72rem; font-weight: 600; color: var(--primary);
+  font-family: 'Syne', sans-serif;
+}
+.c-arrow {
+  font-size: 1rem; color: rgba(0,200,255,.4);
+  margin: 0 8px;
+}
+
+/* ── ANALYTICS ── */
+#analytics {
+  padding: 120px 5%;
+  background: rgba(255,255,255,.012);
+  border-top: 1px solid rgba(255,255,255,.05);
+}
+.a-wrap { max-width: 1280px; margin: 0 auto; }
+.kpi-row {
+  display: grid; grid-template-columns: repeat(6, 1fr);
+  gap: 1rem; margin-bottom: 3rem;
+}
+.kpi {
+  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07);
+  border-radius: 12px; padding: 1.25rem; text-align: center; transition: all .3s;
+}
+.kpi:hover { background: rgba(0,200,255,.05); border-color: rgba(0,200,255,.15); }
+.kpi-n {
+  font-family: 'Syne', sans-serif; font-size: 1.9rem;
+  font-weight: 800; color: var(--primary); display: block;
+}
+.kpi-l {
+  font-size: .67rem; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .08em; margin-top: 4px;
+}
+.charts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.cc {
+  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07);
+  border-radius: 16px; padding: 1.5rem;
+}
+.cc-title {
+  font-family: 'Syne', sans-serif; font-size: .82rem;
+  font-weight: 700; color: #fff; margin-bottom: 1rem;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.cc-badge {
+  font-size: .6rem; padding: 2px 8px; border-radius: 50px;
+  background: rgba(0,200,255,.12); color: var(--primary); font-weight: 600;
+}
+.cc-wrap { position: relative; height: 170px; }
+
+/* ── FAQ ── */
+#faq { padding: 120px 5%; }
+.faq-wrap { max-width: 800px; margin: 0 auto; }
+.faq-hd { text-align: center; margin-bottom: 4rem; }
+.faq-hd .s-sub { margin: 0 auto; }
+.faq-item { border-bottom: 1px solid rgba(255,255,255,.06); }
+.faq-q {
+  width: 100%; background: none; border: none; color: #fff;
+  font-family: 'Syne', sans-serif; font-size: .95rem; font-weight: 600;
+  text-align: left; padding: 1.5rem 0; cursor: none;
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  transition: color .2s;
+}
+.faq-q:hover { color: var(--primary); }
+.faq-ic { font-size: 1.1rem; flex-shrink: 0; color: var(--primary); transition: transform .35s; }
+.faq-q.open .faq-ic { transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height .45s ease; }
+.faq-a-in {
+  padding-bottom: 1.5rem; font-size: .88rem;
+  color: var(--muted); line-height: 1.75;
+}
+
+/* ── CTA & CONTACT ── */
+#cta {
+  padding: 140px 5%; position: relative; overflow: hidden;
+  border-top: 1px solid rgba(255,255,255,.05);
+}
+.cta-aurora {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 50% 60% at 25% 50%, rgba(0,200,255,.1) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 60% at 75% 50%, rgba(126,92,255,.1) 0%, transparent 70%);
+}
+.cta-grid-bg {
+  position: absolute; inset: 0; pointer-events: none; opacity: .03;
+  background-image: linear-gradient(rgba(0,200,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(0,200,255,.5) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.cta-cont {
+  position: relative; z-index: 2;
+  max-width: 700px; margin: 0 auto; text-align: center;
+}
+.cta-h2 {
+  font-size: clamp(2.5rem, 4.5vw, 4rem); font-weight: 800;
+  letter-spacing: -.05em; line-height: 1.05; margin-bottom: 1.2rem;
+}
+.cta-sub { font-size: 1rem; color: var(--muted); margin-bottom: 3rem; line-height: 1.75; }
+.cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.cta-trust {
+  display: flex; align-items: center; justify-content: center;
+  gap: 2rem; margin-top: 3rem; flex-wrap: wrap;
+}
+.ct-item {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .75rem; color: var(--muted);
+}
+.ct-icon { font-size: 1rem; }
+
+/* ── CONTACT FORM SECTION ── */
+#contact {
+  padding: 120px 5%;
+  background: rgba(255,255,255,.005);
+  border-top: 1px solid rgba(255,255,255,.03);
+}
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 6rem; max-width: 1280px; margin: 0 auto;
+}
+.contact-info h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem; color: #fff; }
+.contact-info p { font-size: .9rem; color: var(--muted); line-height: 1.75; margin-bottom: 2rem; }
+.c-detail { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.c-detail-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: rgba(0,200,255,.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.c-detail-icon svg { width: 18px; height: 18px; fill: none; stroke: var(--primary); stroke-width: 2.5; }
+.cd-lbl { font-size: .65rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.cd-val { font-size: .9rem; font-weight: 600; color: #fff; }
+.contact-form-box {
+  background: rgba(255,255,255,.02); border: 1px solid rgba(255,255,255,.06);
+  border-radius: 20px; padding: 2.25rem; backdrop-filter: blur(10px);
+}
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.cf-group { margin-bottom: 1.25rem; }
+.cf-group label { display: block; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 6px; }
+.cf-group input, .cf-group select, .cf-group textarea {
+  width: 100%; padding: 12px 16px; border: 1px solid rgba(255,255,255,.12);
+  background: rgba(0,0,0,.3); border-radius: 8px; font-size: .88rem; font-family: 'DM Sans', sans-serif;
+  color: #fff; outline: none; transition: border-color .2s;
+}
+.cf-group input:focus, .cf-group select:focus, .cf-group textarea:focus { border-color: var(--primary); }
+.cf-group textarea { min-height: 80px; resize: vertical; }
+.cf-submit {
+  width: 100%; background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff; padding: 14px; border-radius: 8px; font-size: .88rem; font-weight: 700;
+  border: none; cursor: none; font-family: 'Syne', sans-serif; transition: all .25s; margin-top: .5rem;
+}
+.cf-submit:hover { transform: translateY(-1px); box-shadow: 0 6px 24px rgba(0,200,255,.3); }
+
+/* ── FOOTER ── */
+footer {
+  background: rgba(255,255,255,.015);
+  border-top: 1px solid rgba(255,255,255,.06);
+  padding: 4rem 5% 2rem;
+}
+.ft-grid {
+  max-width: 1280px; margin: 0 auto;
+  display: grid; grid-template-columns: 2fr 1.2fr 1.2fr 1.2fr;
+  gap: 3rem; margin-bottom: 3rem;
+}
+.ft-brand p { font-size: .82rem; color: var(--muted); line-height: 1.7; margin-top: 1rem; max-width: 320px; }
+.ft-col h4 {
+  font-family: 'Syne', sans-serif; font-size: .72rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .1em;
+  color: rgba(255,255,255,.35); margin-bottom: 1.2rem;
+}
+.ft-col ul { list-style: none; }
+.ft-col li { margin-bottom: .55rem; }
+.ft-col a { font-size: .82rem; color: rgba(255,255,255,.45); transition: color .2s; cursor: pointer; }
+.ft-col a:hover { color: var(--primary); }
+.ft-bot {
+  max-width: 1280px; margin: 0 auto; padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,.05);
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+}
+.ft-copy { font-size: .75rem; color: rgba(255,255,255,.2); }
+.ft-links { display: flex; gap: 1.5rem; }
+.ft-links a { font-size: .75rem; color: rgba(255,255,255,.2); transition: color .2s; }
+.ft-links a:hover { color: var(--muted); }
+.f-badge {
+  font-size: .62rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; color: rgba(255,255,255,.22);
+  border: 1px solid rgba(255,255,255,.07); padding: 3px 9px; border-radius: 4px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #040404; }
+::-webkit-scrollbar-thumb { background: rgba(0,200,255,.3); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,200,255,.5); }
+
+/* ── PAGE OVERLAY SYSTEM (LIGHT MODE SCOPED VARIABLES) ── */
+.page-overlay, .ov-modal {
+  --white: #fff;
+  --light: #f0f6ff;
+  --text: #0f172a;
+  --text2: #334155;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --card: #fff;
+  --cyan: #06b6d4;
+  --blue2: #2563eb;
+  --navy: #060d1a;
+  --navy2: #0a1628;
+}
+.page-overlay {
+  position: fixed; inset: 0; z-index: 800;
+  background: var(--white); overflow-y: auto;
+  transform: translateX(100%); transition: transform .38s cubic-bezier(.4,0,.2,1);
+  visibility: hidden;
+  color: var(--text);
+}
+.page-overlay.active { transform: translateX(0); visibility: visible; }
+
+.back-bar {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(6,13,26,.97); backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255,255,255,.07); height: 52px;
+  display: flex; align-items: center; padding: 0 5%; gap: 1rem;
+}
+.back-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: rgba(255,255,255,.7); font-size: .82rem; font-weight: 600;
+  cursor: pointer; transition: color .2s; background: none; border: none;
+  font-family: 'DM Sans', sans-serif; padding: 0;
+}
+.back-btn:hover { color: #fff; }
+.back-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.5; flex-shrink: 0; }
+.back-bar-title { font-family: 'Outfit', sans-serif; font-size: .85rem; font-weight: 700; color: rgba(255,255,255,.4); margin-left: 4px; }
+.back-bar-sep { color: rgba(255,255,255,.2); font-size: .75rem; }
+.overlay-nav-links { margin-left: auto; display: flex; gap: 1.25rem; }
+.overlay-nav-links a { font-size: .78rem; font-weight: 500; color: rgba(255,255,255,.45); transition: color .2s; cursor: pointer; }
+.overlay-nav-links a:hover { color: var(--cyan); }
+.ov-fade { opacity: 0; transform: translateY(20px); transition: opacity .5s ease, transform .5s ease; }
+.ov-fade.vis { opacity: 1; transform: translateY(0); }
+
+/* Shared Overlay Content Styles */
+.ov-sec { padding: 80px 5%; }
+.ov-sec-light { background: var(--light); }
+.ov-sec-dark { background: var(--navy); position: relative; overflow: hidden; }
+.ov-sec-white { background: var(--white); }
+.ov-max { max-width: 1280px; margin: 0 auto; }
+.ov-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--blue2); margin-bottom: .6rem; }
+.ov-label-light { color: var(--cyan); }
+h2.ov-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.75rem, 3vw, 2.6rem); font-weight: 900;
+  letter-spacing: -.03em; margin-bottom: .85rem;
+  color: rgba(15, 23, 42, 0.88);
+}
+h2.ov-title.white {
+  color: rgba(255, 255, 255, 0.88);
+}
+h2.ov-title span {
+  background: linear-gradient(135deg, var(--blue2), var(--cyan));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  font-weight: 900;
+  opacity: 1;
+  filter: drop-shadow(0 2px 12px rgba(37, 99, 235, 0.25));
+}
+.ov-sub { font-size: .97rem; color: var(--muted); line-height: 1.75; max-width: 560px; font-weight: 300; }
+.ov-sub.light-text { color: rgba(255,255,255,.5); }
+.ov-page-hero { background: var(--navy); padding: 56px 5% 64px; position: relative; overflow: hidden; text-align: center; }
+.ov-ph-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(6,182,212,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(6,182,212,.05) 1px, transparent 1px); background-size: 55px 55px; pointer-events: none; }
+.ov-ph-glow { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 700px; height: 340px; background: radial-gradient(ellipse, rgba(6,182,212,.07) 0%, transparent 65%); pointer-events: none; }
+.ov-ph-inner { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; }
+.ov-ph-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--cyan); margin-bottom: .85rem; }
+.ov-ph-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 3rem); font-weight: 900;
+  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: -.03em; margin-bottom: .9rem; line-height: 1.1;
+}
+.ov-ph-title span {
+  background: linear-gradient(135deg, var(--cyan), var(--blue2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  font-weight: 900;
+  opacity: 1;
+  filter: drop-shadow(0 2px 12px rgba(6, 182, 212, 0.4));
+}
+.ov-ph-sub { font-size: 1rem; color: rgba(255,255,255,.52); line-height: 1.75; font-weight: 300; max-width: 560px; margin: 0 auto; }
+.ov-stats-bar { background: var(--navy2); border-top: 1px solid rgba(255,255,255,.05); border-bottom: 1px solid rgba(255,255,255,.05); padding: 24px 5%; }
+.ov-stats-inner { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.ov-stat-item { text-align: center; }
+.ov-stat-num { font-family: 'Outfit', sans-serif; font-size: 1.8rem; font-weight: 800; color: #fff; line-height: 1; }
+.ov-stat-num em { color: var(--cyan); font-style: normal; }
+.ov-stat-lbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .07em; color: rgba(255,255,255,.38); margin-top: 3px; }
+.cs-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; padding: 40px 5% 72px; }
+.cs-card { border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--white); transition: all .3s; cursor: pointer; display: flex; flex-direction: column; }
+.cs-card:hover { transform: translateY(-6px); box-shadow: 0 25px 55px rgba(0,0,0,.12); border-color: rgba(6,182,212,.2); }
+.cs-hd { padding: 22px 22px 18px; position: relative; overflow: hidden; min-height: 130px; display: flex; flex-direction: column; justify-content: space-between; }
+.cs-ind-badge { display: inline-flex; align-items: center; font-size: .67rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 4px 12px; border-radius: 50px; margin-bottom: .85rem; width: fit-content; }
+.cs-company { font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: .3rem; }
+.cs-tagline { font-size: .8rem; color: rgba(255,255,255,.52); font-weight: 300; line-height: 1.5; }
+.cs-card-body { padding: 18px 22px; flex: 1; display: flex; flex-direction: column; }
+.cs-challenge-lbl { font-size: .63rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); margin-bottom: .4rem; }
+.cs-challenge-txt { font-size: .85rem; color: var(--text2); line-height: 1.65; margin-bottom: 1.1rem; flex: 1; }
+.cs-results { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 1.1rem; }
+.cs-res-item { background: var(--light); border-radius: 8px; padding: 9px 10px; text-align: center; }
+.cs-res-num { font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--text); }
+.cs-res-lbl { font-size: .6rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-top: 1px; line-height: 1.3; }
+.cs-tech-row { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 1rem; }
+.cs-tech { font-size: .66rem; font-weight: 600; padding: 3px 9px; border-radius: 50px; background: rgba(37,99,235,.07); border: 1px solid rgba(37,99,235,.13); color: var(--blue2); }
+.cs-read { display: inline-flex; align-items: center; gap: 5px; font-size: .8rem; font-weight: 600; color: var(--blue2); padding-top: .85rem; border-top: 1px solid var(--border); margin-top: auto; transition: gap .2s; cursor: pointer; background: none; border-left: none; border-right: none; border-bottom: none; width: 100%; text-align: left; }
+.cs-read svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2.5; transition: transform .2s; }
+.cs-card:hover .cs-read svg { transform: translateX(4px); }
+.cs-featured { grid-column: span 2; }
+.cs-featured .cs-results { grid-template-columns: repeat(4, 1fr); }
+
+/* Blog Styles */
+.blog-layout-inner { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 300px; gap: 3rem; align-items: start; padding: 40px 5% 72px; }
+.blog-featured-card { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; cursor: pointer; transition: all .3s; margin-bottom: 2.5rem; }
+.blog-featured-card:hover { transform: translateY(-4px); box-shadow: 0 20px 50px rgba(0,0,0,.12); }
+.bfc-img { padding: 2rem; position: relative; overflow: hidden; min-height: 220px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(135deg,#0f2040,#1a4fd6); }
+.bfc-img-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 30px 30px; }
+.bfc-img-glow { position: absolute; bottom: -20%; right: -10%; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(6,182,212,.15) 0%, transparent 70%); }
+.bfc-cat { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 5px 12px; border-radius: 50px; width: fit-content; position: relative; z-index: 1; margin-bottom: 1rem; }
+.bfc-title { font-family: 'Outfit', sans-serif; font-size: 1.25rem; font-weight: 800; color: #fff; line-height: 1.25; position: relative; z-index: 1; }
+.bfc-stats { display: flex; gap: 1rem; position: relative; z-index: 1; }
+.bfc-stat-n { font-family: 'Outfit', sans-serif; font-size: 1.2rem; font-weight: 800; color: #fff; }
+.bfc-stat-n em { color: var(--cyan); font-style: normal; }
+.bfc-stat-l { font-size: .62rem; text-transform: uppercase; letter-spacing: .06em; color: rgba(255,255,255,.4); margin-top: 2px; }
+.bfc-body { padding: 2rem; background: var(--white); display: flex; flex-direction: column; justify-content: space-between; }
+.bfc-meta { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.bfc-tag { font-size: .68rem; font-weight: 700; padding: 3px 10px; border-radius: 50px; }
+.bfc-date, .bfc-read { font-size: .75rem; color: var(--muted); }
+.bfc-body h3 { font-size: 1.15rem; font-weight: 800; color: var(--text); margin-bottom: .75rem; line-height: 1.3; }
+.bfc-body p { font-size: .86rem; color: var(--muted); line-height: 1.7; margin-bottom: 1.5rem; flex: 1; }
+.bfc-author { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.25rem; }
+.bfc-avatar { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, var(--blue2), var(--cyan)); display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 700; color: #fff; }
+.bfc-author-name { font-size: .82rem; font-weight: 600; color: var(--text); }
+.bfc-author-role { font-size: .72rem; color: var(--muted); }
+.read-link-btn { display: inline-flex; align-items: center; gap: 6px; font-size: .82rem; font-weight: 600; color: var(--blue2); background: none; border: none; cursor: pointer; transition: gap .2s; font-family: 'DM Sans', sans-serif; padding: 0; }
+.read-link-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.5; transition: transform .2s; }
+.read-link-btn:hover svg { transform: translateX(4px); }
+.posts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.blog-card { border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: var(--white); transition: all .3s; cursor: pointer; }
+.blog-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.1); border-color: rgba(6,182,212,.2); }
+.bc-img { position: relative; height: 110px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.bc-grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 20px 20px; }
+.bc-icon { font-size: 2rem; position: relative; z-index: 1; }
+.bc-body { padding: 14px; }
+.bc-meta { display: flex; align-items: center; gap: .5rem; margin-bottom: .75rem; flex-wrap: wrap; }
+.bc-tag { font-size: .65rem; font-weight: 700; padding: 2px 8px; border-radius: 50px; }
+.bc-date, .bc-rt { font-size: .68rem; color: var(--muted); }
+.bc-body h3 { font-size: .88rem; font-weight: 700; color: var(--text); line-height: 1.35; margin-bottom: .5rem; }
+.bc-body p { font-size: .78rem; color: var(--muted); line-height: 1.6; }
+.bc-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--border); }
+.bc-author-mini { display: flex; align-items: center; gap: .5rem; }
+.bc-av { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .58rem; font-weight: 700; color: #fff; }
+.bc-an { font-size: .72rem; font-weight: 500; color: var(--text2); }
+.bc-arr svg { width: 14px; height: 14px; stroke: var(--blue2); fill: none; stroke-width: 2.5; }
+.ov-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+.sw { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; }
+.sw-title { font-family: 'Outfit', sans-serif; font-size: .92rem; font-weight: 700; color: var(--text); margin-bottom: 1rem; padding-bottom: .75rem; border-bottom: 1px solid var(--border); }
+.pop-list { display: flex; flex-direction: column; gap: .85rem; }
+.pop-item { display: flex; gap: .75rem; align-items: flex-start; cursor: pointer; transition: all .2s; }
+.pop-item:hover { opacity: .75; }
+.pop-n { font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 800; color: rgba(37,99,235,.25); flex-shrink: 0; }
+.pop-title { font-size: .8rem; font-weight: 600; color: var(--text); line-height: 1.35; }
+.pop-meta { font-size: .7rem; color: var(--muted); margin-top: 2px; }
+.topic-cloud { display: flex; flex-wrap: wrap; gap: 6px; }
+.tp { font-size: .7rem; font-weight: 600; padding: 4px 10px; border-radius: 50px; background: var(--light); border: 1px solid var(--border); color: var(--text2); cursor: default; transition: all .2s; }
+.tp:hover { background: rgba(6,182,212,.1); border-color: rgba(6,182,212,.2); color: var(--cyan); }
+.nl-widget p { font-size: .82rem; color: var(--muted); margin-bottom: 1rem; }
+.nl-inp { width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: .84rem; font-family: 'DM Sans', sans-serif; outline: none; margin-bottom: .75rem; transition: border-color .2s; }
+.nl-inp:focus { border-color: var(--cyan); }
+.nl-btn { width: 100%; background: linear-gradient(135deg, var(--blue2), var(--cyan)); color: #fff; padding: 10px; border-radius: 8px; font-size: .84rem; font-weight: 600; border: none; cursor: pointer; transition: all .25s; }
+.nl-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(6,182,212,.25); }
+
+/* Careers open positions and culture */
+.car-hero-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding: 4rem 5%; }
+.car-hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.car-btn-p { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, var(--blue2), var(--cyan)); color: #fff; padding: 13px 24px; border-radius: 10px; font-weight: 700; font-size: .9rem; font-family: 'Outfit', sans-serif; border: none; cursor: pointer; transition: all .25s; }
+.car-btn-p:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(6,182,212,.3); }
+.car-btn-p svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.5; }
+.car-btn-o { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,.15); color: rgba(255,255,255,.75); padding: 13px 24px; border-radius: 10px; font-weight: 500; font-size: .9rem; cursor: pointer; transition: all .25s; background: transparent; font-family: 'DM Sans', sans-serif; }
+.car-btn-o:hover { border-color: rgba(6,182,212,.4); color: #fff; background: rgba(6,182,212,.06); }
+.hero-stats-box { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 1.5rem; backdrop-filter: blur(10px); display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.hs-item { text-align: center; padding: .75rem; }
+.hs-num { font-family: 'Outfit', sans-serif; font-size: 1.8rem; font-weight: 800; color: #fff; line-height: 1; }
+.hs-num em { color: var(--cyan); font-style: normal; }
+.hs-lbl { font-size: .65rem; text-transform: uppercase; letter-spacing: .06em; color: rgba(255,255,255,.35); margin-top: 4px; }
+.hs-perks { grid-column: span 2; border-top: 1px solid rgba(255,255,255,.07); padding-top: 1rem; }
+.hs-perks-title { font-size: .65rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.3); margin-bottom: .5rem; }
+.hs-perks-list { display: flex; flex-wrap: wrap; gap: 5px; }
+.hs-perk { font-size: .65rem; font-weight: 600; padding: 3px 10px; border-radius: 50px; background: rgba(6,182,212,.1); border: 1px solid rgba(6,182,212,.2); color: var(--cyan); }
+.culture-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cc { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: all .25s; }
+.cc:hover { border-color: rgba(6,182,212,.25); transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+.cc-em { font-size: 1.75rem; display: block; margin-bottom: .75rem; }
+.cc h3 { font-size: .95rem; font-weight: 700; color: var(--text); margin-bottom: .4rem; }
+.cc p { font-size: .82rem; color: var(--muted); line-height: 1.6; }
+.roles-filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1rem; }
+.rfab { padding: 6px 16px; border-radius: 50px; font-size: .78rem; font-weight: 600; cursor: pointer; border: 1px solid var(--border); color: var(--muted); background: var(--white); transition: all .2s; font-family: 'DM Sans', sans-serif; }
+.rfab:hover { border-color: var(--blue2); color: var(--blue2); }
+.rfab.active { background: linear-gradient(135deg, var(--blue2), var(--cyan)); color: #fff; border-color: transparent; }
+.roles-count-txt { font-size: .82rem; color: var(--muted); margin-bottom: 1.25rem; }
+.jobs-list { display: flex; flex-direction: column; gap: 10px; }
+.jc { display: flex; justify-content: space-between; align-items: center; background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; cursor: pointer; transition: all .25s; }
+.jc:hover { border-color: rgba(6,182,212,.25); box-shadow: 0 8px 24px rgba(0,0,0,.06); transform: translateX(4px); }
+.jc-left { flex: 1; }
+.jc-top { display: flex; align-items: center; gap: .5rem; margin-bottom: .5rem; }
+.jc-dept { font-size: .65rem; font-weight: 700; padding: 3px 9px; border-radius: 50px; text-transform: uppercase; letter-spacing: .06em; }
+.jc-type { font-size: .7rem; color: var(--muted); border: 1px solid var(--border); padding: 2px 8px; border-radius: 50px; }
+.jc-new { font-size: .68rem; font-weight: 700; }
+.jc h3 { font-size: .96rem; font-weight: 700; color: var(--text); margin-bottom: .4rem; }
+.jc-meta { display: flex; gap: 1rem; flex-wrap: wrap; }
+.jc-mi { display: flex; align-items: center; gap: 4px; font-size: .75rem; color: var(--muted); }
+.jc-mi svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2; }
+.jc-right { display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; margin-left: 1.5rem; }
+.jc-exp { font-size: .8rem; font-weight: 600; color: var(--text2); }
+.apply-btn { background: linear-gradient(135deg, var(--blue2), var(--cyan)); color: #fff; padding: 8px 18px; border-radius: 8px; font-size: .78rem; font-weight: 600; border: none; cursor: pointer; transition: all .25s; white-space: nowrap; font-family: 'DM Sans', sans-serif; }
+.apply-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(6,182,212,.25); }
+.team-quote { background: var(--light); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; transition: all .25s; }
+.team-quote:hover { border-color: rgba(6,182,212,.2); transform: translateY(-3px); }
+.team-quote p { font-size: .88rem; color: var(--text2); line-height: 1.75; font-style: italic; margin-bottom: 1rem; }
+.tq-attr { display: flex; align-items: center; gap: .75rem; }
+.tq-av { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 700; color: #fff; }
+.tq-name { font-size: .82rem; font-weight: 600; color: var(--text); }
+.tq-role { font-size: .72rem; color: var(--muted); }
+.ov-cta-sec { background: linear-gradient(135deg, var(--navy) 0%, #0f1e40 100%); padding: 64px 5%; position: relative; overflow: hidden; }
+.ov-cta-sec::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(6,182,212,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(6,182,212,.04) 1px, transparent 1px); background-size: 40px 40px; }
+.ov-cta-inner { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; text-align: center; }
+.ov-cta-lbl { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--cyan); margin-bottom: .75rem; }
+.ov-cta-inner h2 { font-family: 'Outfit', sans-serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; color: #fff; margin-bottom: .75rem; letter-spacing: -.025em; }
+.ov-cta-inner h2 span { background: linear-gradient(130deg, var(--cyan), var(--blue2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.ov-cta-inner p { font-size: .9rem; color: rgba(255,255,255,.5); line-height: 1.7; margin-bottom: 1.75rem; }
+.btn-teal-sm { background: linear-gradient(135deg, var(--cyan), var(--blue2)); color: #fff; padding: 11px 22px; border-radius: 8px; font-size: .86rem; font-weight: 600; border: none; cursor: pointer; transition: all .25s; font-family: 'DM Sans', sans-serif; }
+.btn-teal-sm:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(6,182,212,.3); }
+.btn-ghost-sm { background: transparent; border: 1px solid rgba(255,255,255,.15); color: rgba(255,255,255,.75); padding: 11px 22px; border-radius: 8px; font-size: .86rem; font-weight: 500; cursor: pointer; transition: all .25s; font-family: 'DM Sans', sans-serif; }
+.btn-ghost-sm:hover { border-color: rgba(6,182,212,.4); color: #fff; }
+
+/* Modal */
+.ov-modal { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.7); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; padding: 1rem; opacity: 0; pointer-events: none; transition: opacity .3s; color: var(--text); }
+.ov-modal.open { opacity: 1; pointer-events: all; }
+.ov-modal-box { background: var(--white); border-radius: 20px; width: 100%; max-width: 760px; max-height: 90vh; overflow: hidden; display: flex; flex-direction: column; transform: scale(.96) translateY(16px); transition: all .3s; box-shadow: 0 40px 80px rgba(0,0,0,.4); }
+.ov-modal.open .ov-modal-box { transform: scale(1) translateY(0); }
+.omh { min-height: 130px; padding: 1.75rem 1.75rem 1.25rem; position: relative; overflow: hidden; }
+.omh-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 25px 25px; }
+.om-close { position: absolute; top: 1rem; right: 1rem; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.15); border: none; color: #fff; font-size: .9rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all .2s; z-index: 1; }
+.om-close:hover { background: rgba(255,255,255,.25); }
+.omh-content { position: relative; z-index: 1; }
+.om-tag { display: inline-flex; align-items: center; font-size: .67rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 4px 12px; border-radius: 50px; margin-bottom: .75rem; width: fit-content; }
+.omh-title { font-family: 'Outfit', sans-serif; font-size: 1.5rem; font-weight: 900; color: #fff; letter-spacing: -.025em; }
+.om-body { overflow-y: auto; padding: 1.75rem; flex: 1; }
+.om-sec { margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+.om-sec:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.om-sec-title { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-bottom: .75rem; }
+.om-list { list-style: none; display: flex; flex-direction: column; gap: .5rem; }
+.om-list li { display: flex; align-items: flex-start; gap: .5rem; font-size: .86rem; color: var(--text2); line-height: 1.6; }
+.om-list li::before { content: '•'; color: var(--cyan); font-weight: 700; flex-shrink: 0; margin-top: .05rem; }
+.om-tech { display: flex; flex-wrap: wrap; gap: 6px; }
+.om-tp { font-size: .72rem; font-weight: 600; padding: 4px 10px; border-radius: 50px; background: rgba(37,99,235,.07); border: 1px solid rgba(37,99,235,.13); color: var(--blue2)}
+.om-results-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.om-res { text-align: center; background: var(--light); border-radius: 10px; padding: 12px 8px; }
+.om-res-num { font-family: 'Outfit', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--text); }
+.om-res-lbl { font-size: .62rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-top: 3px; line-height: 1.3; }
+
+.omh-meta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:.5rem}
+.omh-mi{display:flex;align-items:center;gap:5px;font-size:.75rem;color:rgba(255,255,255,.55)}
+.article-content-inner{font-size:.88rem;color:var(--text2);line-height:1.8}
+.article-content-inner h2{font-size:1.15rem;font-weight:700;color:var(--text);margin:1.5rem 0 .5rem}
+.article-content-inner h3{font-size:1rem;font-weight:700;color:var(--text);margin:1.25rem 0 .4rem}
+.article-content-inner p{margin-bottom:.9rem}
+.article-content-inner ul{list-style:disc;padding-left:1.25rem;margin-bottom:.9rem;display:flex;flex-direction:column;gap:.3rem}
+.article-content-inner strong{color:var(--text);font-weight:600}
+.art-cta-box{margin-top:1.5rem;padding:1.25rem;background:rgba(37,99,235,.05);border:1px solid rgba(37,99,235,.15);border-radius:10px;text-align:center}
+.art-cta-box p{font-size:.9rem;color:var(--text2);margin-bottom:.75rem;font-weight:500}
+.om-apply-form{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--border)}
+.oaf-title{font-family:'Outfit',sans-serif;font-size:.95rem;font-weight:700;color:var(--text);margin-bottom:1rem}
+.oaf-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem}
+.ofg{margin-bottom:.75rem}
+.ofg label{display:block;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:4px}
+.ofg input,.ofg select,.ofg textarea{width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:7px;font-size:.84rem;font-family:'DM Sans',sans-serif;color:var(--text);outline:none;transition:border-color .2s}
+.ofg input:focus,.ofg select:focus,.ofg textarea:focus{border-color:var(--cyan)}
+.ofg textarea{resize:vertical;min-height:72px}
+.ofg-file{border:2px dashed var(--border);border-radius:8px;padding:1rem;text-align:center;cursor:pointer;transition:all .2s;font-size:.82rem;color:var(--muted)}
+.ofg-file:hover{border-color:var(--cyan);background:rgba(6,182,212,.03)}
+.oaf-submit{width:100%;background:linear-gradient(135deg,var(--blue2),var(--cyan));color:#fff;padding:11px;border-radius:8px;font-size:.86rem;font-weight:700;border:none;cursor:pointer;font-family:'Outfit',sans-serif;transition:all .25s;margin-top:.25rem}
+.oaf-submit:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(6,182,212,.3)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .dv-grid, .ci-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .kpi-row { grid-template-columns: repeat(3, 1fr); }
+  .charts-grid { grid-template-columns: 1fr 1fr; }
+  .cs-featured { grid-column: span 1; }
+  .cs-featured .cs-results { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width:768px){
+  .hero-h1 { font-size: 2.6rem; }
+  .hero-sub { font-size: .92rem; }
+  .machine-grid { grid-template-columns: repeat(2, 1fr); }
+  .systems-grid { grid-template-columns: repeat(2, 1fr); }
+  .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  .charts-grid { grid-template-columns: 1fr; }
+  .ft-grid { grid-template-columns: 1fr; }
+  .ai-cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .s-wrap { padding: 80px 5%; }
+  .metrics-grid { grid-template-columns: 1fr 1fr; }
+  .pkg-cont { align-items: flex-start; }
+  .pkg-header { text-align: left; }
+  .pkg-header .s-sub { margin-left: 0; }
+  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .blog-featured-card { grid-template-columns: 1fr; }
+  .blog-layout-inner { grid-template-columns: 1fr; }
+  .car-hero-grid { grid-template-columns: 1fr; }
+  .culture-grid { grid-template-columns: 1fr; }
+}
+@media(max-width:480px){
+  .ai-cards-grid { grid-template-columns: 1fr; }
+  .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  .machine-grid { grid-template-columns: repeat(2, 1fr); }
+  .systems-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ── LOADING SCREEN ── -->
+<div id="loader" role="status" aria-label="Loading Innoverse 360">
+  <div class="ld-logo">
+    <div class="ld-logo-box">360</div>
+    INNOVERSE <span>&nbsp;360</span>
+  </div>
+  <div class="ld-bar-wrap"><div class="ld-bar" id="ld-bar"></div></div>
+  <div class="ld-status">
+    <span>Loading Operations Intelligence</span>
+    <span class="ld-pct" id="ld-pct">0%</span>
+  </div>
+</div>
+
+<!-- ── CURSOR ── -->
+<div id="cg" aria-hidden="true"></div>
+<div id="cd" aria-hidden="true"></div>
+
+<!-- ── PROGRESS BAR ── -->
+<div id="pb" role="progressbar" aria-label="Page scroll progress"></div>
+
+<!-- ── NAVIGATION ── -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo" aria-label="Innoverse 360 Home">
+    <div class="nav-logo-box" aria-hidden="true">360</div>
+    INNOVERSE <span>&nbsp;360</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#dv">Challenge</a></li>
+    <li><a href="#cseq">Journey</a></li>
+    <li><a href="#sf">Warehouse</a></li>
+    <li><a href="#analytics">Services &amp; Products</a></li>
+    <li><a onclick="showPage('case-studies')">Case Studies</a></li>
+    <li><a onclick="showPage('blog')">Insights</a></li>
+    <li><a onclick="showPage('careers')">Careers</a></li>
+    <li><a href="#contact" class="nav-cta">Book Assessment</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob-menu" id="mob-menu" aria-label="Mobile navigation">
+  <a href="#dv">Challenge</a>
+  <a href="#cseq">Journey</a>
+  <a href="#sf">Warehouse</a>
+  <a href="#analytics">Services &amp; Products</a>
+  <a onclick="showPage('case-studies')">Case Studies</a>
+  <a onclick="showPage('blog')">Insights</a>
+  <a onclick="showPage('careers')">Careers</a>
+  <a href="#contact">Book Assessment →</a>
+</div>
+
+<!-- ── CHAPTER 1: HERO (DESERT HIGHWAY) ── -->
+<section id="hero" aria-label="Hero - Unified Enterprise Core">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-bg" aria-hidden="true">
+    <img src="./Source/ezgif-frame-001.jpg" alt="Fortune 500 Enterprise ERP Solutions" id="hero-img" loading="eager">
+  </div>
+  <div class="hero-ov" aria-hidden="true"></div>
+  <div class="hero-aurora" aria-hidden="true"></div>
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge" id="hero-badge">
+      <span class="badge-dot"></span>
+      ERP &amp; Digital Transformation Partner
+    </div>
+
+    <h1 class="hero-h1" id="hero-h1">
+      Unified ERP for the<br>
+      <span class="grad">Modern Enterprise</span>
+    </h1>
+
+    <p class="hero-sub" id="hero-sub">
+      Orchestrate global operations with an intelligent, unified enterprise core. We connect logistics, production, warehouse, and finance into a single source of truth for real-time agility.
+    </p>
+
+    <div class="hero-btns" id="hero-btns">
+      <a href="#cseq" class="btn-p" id="btn-journey">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        Explore the Journey
+      </a>
+      <a href="#contact" class="btn-g" id="btn-demo">
+        Book Assessment
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-chips" id="hero-chips">
+      <span class="chip"><span class="chip-dot"></span>Dynamics 365 / SAP</span>
+      <span class="chip"><span class="chip-dot"></span>ERPNext / Odoo</span>
+      <span class="chip"><span class="chip-dot"></span>Indian GST Localization</span>
+      <span class="chip"><span class="chip-dot"></span>Custom AI Integrations</span>
+    </div>
+  </div>
+
+  <div class="scroll-ind" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to Explore</span>
+  </div>
+</section>
+
+<!-- ── CHAPTER 2: CHALLENGE (SILOS & LATENCY) ── -->
+<section id="dv" aria-labelledby="dv-h2">
+  <div class="s-wrap">
+    <div class="dv-grid">
+
+      <div class="dv-img fade-in" id="dv-img-wrap">
+        <img src="./Source/ezgif-frame-050.jpg" alt="Enterprise operational bottlenecks and system silos" loading="lazy">
+        <div class="dv-glow" aria-hidden="true"></div>
+        <div class="dv-glow-b" aria-hidden="true"></div>
+        <div class="floating-badge top-r">
+          <div class="fb-label">Data Latency</div>
+          <div class="fb-val">● &nbsp; 2-Week Silos</div>
+        </div>
+        <div class="floating-badge bot-l">
+          <div class="fb-label">Operational Leakage</div>
+          <div class="fb-val">12% Margin Loss</div>
+        </div>
+      </div>
+
+      <div class="dv-text">
+        <div class="s-tag fade-up">The Enterprise Challenge</div>
+        <h2 class="s-h2 fade-up" id="dv-h2">
+          Growth Shouldn't<br><span class="grad">Create Complexity.</span>
+        </h2>
+        <p class="s-sub fade-up">
+          As enterprise operations scale, structural fragmentation introduces friction. Inventory latency, production bottlenecks, and disconnected financial reporting create operational blindspots. Without a unified system of record, decision-making remains reactive, impacting margins and client trust.
+        </p>
+
+        <div class="stat-list">
+          <div class="stat-row fade-up">
+            <div class="st-icon" aria-hidden="true">📊</div>
+            <div>
+              <div class="st-num">Siloed Data &amp; Spreadsheet Dependency</div>
+              <div class="st-lbl">Manual processes delay month-end consolidation and lead-time analysis.</div>
+            </div>
+          </div>
+          <div class="stat-row fade-up">
+            <div class="st-icon" aria-hidden="true">🏭</div>
+            <div>
+              <div class="st-num">Inaccurate Material &amp; WIP Visibility</div>
+              <div class="st-lbl">Shop floor scheduling bottlenecks and machine idle times go unmonitored.</div>
+            </div>
+          </div>
+          <div class="stat-row fade-up">
+            <div class="st-icon" aria-hidden="true">🧾</div>
+            <div>
+              <div class="st-num">Statutory Compliance Overhead</div>
+              <div class="st-lbl">Manual GST reconciliation, delayed e-way bills, and tax ledger audits.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 3: CINEMATIC SCROLL SEQUENCE (THE ROAD MAP) ── -->
+<section id="cseq" aria-label="Cinematic value chain journey">
+  <div id="cpin">
+    <img src="./Source/ezgif-frame-001.jpg" alt="Cinematic ERP journey sequence" id="seq-img" loading="eager">
+    <div class="seq-ov" aria-hidden="true"></div>
+    <div class="seq-glow-burst" id="seq-glow" aria-hidden="true"></div>
+
+    <div class="seq-text-wrap visible" id="seq-text">
+      <span class="seq-chapter-tag" id="seq-ch-tag">Chapter 01 — Supply Chain Strategy</span>
+      <h2 class="seq-h2" id="seq-h2">Build a Smarter Supply Chain.<br>End to End.</h2>
+      <p class="seq-sub" id="seq-sub">Establish absolute transparency across materials, evaluate supplier scorecards, optimize inventory levels, and forecast dynamic demand in real-time.</p>
+    </div>
+
+    <div class="seq-progress" aria-hidden="true">
+      <div class="seq-pip active" id="pip0"></div>
+      <div class="seq-pip" id="pip1"></div>
+      <div class="seq-pip" id="pip2"></div>
+      <div class="seq-pip" id="pip3"></div>
+      <div class="seq-pip" id="pip4"></div>
+      <div class="seq-pip" id="pip5"></div>
+    </div>
+
+    <div class="seq-frame-num" id="seq-fn" aria-hidden="true">001 / 297</div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 4: SUPPLY CHAIN (BARCODE INTERCEPT) ── -->
+<section id="pkg" aria-labelledby="pkg-h2">
+  <div class="pkg-bg" aria-hidden="true">
+    <img src="./Source/ezgif-frame-150.jpg" alt="Automated supply chain and barcode tracking systems" loading="lazy">
+  </div>
+  <div class="pkg-cont">
+    <div class="pkg-header">
+      <div class="s-tag fade-up" style="justify-content:flex-end">Supply Chain Strategy</div>
+      <h2 class="s-h2 fade-up" id="pkg-h2">Establish Absolute<br>Transparency Across Your <span class="grad">Supply Chain</span></h2>
+      <p class="s-sub fade-up">Monitor materials, evaluate supplier scorecards, optimize inventory levels, and forecast dynamic demand in real-time.</p>
+    </div>
+
+    <div class="ai-cards-grid" id="ai-cards">
+      <div class="ai-card" data-delay="0">
+        <div class="ac-lbl">Material Availability</div>
+        <div class="ac-val">99.2%</div>
+        <div class="ac-sub">Stockout risks resolved</div>
+        <span class="ac-badge ok">✓ Optimal</span>
+      </div>
+      <div class="ai-card" data-delay="100">
+        <div class="ac-lbl">Inventory Cost</div>
+        <div class="ac-val">-28%</div>
+        <div class="ac-sub">Reduced carrying costs</div>
+        <span class="ac-badge ai">✓ Optimized</span>
+      </div>
+      <div class="ai-card" data-delay="200">
+        <div class="ac-lbl">Demand Forecast</div>
+        <div class="ac-val">98.4% Accuracy</div>
+        <div class="ac-sub">Machine learning modeling</div>
+        <span class="ac-badge ok">✓ On Track</span>
+      </div>
+      <div class="ai-card" data-delay="300">
+        <div class="ac-lbl">Procurement Cycle</div>
+        <div class="ac-val">Auto-Reorder</div>
+        <div class="ac-sub">Min/Max limits synced</div>
+        <span class="ac-badge ok">✓ Automated</span>
+      </div>
+      <div class="ai-card" data-delay="400">
+        <div class="ac-lbl">Supplier Scorecard</div>
+        <div class="ac-val">4.8 / 5.0</div>
+        <div class="ac-sub">Delivery &amp; quality audits</div>
+        <span class="ac-badge ok">✓ High Quality</span>
+      </div>
+      <div class="ai-card" data-delay="500">
+        <div class="ac-lbl">In-Transit SLA</div>
+        <div class="ac-val">100% Tracked</div>
+        <div class="ac-sub">Carrier GPS coordinates live</div>
+        <span class="ac-badge ai">✓ Monitored</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 5: PRODUCTION EXCELLENCE (TELEMETRY DASHBOARD) ── -->
+<section id="ci" aria-labelledby="ci-h2">
+  <div class="ci-grid">
+    <div class="ci-img fade-in" id="ci-img">
+      <img src="./Source/ezgif-frame-200.jpg" alt="Production planning and scheduling interface inside smart dashboard" loading="lazy">
+      <div class="ci-oc tl">
+        <div class="ci-oc-lbl">Production Plan</div>
+        <div class="ci-oc-val">Synced</div>
+      </div>
+      <div class="ci-oc tr">
+        <div class="ci-oc-lbl">OEE Tracking</div>
+        <div class="ci-oc-val">Active</div>
+      </div>
+      <div class="ci-oc bl">
+        <div class="ci-oc-lbl">MES System</div>
+        <div class="ci-oc-val">Connected</div>
+      </div>
+    </div>
+
+    <div class="ci-text">
+      <div class="s-tag fade-up">Production Excellence</div>
+      <h2 class="s-h2 fade-up" id="ci-h2">
+        Optimize Shop Floor<br><span class="grad">Performance with Data-Driven Scheduling</span>
+      </h2>
+      <p class="s-sub fade-up" style="margin-bottom:2rem">
+        Align materials, machine capacity, and workforce shifts dynamically. Minimize setup times, maximize throughput, and achieve peak OEE.
+      </p>
+
+      <div class="metrics-grid">
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="94">0</span><span class="m-unit">%</span></div>
+          <div class="m-lbl">OEE Target Achieved</div>
+          <div class="m-chg">▲ +2.1% vs last quarter</div>
+        </div>
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="34">0</span><span class="m-unit">%</span></div>
+          <div class="m-lbl">Throughput Increase</div>
+          <div class="m-chg">▲ Dynamic shop routing</div>
+        </div>
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="22">0</span><span class="m-unit">%</span></div>
+          <div class="m-lbl">Downtime Reduction</div>
+          <div class="m-chg">▲ Predictive alerts</div>
+        </div>
+        <div class="m-card fade-up">
+          <div class="m-num"><span class="counter" data-target="30">0</span><span class="m-unit">+</span></div>
+          <div class="m-lbl">ERP Systems Integrated</div>
+          <div class="m-chg">▲ Dynamics, SAP, Odoo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 6: WAREHOUSE OPERATIONS (ROBOTICS BAY) ── -->
+<section id="sf" aria-labelledby="sf-h2">
+  <div class="sf-bg" aria-hidden="true">
+    <img src="./Source/ezgif-frame-250.jpg" alt="Automated warehouse bin capacity tracking" loading="lazy">
+  </div>
+  <div class="sf-ov" aria-hidden="true"></div>
+  <div class="sf-cont">
+    <div class="sf-header">
+      <div class="s-tag fade-up" style="justify-content:center">Warehouse Operations</div>
+      <h2 class="s-h2 fade-up" id="sf-h2">Warehouse Operations Designed<br><span class="grad">For Speed And Accuracy</span></h2>
+      <p class="s-sub fade-up" style="max-width:560px;margin:0 auto">
+        Modern warehouses require real-time visibility and operational control. We implement advanced warehouse solutions that optimize put-away, inventory, picking, and shipping.
+      </p>
+    </div>
+
+    <div class="machine-grid">
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">📦</div>
+        <div class="mc-name">Barcode/RFID Validation</div>
+        <div class="mc-status"><span class="sp"></span> Active</div>
+        <div class="mc-count">100%</div>
+        <div class="mc-unit">Match Accuracy</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">🗺️</div>
+        <div class="mc-name">Pick Path Optimization</div>
+        <div class="mc-status"><span class="sp"></span> Running</div>
+        <div class="mc-count">-28%</div>
+        <div class="mc-unit">Travel Time Reduced</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">📥</div>
+        <div class="mc-name">Bin Capacity Tracking</div>
+        <div class="mc-status"><span class="sp"></span> Synced</div>
+        <div class="mc-count">95%</div>
+        <div class="mc-unit">Space Utilisation</div>
+      </div>
+      <div class="mc fade-up">
+        <div class="mc-icon" aria-hidden="true">🚛</div>
+        <div class="mc-name">AGV/AMR Fleet Routing</div>
+        <div class="mc-status"><span class="sp"></span> Auto</div>
+        <div class="mc-count">24/7</div>
+        <div class="mc-unit">Autonomous Transport</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 7: FINANCE & AI (BIRD'S-EYE CONTROL) ── -->
+<section id="auto" aria-labelledby="auto-h2">
+  <div class="auto-bg-img" aria-hidden="true">
+    <img src="./Source/ezgif-frame-297.jpg" alt="Unifying corporate ledger and AI dashboards" loading="lazy">
+  </div>
+  <div class="auto-aurora" aria-hidden="true"></div>
+  <div class="auto-wrap">
+    <div class="s-tag fade-up" style="justify-content:center">Corporate Ledger &amp; AI Analytics</div>
+    <h2 class="s-h2 fade-up" id="auto-h2" style="text-align:center">
+      Unify Financial Intelligence &amp;<br><span class="grad">Custom AI Workflows</span>
+    </h2>
+    <p class="s-sub fade-up" style="text-align:center;margin:0 auto 3rem">
+      Automate statutory compliance, period-end closes, and multi-entity consolidation. Leverage custom AI agents to automate purchase orders and demand forecasting.
+    </p>
+
+    <div class="connector-row fade-up">
+      <span class="c-chip">ERP Core</span>
+      <span class="c-arrow">→</span>
+      <span class="c-chip">Smart MES</span>
+      <span class="c-arrow">→</span>
+      <span class="c-chip">Indian GST API</span>
+      <span class="c-arrow">→</span>
+      <span class="c-chip">AI Agent Core</span>
+      <span class="c-arrow">→</span>
+      <span class="c-chip">Finance Ledger</span>
+    </div>
+
+    <div class="systems-grid">
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">⚙️</div>
+        <div class="sn-name">ERP Core</div>
+        <div class="sn-desc">Microsoft Dynamics 365, SAP, ERPNext, Odoo — unified financials, production, and supply chain.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">🏭</div>
+        <div class="sn-name">Smart MES</div>
+        <div class="sn-desc">Real-time production execution with AI scheduling, quality gates, and OEE optimization.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">🧾</div>
+        <div class="sn-name">GST Localizations</div>
+        <div class="sn-desc">Native integration for GST statutory reports, automatic e-invoices, and e-way bills.</div>
+      </div>
+      <div class="sys-node fade-up">
+        <div class="sn-icon" aria-hidden="true">🤖</div>
+        <div class="sn-name">AI Agent Workflows</div>
+        <div class="sn-desc">Autonomous agents for email-to-invoice data extraction, purchase routing, and demand calculations.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 8: PLATFORM SERVICES & PRODUCTS (ANALYTICS) ── -->
+<section id="analytics" aria-labelledby="analytics-h2">
+  <div class="a-wrap">
+    <div class="s-tag fade-up" style="justify-content:center">Services &amp; Products</div>
+    <h2 class="s-h2 fade-up" id="analytics-h2" style="text-align:center;margin-bottom:.5rem">
+      Proprietary Products &amp; <span class="grad">Platform Services</span>
+    </h2>
+    <p class="s-sub fade-up" style="text-align:center;margin:0 auto 3rem">
+      We build purpose-built compliance software and deploy certified consultants across every major ERP platform.
+    </p>
+
+    <div class="kpi-row">
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="50">0</span>+</span>
+        <div class="kpi-l">ERP Deployments</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="5">0</span>+</span>
+        <div class="kpi-l">ERP Platforms</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="3">0</span></span>
+        <div class="kpi-l">Compliance Products</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="100">0</span>%</span>
+        <div class="kpi-l">Statutory Compliant</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="12">0</span>wks</span>
+        <div class="kpi-l">Avg Deployment Time</div>
+      </div>
+      <div class="kpi fade-up">
+        <span class="kpi-n"><span class="counter" data-target="99">0</span>%</span>
+        <div class="kpi-l">SLA Accuracy</div>
+      </div>
+    </div>
+
+    <div class="charts-grid">
+      <div class="cc fade-up">
+        <div class="cc-title">OEE Trend<span class="cc-badge">Live</span></div>
+        <div class="cc-wrap"><canvas id="chart-oee"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Production Throughput<span class="cc-badge">AI Forecast</span></div>
+        <div class="cc-wrap"><canvas id="chart-tp"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Inventory Distribution<span class="cc-badge">Real-time</span></div>
+        <div class="cc-wrap"><canvas id="chart-inv"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Machine Health Index<span class="cc-badge">Predictive</span></div>
+        <div class="cc-wrap"><canvas id="chart-mh"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Fulfillment Rate<span class="cc-badge">Monthly</span></div>
+        <div class="cc-wrap"><canvas id="chart-fl"></canvas></div>
+      </div>
+      <div class="cc fade-up">
+        <div class="cc-title">Carbon Footprint<span class="cc-badge">ESG</span></div>
+        <div class="cc-wrap"><canvas id="chart-co"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 9: FAQ ── -->
+<section id="faq" aria-labelledby="faq-h2">
+  <div class="faq-wrap">
+    <div class="faq-hd">
+      <div class="s-tag fade-up" style="justify-content:center">Knowledge Base</div>
+      <h2 class="s-h2 fade-up" id="faq-h2" style="text-align:center">
+        Enterprise Solutions,<br><span class="grad">Authoritative Answers</span>
+      </h2>
+      <p class="s-sub" style="text-align:center">
+        Everything decision-makers need to know about ERP systems, local compliance, and our transformation process.
+      </p>
+    </div>
+
+    <div id="faq-list">
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          Which ERP platforms does Innoverse 360 specialize in?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Innoverse 360 provides certified implementation and consulting across Microsoft Dynamics 365, SAP S/4HANA, Odoo Enterprise, and ERPNext (Frappe). We also build bespoke Custom ERP systems when off-the-shelf software doesn't fit your proprietary workflows.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          How long does a typical ERP implementation take?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Implementation timelines depend on complexity. A mid-market ERPNext or Odoo project typically takes 12–16 weeks. A large-scale enterprise Microsoft Dynamics 365 Finance &amp; Operations or SAP S/4HANA migration ranges from 24–40 weeks, following our structured discovery, blueprinting, configuration, and UAT sprints.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          Does your ERP solution support Indian GST compliance natively?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Yes, completely. Our implementations include full localizations for Indian statutory compliance: automated e-invoicing (NIC portal API), E-Way bill generation, GST ledger reconciliation (GSTR-1, GSTR-2B, GSTR-3B), TDS/TCS ledger routing, and localized payroll statutory calculations.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          What is Innoverse E-Invoicing and how does it integrate?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Innoverse E-Invoicing is our proprietary compliance middleware. It integrates directly with government NIC/IRP portals via secure API nodes, allowing your ERP database to auto-generate IRN QR codes and register E-Way bills instantly upon booking sales invoices, without manual portal uploads.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" aria-expanded="false">
+          Can you integrate our ERP with external logistics providers and shipping aggregators?
+          <span class="faq-ic" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" role="region">
+          <div class="faq-a-in">
+            Yes. Our Shipping Integrations Hub connects major ERP databases with multiple domestic and global shipping carriers (including Delhivery, Shiprocket, Blue Dart, DHL). It automatically compares freight rates, creates booking labels, and syncs live shipment tracking coordinates back to your ERP sales records.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CHAPTER 10: CTA, CONTACT & FOOTER ── -->
+<section id="cta" aria-labelledby="cta-h2">
+  <div class="cta-aurora" aria-hidden="true"></div>
+  <div class="cta-grid-bg" aria-hidden="true"></div>
+  <div class="cta-cont">
+    <div class="s-tag fade-up" style="justify-content:center">Start Your Transformation</div>
+    <h2 class="cta-h2 fade-up" id="cta-h2">
+      Your Enterprise.<br>
+      <span class="grad">Our Implementation.</span>
+    </h2>
+    <p class="cta-sub fade-up">
+      From compliance automation to multi-plant ERP orchestration — Innoverse 360 drives digital transformation for complex Indian and global enterprises.
+    </p>
+    <div class="cta-btns fade-up">
+      <a href="#contact" class="btn-p">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Book Free Assessment
+      </a>
+      <a href="#analytics" class="btn-g">Explore Products</a>
+    </div>
+    <div class="cta-trust fade-up">
+      <span class="ct-item"><span class="ct-icon">🏆</span> Gold Standard Delivery</span>
+      <span class="ct-item"><span class="ct-icon">🛡️</span> Certified Compliance</span>
+      <span class="ct-item"><span class="ct-icon">🌍</span> Multi-Entity Operations</span>
+      <span class="ct-item"><span class="ct-icon">⚡</span> Rapid Sprints</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM & INFO -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-info fade-up">
+      <h3>Talk to Our ERP Experts</h3>
+      <p>Our consultants are ready to audit your current workflows, suggest the best ERP framework, and layout an implementation blueprint. Get your free assessment today.</p>
+      
+      <div class="c-detail">
+        <div class="c-detail-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div>
+          <div class="cd-lbl">Office Location</div>
+          <div class="cd-val">Chennai, Tamil Nadu, India</div>
+        </div>
+      </div>
+      <div class="c-detail">
+        <div class="c-detail-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12 19.79 19.79 0 0 1 1.21 3.5 2 2 0 0 1 3.18 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div>
+          <div class="cd-lbl">Phone Number</div>
+          <div class="cd-val">+91 98653 44020</div>
+        </div>
+      </div>
+      <div class="c-detail">
+        <div class="c-detail-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div>
+          <div class="cd-lbl">Email Address</div>
+          <div class="cd-val">sales@innoverse360.com</div>
+        </div>
+      </div>
+      <div class="c-detail">
+        <div class="c-detail-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <div>
+          <div class="cd-lbl">WhatsApp</div>
+          <div class="cd-val">+91 98653 44020</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fade-up">
+      <div class="contact-form-box">
+        <form id="contactForm" action="https://formsubmit.co/sales@innoverse360.com" method="POST" target="hidden_iframe" onsubmit="handleFormSubmit(event, this, document.getElementById('contactSubmitBtn'), 'contactForm')">
+          <input type="hidden" name="_subject" value="New Enquiry — Innoverse 360">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <div class="cf-row">
+            <div class="cf-group"><label>First Name</label><input type="text" name="first_name" placeholder="Ravi" autocomplete="given-name" required></div>
+            <div class="cf-group"><label>Last Name</label><input type="text" name="last_name" placeholder="Kumar" autocomplete="family-name"></div>
+          </div>
+          <div class="cf-group"><label>Work Email</label><input type="email" name="email" placeholder="ravi@company.com" autocomplete="email" required></div>
+          <div class="cf-group"><label>Phone Number</label><input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel"></div>
+          <div class="cf-group"><label>Company Name</label><input type="text" name="company" placeholder="Your Company Pvt. Ltd."></div>
+          <div class="cf-group"><label>Service of Interest</label>
+            <select name="service">
+              <option value="">Select a service...</option>
+              <optgroup label="ERP Services"><option>Microsoft Dynamics 365</option><option>SAP S/4HANA</option><option>ERPNext</option><option>Odoo ERP</option><option>Custom ERP</option></optgroup>
+              <optgroup label="Products"><option>Innoverse E-Invoicing</option><option>Shipping Integrations</option><option>Innov Invoice AP OCR</option></optgroup>
+            </select>
+          </div>
+          <div class="cf-group"><label>Tell us about your requirements</label><textarea name="message" placeholder="Brief description of your business, current challenges, and what you're looking to achieve..."></textarea></div>
+          <button type="submit" class="cf-submit" id="contactSubmitBtn">Book Your Assessment →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <a href="#hero" class="logo">
+        <div class="logo-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <span class="logo-name">Innov<span>erse 360</span></span>
+      </a>
+      <p>Transforming Manufacturing, Trade, Logistics, and Enterprise Operations through Technology, Process Excellence, and Innovation.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="#pkg">Supply Chain Strategy</a></li>
+        <li><a href="#ci">Production Excellence</a></li>
+        <li><a href="#sf">Warehouse Operations</a></li>
+        <li><a href="#auto">Finance Transformation</a></li>
+        <li><a href="#analytics">BI &amp; AI Analytics</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>ERP Services</h4>
+      <ul>
+        <li><a href="#analytics">Microsoft Dynamics 365</a></li>
+        <li><a href="#analytics">SAP S/4HANA</a></li>
+        <li><a href="#analytics">ERPNext Solutions</a></li>
+        <li><a href="#analytics">Odoo Enterprise</a></li>
+        <li><a href="#analytics">Bespoke Custom ERP</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Compliance</h4>
+      <ul>
+        <li><a href="#analytics">Innoverse E-Invoicing</a></li>
+        <li><a href="#analytics">Shipping Integrations Hub</a></li>
+        <li><a href="#analytics">AP Invoice Automation</a></li>
+        <li><a href="#contact">Get a Demo</a></li>
+        <li><a href="#contact">Free Consultation</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div class="ft-copy">© 2025 Innoverse 360. All rights reserved. | Global Enterprise Solutions</div>
+    <div class="footer-badges">
+      <span class="f-badge">SOC 2 Compliant</span>
+      <span class="f-badge">Made in India</span>
+      <span class="f-badge">ISO Certified</span>
+    </div>
+  </div>
+</footer>
+
+<iframe name="hidden_iframe" style="display:none"></iframe>
+
+<!-- ═══════════════════ CASE STUDIES OVERLAY ═══════════════════ -->
+<div class="page-overlay" id="overlay-case-studies">
+  <div class="back-bar">
+    <button class="back-btn" onclick="closePage()"><svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Back to Home</button>
+    <span class="back-bar-sep">|</span>
+    <span class="back-bar-title">Case Studies</span>
+    <div class="overlay-nav-links">
+      <a onclick="showPage('blog')" style="cursor:pointer">Blog</a>
+      <a onclick="showPage('careers')" style="cursor:pointer">Careers</a>
+      <a href="#contact" onclick="closePage()" style="color:var(--cyan);font-weight:600">Free Consultation</a>
+    </div>
+  </div>
+  <div class="ov-page-hero">
+    <div class="ov-ph-grid"></div>
+    <div class="ov-ph-glow"></div>
+    <div class="ov-ph-inner">
+      <div class="ov-ph-label">Client Success Stories</div>
+      <h1 class="ov-ph-title">Proven Results Across <span>Real Businesses</span></h1>
+      <p class="ov-ph-sub">See how we've helped manufacturers, distributors, logistics companies, and enterprises transform their operations with ERP and digital transformation.</p>
+    </div>
+  </div>
+  <div class="ov-stats-bar">
+    <div class="ov-stats-inner">
+      <div class="ov-stat-item"><div class="ov-stat-num">50<em>+</em></div><div class="ov-stat-lbl">Implementations</div></div>
+      <div class="ov-stat-item"><div class="ov-stat-num">6<em>+</em></div><div class="ov-stat-lbl">Industries</div></div>
+      <div class="ov-stat-item"><div class="ov-stat-num">5<em>+</em></div><div class="ov-stat-lbl">ERP Platforms</div></div>
+      <div class="ov-stat-item"><div class="ov-stat-num">3</div><div class="ov-stat-lbl">Proprietary Products</div></div>
+    </div>
+  </div>
+  <div style="padding:32px 5% 0;max-width:1280px;margin:0 auto">
+    <div class="ov-label">Filter by Industry</div>
+    <div class="ov-tabs" id="csTabs" style="margin-top:.6rem">
+      <button class="ov-tab active" data-filter="all">All Industries</button>
+      <button class="ov-tab" data-filter="manufacturing">Manufacturing</button>
+      <button class="ov-tab" data-filter="retail">Retail &amp; Distribution</button>
+      <button class="ov-tab" data-filter="logistics">Logistics &amp; 3PL</button>
+      <button class="ov-tab" data-filter="electronics">Electronics</button>
+      <button class="ov-tab" data-filter="finance">Finance</button>
+    </div>
+  </div>
+  <div class="cs-grid" id="csCardsGrid">
+    <div class="cs-card cs-featured ov-fade" data-cs-cat="manufacturing" onclick="openCsModal('cs1')">
+      <div class="cs-hd" style="background:linear-gradient(135deg,#0f2040,#1a3a6b)">
+        <div class="cs-ind-badge" style="background:rgba(37,99,235,.18);color:#93c5fd">🏭 Manufacturing</div>
+        <div class="cs-company">Mumbai Manufacturing Co.</div>
+        <div class="cs-tagline">Odoo ERP across 3 facilities · AWS hosted · Full manufacturing suite</div>
+      </div>
+      <div class="cs-card-body">
+        <div class="cs-challenge-lbl">Business Challenge</div>
+        <div class="cs-challenge-txt">Mid-sized manufacturer with 3 production facilities and 850+ SKUs managed entirely through disconnected spreadsheets. Chronic inventory inaccuracies and 2-week month-end reconciliation.</div>
+        <div class="cs-results">
+          <div class="cs-res-item"><div class="cs-res-num">65%</div><div class="cs-res-lbl">Inventory Error Reduction</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">₹12L</div><div class="cs-res-lbl">Annual Savings</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">3</div><div class="cs-res-lbl">Facilities Connected</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">2hrs</div><div class="cs-res-lbl">Month-End Close</div></div>
+        </div>
+        <div class="cs-tech-row"><span class="cs-tech">Odoo v17</span><span class="cs-tech">Python</span><span class="cs-tech">PostgreSQL</span><span class="cs-tech">AWS</span></div>
+        <button class="cs-read">Read Full Case Study <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="cs-card ov-fade" data-cs-cat="retail" onclick="openCsModal('cs2')">
+      <div class="cs-hd" style="background:linear-gradient(135deg,#0f2a1a,#1a4a2e)">
+        <div class="cs-ind-badge" style="background:rgba(34,197,94,.18);color:#86efac">🛒 Retail</div>
+        <div class="cs-company">Retail Chain XYZ</div>
+        <div class="cs-tagline">ERPNext full retail implementation</div>
+      </div>
+      <div class="cs-card-body">
+        <div class="cs-challenge-lbl">Challenge</div>
+        <div class="cs-challenge-txt">Multi-store retail chain with constant stockouts at high-demand locations while overstocking others.</div>
+        <div class="cs-results">
+          <div class="cs-res-item"><div class="cs-res-num">70%</div><div class="cs-res-lbl">Stockout Reduction</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">₹8L</div><div class="cs-res-lbl">Inventory Savings</div></div>
+        </div>
+        <div class="cs-tech-row"><span class="cs-tech">ERPNext</span><span class="cs-tech">POS</span><span class="cs-tech">Razorpay</span></div>
+        <button class="cs-read">Read Case Study <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="cs-card ov-fade" data-cs-cat="logistics" onclick="openCsModal('cs4')">
+      <div class="cs-hd" style="background:linear-gradient(135deg,#0f2020,#1a3d3d)">
+        <div class="cs-ind-badge" style="background:rgba(14,165,233,.18);color:#7dd3fc">🚚 Logistics</div>
+        <div class="cs-company">Regional 3PL Provider</div>
+        <div class="cs-tagline">D365 F&amp;O · Advanced WMS · Azure</div>
+      </div>
+      <div class="cs-card-body">
+        <div class="cs-challenge-lbl">Challenge</div>
+        <div class="cs-challenge-txt">No client self-service portal, manual billing with disputes, sub-optimal space utilisation.</div>
+        <div class="cs-results">
+          <div class="cs-res-item"><div class="cs-res-num">-45%</div><div class="cs-res-lbl">Billing Disputes</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">+28%</div><div class="cs-res-lbl">Space Utilisation</div></div>
+        </div>
+        <div class="cs-tech-row"><span class="cs-tech">D365 F&amp;O</span><span class="cs-tech">Azure</span><span class="cs-tech">Power BI</span></div>
+        <button class="cs-read">Read Case Study <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="cs-card ov-fade" data-cs-cat="electronics" onclick="openCsModal('cs5')">
+      <div class="cs-hd" style="background:linear-gradient(135deg,#0a1a30,#0f3060)">
+        <div class="cs-ind-badge" style="background:rgba(37,99,235,.18);color:#93c5fd">🔌 Electronics</div>
+        <div class="cs-company">PCB Manufacturing Ltd.</div>
+        <div class="cs-tagline">D365 F&amp;O advanced manufacturing</div>
+      </div>
+      <div class="cs-card-body">
+        <div class="cs-challenge-lbl">Challenge</div>
+        <div class="cs-challenge-txt">No component-level traceability, production scheduling on spreadsheets, no digital quality audit trail.</div>
+        <div class="cs-results">
+          <div class="cs-res-item"><div class="cs-res-num">100%</div><div class="cs-res-lbl">Traceability</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">-52%</div><div class="cs-res-lbl">Quality Incidents</div></div>
+        </div>
+        <div class="cs-tech-row"><span class="cs-tech">D365 F&amp;O</span><span class="cs-tech">Quality Mgmt</span><span class="cs-tech">Power BI</span></div>
+        <button class="cs-read">Read Case Study <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="cs-card ov-fade" data-cs-cat="finance" onclick="openCsModal('cs6')">
+      <div class="cs-hd" style="background:linear-gradient(135deg,#0a1e0a,#1a3a20)">
+        <div class="cs-ind-badge" style="background:rgba(34,197,94,.18);color:#86efac">💹 Finance</div>
+        <div class="cs-company">Multi-Entity Enterprise Group</div>
+        <div class="cs-tagline">D365 Finance · 5 entity consolidation</div>
+      </div>
+      <div class="cs-card-body">
+        <div class="cs-challenge-lbl">Challenge</div>
+        <div class="cs-challenge-txt">5 entities on separate accounting systems with 3-week manual consolidation and no executive dashboard.</div>
+        <div class="cs-results">
+          <div class="cs-res-item"><div class="cs-res-num">3hrs</div><div class="cs-res-lbl">Consolidated Close</div></div>
+          <div class="cs-res-item"><div class="cs-res-num">5</div><div class="cs-res-lbl">Entities Unified</div></div>
+        </div>
+        <div class="cs-tech-row"><span class="cs-tech">D365 Finance</span><span class="cs-tech">Power BI</span><span class="cs-tech">Azure</span></div>
+        <button class="cs-read">Read Case Study <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="ov-cta-sec">
+    <div class="ov-cta-inner">
+      <div class="ov-cta-lbl">Start Your Journey</div>
+      <h2>Ready to Become Our <span>Next Success Story?</span></h2>
+      <p>Let's discuss your business challenges and how we can help you achieve measurable results.</p>
+      <div class="ov-cta-btns">
+        <button class="btn-teal-sm" onclick="closePage();setTimeout(()=>document.querySelector('#contact').scrollIntoView({behavior:'smooth'}),400)">Book Free Consultation</button>
+        <button class="btn-ghost-sm" onclick="showPage('blog')">Read Our Blog</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ BLOG OVERLAY ═══════════════════ -->
+<div class="page-overlay" id="overlay-blog">
+  <div class="back-bar">
+    <button class="back-btn" onclick="closePage()"><svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Back to Home</button>
+    <span class="back-bar-sep">|</span>
+    <span class="back-bar-title">Blog &amp; Insights</span>
+    <div class="overlay-nav-links">
+      <a onclick="showPage('case-studies')" style="cursor:pointer">Case Studies</a>
+      <a onclick="showPage('careers')" style="cursor:pointer">Careers</a>
+      <a href="#contact" onclick="closePage()" style="color:var(--cyan);font-weight:600">Free Consultation</a>
+    </div>
+  </div>
+  <div class="ov-page-hero">
+    <div class="ov-ph-grid"></div>
+    <div class="ov-ph-glow"></div>
+    <div class="ov-ph-inner">
+      <div class="ov-ph-label">Insights &amp; Resources</div>
+      <h1 class="ov-ph-title">ERP &amp; Transformation <span>Knowledge Hub</span></h1>
+      <p class="ov-ph-sub">In-depth guides, comparisons, and practical insights for ERP decision-makers, operations directors, and finance leaders in India.</p>
+    </div>
+  </div>
+  <div style="padding:40px 5% 0;background:var(--light)">
+    <div style="max-width:1280px;margin:0 auto">
+      <div class="ov-label" style="margin-bottom:1.1rem">Featured Article</div>
+      <div class="blog-featured-card ov-fade" onclick="openArticleModal('a1')">
+        <div class="bfc-img">
+          <div class="bfc-img-bg"></div>
+          <div class="bfc-img-glow"></div>
+          <div style="position:relative;z-index:1">
+            <div class="bfc-cat" style="background:rgba(37,99,235,.15);color:#93c5fd">🏭 ERP Implementation Guide</div>
+            <div class="bfc-title">The Complete ERP Selection Guide for Indian Manufacturers in 2025</div>
+          </div>
+          <div class="bfc-stats">
+            <div class="bfc-stat"><div class="bfc-stat-n">5<em>+</em></div><div class="bfc-stat-l">Platforms Compared</div></div>
+            <div class="bfc-stat"><div class="bfc-stat-n">15<em>min</em></div><div class="bfc-stat-l">Read Time</div></div>
+            <div class="bfc-stat"><div class="bfc-stat-n">2025</div><div class="bfc-stat-l">Latest Edition</div></div>
+            <div class="bfc-stat"><div class="bfc-stat-n">Free</div><div class="bfc-stat-l">No Gate</div></div>
+          </div>
+        </div>
+        <div class="bfc-body">
+          <div class="bfc-meta">
+            <span class="bfc-tag" style="background:rgba(37,99,235,.1);color:var(--blue2)">ERP Guide</span>
+            <span class="bfc-date">June 2025</span>
+            <span class="bfc-read">📖 15 min</span>
+          </div>
+          <h3>The Complete ERP Selection Guide for Indian Manufacturers in 2025</h3>
+          <p>Choosing the right ERP platform is the most critical technology decision a manufacturing business will make. This guide compares Microsoft Dynamics 365, SAP S/4HANA, ERPNext, and Odoo across cost, GST compliance, scalability, and TCO — tailored for Indian SMBs and enterprises.</p>
+          <div class="bfc-author">
+            <div class="bfc-avatar">AR</div>
+            <div>
+              <div class="bfc-author-name">Arun Rajendran</div>
+              <div class="bfc-author-role">ERP Practice Lead</div>
+            </div>
+          </div>
+          <button class="read-link-btn">Read Full Article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="background:var(--light);padding-bottom:64px">
+    <div class="blog-layout-inner">
+      <div>
+        <div class="ov-tabs" id="blogTabs" style="margin-bottom:1.75rem">
+          <button class="ov-tab active" data-blog-cat="all">All</button>
+          <button class="ov-tab" data-blog-cat="erp">ERP</button>
+          <button class="ov-tab" data-blog-cat="supply-chain">Supply Chain</button>
+          <button class="ov-tab" data-blog-cat="ai">AI &amp; Automation</button>
+          <button class="ov-tab" data-blog-cat="finance">Finance</button>
+          <button class="ov-tab" data-blog-cat="compliance">GST &amp; Compliance</button>
+        </div>
+        <div class="posts-grid" id="postsGrid">
+          <div class="blog-card ov-fade" data-blog-cat="erp" onclick="openArticleModal('a2')">
+            <div class="bc-img" style="background:linear-gradient(135deg,#0f2040,#1a4fd6)"><div class="bc-grid-bg"></div><div class="bc-icon">⚡</div></div>
+            <div class="bc-body">
+              <div class="bc-meta"><span class="bc-tag" style="background:rgba(37,99,235,.1);color:var(--blue2)">ERP</span><span class="bc-date">May 2025</span><span class="bc-rt">8 min</span></div>
+              <h3>Microsoft Dynamics 365 vs SAP S/4HANA: Which Is Right for Your Business in India?</h3>
+              <p>Head-to-head comparison across pricing, India-specific features, implementation complexity, and who each is best suited for.</p>
+              <div class="bc-foot">
+                <div class="bc-author-mini"><div class="bc-av" style="background:linear-gradient(135deg,#2563eb,#0ea5e9)">AR</div><span class="bc-an">Arun Rajendran</span></div>
+                <div class="bc-arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </div>
+          </div>
+          <div class="blog-card ov-fade" data-blog-cat="supply-chain" onclick="openArticleModal('a3')">
+            <div class="bc-img" style="background:linear-gradient(135deg,#0f2a1a,#166534)"><div class="bc-grid-bg"></div><div class="bc-icon">📦</div></div>
+            <div class="bc-body">
+              <div class="bc-meta"><span class="bc-tag" style="background:rgba(34,197,94,.1);color:#16a34a">Supply Chain</span><span class="bc-date">May 2025</span><span class="bc-rt">10 min</span></div>
+              <h3>5 Supply Chain KPIs Every Manufacturing CFO Should Track in Real-Time</h3>
+              <p>From inventory turnover to perfect order rate — the metrics that directly impact profitability and how to build live dashboards.</p>
+              <div class="bc-foot">
+                <div class="bc-author-mini"><div class="bc-av" style="background:linear-gradient(135deg,#22c55e,#0ea5e9)">SK</div><span class="bc-an">Suresh Kumar</span></div>
+                <div class="bc-arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </div>
+          </div>
+          <div class="blog-card ov-fade" data-blog-cat="compliance" onclick="openArticleModal('a4')">
+            <div class="bc-img" style="background:linear-gradient(135deg,#1c1008,#7c2d12)"><div class="bc-grid-bg"></div><div class="bc-icon">🧾</div></div>
+            <div class="bc-body">
+              <div class="bc-meta"><span class="bc-tag" style="background:rgba(245,158,11,.1);color:#b45309">GST &amp; Compliance</span><span class="bc-date">Apr 2025</span><span class="bc-rt">7 min</span></div>
+              <h3>GST E-Invoicing for Manufacturers: A Complete Implementation Checklist for 2025</h3>
+              <p>Step-by-step guide to e-invoicing and e-way bill automation — IRP integration, ERP connectivity, and pitfalls to avoid.</p>
+              <div class="bc-foot">
+                <div class="bc-author-mini"><div class="bc-av" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">PM</div><span class="bc-an">Priya Menon</span></div>
+                <div class="bc-arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </div>
+          </div>
+          <div class="blog-card ov-fade" data-blog-cat="ai" onclick="openArticleModal('a5')">
+            <div class="bc-img" style="background:linear-gradient(135deg,#1c0f2a,#5b21b6)"><div class="bc-grid-bg"></div><div class="bc-icon">🤖</div></div>
+            <div class="bc-body">
+              <div class="bc-meta"><span class="bc-tag" style="background:rgba(139,92,246,.1);color:#7c3aed">AI &amp; Automation</span><span class="bc-date">Apr 2025</span><span class="bc-rt">9 min</span></div>
+              <h3>How AI Agents Are Transforming ERP Workflows: Real Use Cases for Indian SMBs</h3>
+              <p>Beyond chatbots — how AI agents are automating purchase orders, invoice processing, demand forecasting inside ERP systems.</p>
+              <div class="bc-foot">
+                <div class="bc-author-mini"><div class="bc-av" style="background:linear-gradient(135deg,#8b5cf6,#0ea5e9)">VN</div><span class="bc-an">Vijay Nair</span></div>
+                <div class="bc-arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="ov-sidebar">
+        <div class="sw">
+          <div class="sw-title">Popular Articles</div>
+          <div class="pop-list">
+            <div class="pop-item" onclick="openArticleModal('a1')"><div class="pop-n">01</div><div><div class="pop-title">Complete ERP Selection Guide for Indian Manufacturers 2025</div><div class="pop-meta">15 min · ERP Guide</div></div></div>
+            <div class="pop-item" onclick="openArticleModal('a4')"><div class="pop-n">02</div><div><div class="pop-title">GST E-Invoicing Implementation Checklist 2025</div><div class="pop-meta">7 min · Compliance</div></div></div>
+            <div class="pop-item" onclick="openArticleModal('a5')"><div class="pop-n">03</div><div><div class="pop-title">How AI Agents Are Transforming ERP Workflows</div><div class="pop-meta">9 min · AI &amp; Automation</div></div></div>
+          </div>
+        </div>
+        <div class="sw">
+          <div class="sw-title">Browse by Topic</div>
+          <div class="topic-cloud">
+            <span class="tp">ERP Implementation</span><span class="tp">Microsoft Dynamics</span><span class="tp">SAP</span><span class="tp">ERPNext</span><span class="tp">Odoo</span><span class="tp">GST Compliance</span><span class="tp">Supply Chain</span><span class="tp">Warehouse WMS</span><span class="tp">AI Automation</span>
+          </div>
+        </div>
+        <div class="sw nl-widget">
+          <div class="sw-title">📬 Weekly Insights</div>
+          <p>ERP guides, compliance updates and transformation insights every Tuesday.</p>
+          <input class="nl-inp" type="email" placeholder="Your work email">
+          <button class="nl-btn" onclick="this.textContent='✓ Subscribed!';this.style.background='#059669';this.disabled=true">Subscribe Free</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <div class="ov-cta-sec">
+    <div class="ov-cta-inner">
+      <div class="ov-cta-lbl">Ready to Act?</div>
+      <h2>Turn Insights Into <span>Real Results</span></h2>
+      <p>Let our experts help you design and implement the right ERP and transformation strategy for your business.</p>
+      <div class="ov-cta-btns">
+        <button class="btn-teal-sm" onclick="closePage();setTimeout(()=>document.querySelector('#contact').scrollIntoView({behavior:'smooth'}),400)">Book Free Consultation</button>
+        <button class="btn-ghost-sm" onclick="showPage('case-studies')">View Case Studies</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ CAREERS OVERLAY ═══════════════════ -->
+<div class="page-overlay" id="overlay-careers">
+  <div class="back-bar">
+    <button class="back-btn" onclick="closePage()"><svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Back to Home</button>
+    <span class="back-bar-sep">|</span><span class="back-bar-title">Careers</span>
+    <div class="overlay-nav-links">
+      <a onclick="showPage('case-studies')" style="cursor:pointer">Case Studies</a>
+      <a onclick="showPage('blog')" style="cursor:pointer">Blog</a>
+      <a href="#contact" onclick="closePage()" style="color:var(--cyan);font-weight:600">Free Consultation</a>
+    </div>
+  </div>
+  <div class="ov-page-hero" style="text-align:left;padding:0">
+    <div class="ov-ph-grid"></div>
+    <div class="ph-glow-a" style="position:absolute;top:-10%;right:-5%;width:550px;height:550px;border-radius:50%;background:radial-gradient(circle,rgba(14,165,233,.09) 0%,transparent 65%);pointer-events:none"></div>
+    <div class="car-hero-grid">
+      <div class="car-hero-text">
+        <div class="ov-ph-label">We're Hiring</div>
+        <h1 class="ov-ph-title" style="text-align:left">Build the Future of <span>Enterprise Technology</span> With Us</h1>
+        <p class="ov-ph-sub" style="text-align:left;margin:0 0 1.75rem">Join a team of ERP consultants, developers, and transformation specialists genuinely changing how Indian businesses operate. Work on challenging projects, grow fast, and make a real impact.</p>
+        <div class="car-hero-btns">
+          <button class="car-btn-p" onclick="document.getElementById('openRoles').scrollIntoView({behavior:'smooth'})">View Open Roles <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+          <button class="car-btn-o" onclick="document.getElementById('carCulture').scrollIntoView({behavior:'smooth'})">Our Culture</button>
+        </div>
+      </div>
+      <div class="hero-stats-box">
+        <div class="hs-item"><div class="hs-num">50<em>+</em></div><div class="hs-lbl">Team Members</div></div>
+        <div class="hs-item"><div class="hs-num">5<em>+</em></div><div class="hs-lbl">Years in Business</div></div>
+        <div class="hs-item"><div class="hs-num">8<em>+</em></div><div class="hs-lbl">Open Positions</div></div>
+        <div class="hs-item"><div class="hs-num">100<em>%</em></div><div class="hs-lbl">Learning Culture</div></div>
+        <div class="hs-perks">
+          <div class="hs-perks-title">What We Offer</div>
+          <div class="hs-perks-list"><span class="hs-perk">Certification Support</span><span class="hs-perk">Hybrid Work</span><span class="hs-perk">Health Insurance</span><span class="hs-perk">Appraisals</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ov-sec ov-sec-light" id="carCulture">
+    <div class="ov-max">
+      <div class="ov-label">Our Culture</div>
+      <h2 class="ov-title">Where <span>Consultants Become</span> Transformation Leaders</h2>
+      <p class="ov-sub" style="margin-bottom:2.5rem">We don't hire people to fill seats. We hire people who want to genuinely understand business problems and solve them with technology.</p>
+      <div class="culture-grid">
+        <div class="cc ov-fade">
+          <span class="cc-em">🎯</span><h3>Real Client Ownership</h3>
+          <p>From Day 1, you work directly with clients. You own your modules, deliverables, and client relationships.</p>
+        </div>
+        <div class="cc ov-fade">
+          <span class="cc-em">📈</span><h3>Fast Track Growth</h3>
+          <p>Strong performers move up quickly. Senior consultant to practice lead in 2–3 years is common here.</p>
+        </div>
+        <div class="cc ov-fade">
+          <span class="cc-em">🧠</span><h3>Continuous Learning</h3>
+          <p>We fund ERP and cloud certifications — D365, SAP, Odoo, Azure, AWS — and give dedicated learning time weekly.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ov-sec ov-sec-white" id="openRoles">
+    <div class="ov-max">
+      <div class="ov-label">Open Positions</div>
+      <h2 class="ov-title">Join Our <span>Growing Team</span></h2>
+      <p class="ov-sub" style="margin-bottom:2rem">All roles based in Chennai, Tamil Nadu. Hybrid work model.</p>
+      <div class="roles-filter-row" id="rolesFilter">
+        <button class="rfab active" data-dept="all">All Departments</button>
+        <button class="rfab" data-dept="erp">ERP Consulting</button>
+        <button class="rfab" data-dept="dev">Development</button>
+        <button class="rfab" data-dept="cloud">Cloud &amp; AI</button>
+      </div>
+      <div class="roles-count-txt">Showing <strong id="roleCount">8</strong> open positions</div>
+      <div class="jobs-list" id="jobsList">
+        <div class="jc ov-fade" data-dept="erp" onclick="openJobModal('j1')">
+          <div class="jc-left">
+            <div class="jc-top"><span class="jc-dept" style="background:rgba(37,99,235,.1);color:var(--blue2)">ERP Consulting</span><span class="jc-type">Full Time</span><span class="jc-new">🟢 New</span></div>
+            <h3>Microsoft Dynamics 365 F&amp;O Functional Consultant — Finance</h3>
+            <div class="jc-meta"><span class="jc-mi"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Chennai (Hybrid)</span></div>
+          </div>
+          <div class="jc-right"><div class="jc-exp">3–6 Years</div><button class="apply-btn">Apply Now</button></div>
+        </div>
+        <div class="jc ov-fade" data-dept="erp" onclick="openJobModal('j2')">
+          <div class="jc-left">
+            <div class="jc-top"><span class="jc-dept" style="background:rgba(37,99,235,.1);color:var(--blue2)">ERP Consulting</span><span class="jc-type">Full Time</span></div>
+            <h3>Microsoft Dynamics 365 F&amp;O Consultant — Supply Chain</h3>
+            <div class="jc-meta"><span class="jc-mi"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Chennai (Hybrid)</span></div>
+          </div>
+          <div class="jc-right"><div class="jc-exp">4–8 Years</div><button class="apply-btn">Apply Now</button></div>
+        </div>
+        <div class="jc ov-fade" data-dept="erp" onclick="openJobModal('j3')">
+          <div class="jc-left">
+            <div class="jc-top"><span class="jc-dept" style="background:rgba(37,99,235,.1);color:var(--blue2)">ERP Consulting</span><span class="jc-type">Full Time</span><span class="jc-new">🟢 New</span></div>
+            <h3>ERPNext / Frappe Developer &amp; Consultant</h3>
+            <div class="jc-meta"><span class="jc-mi"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Chennai (Hybrid)</span></div>
+          </div>
+          <div class="jc-right"><div class="jc-exp">2–5 Years</div><button class="apply-btn">Apply Now</button></div>
+        </div>
+        <div class="jc ov-fade" data-dept="erp" onclick="openJobModal('j4')">
+          <div class="jc-left">
+            <div class="jc-top"><span class="jc-dept" style="background:rgba(37,99,235,.1);color:var(--blue2)">ERP Consulting</span><span class="jc-type">Full Time</span></div>
+            <h3>Odoo Functional Consultant &amp; Developer</h3>
+            <div class="jc-meta"><span class="jc-mi"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Chennai (Hybrid)</span></div>
+          </div>
+          <div class="jc-right"><div class="jc-exp">2–5 Years</div><button class="apply-btn">Apply Now</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ov-cta-sec">
+    <div class="ov-cta-inner">
+      <div class="ov-cta-lbl">Don't See Your Role?</div>
+      <h2>We're Always Looking for <span>Great People</span></h2>
+      <p>If you're passionate about ERP or enterprise technology, send us your CV even if your role isn't listed.</p>
+      <div class="ov-cta-btns">
+        <a href="mailto:careers@innoverse360.com" class="btn-teal-sm">Send Us Your CV</a>
+        <button class="btn-ghost-sm" onclick="document.getElementById('openRoles').scrollIntoView({behavior:'smooth'})">View Open Roles</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SHARED MODAL -->
+<div class="ov-modal" id="ovModal" onclick="closeOvModal(event)">
+  <div class="ov-modal-box" id="ovModalBox">
+    <div class="omh" id="omHeader"><div class="omh-grid"></div><button class="om-close" onclick="closeOvModalBtn()">✕</button><div class="omh-content" id="omHeaderContent"></div></div>
+    <div class="om-body" id="omBody"></div>
+  </div>
+</div>
+
+<!-- ── JAVASCRIPT ENGINE ── -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── CONSTANTS ── */
+  const TOTAL_FRAMES = 297;
+  const FRAME_BASE   = './Source/ezgif-frame-';
+  const SALES_EMAIL  = 'sales@innoverse360.com';
+
+  /* ── STORY CHAPTERS ── */
+  const CHAPTERS = [
+    { start: 0,    end: 0.15, tag: 'Chapter 01 — Supply Chain Strategy', h2: 'Build a Smarter Supply Chain.<br><span class="grad">End to End.</span>', sub: 'Establish absolute transparency across materials, evaluate supplier scorecards, optimize inventory levels, and forecast dynamic demand in real-time.', glow: false, pip: 0 },
+    { start: 0.15, end: 0.28, tag: 'Chapter 02 — Production Excellence', h2: 'Transform Production Into<br><span class="grad">a Competitive Advantage.</span>', sub: 'Align materials, machine capacity, and workforce shifts dynamically. Minimize setup times, maximize throughput, and achieve peak OEE.', glow: false, pip: 1 },
+    { start: 0.28, end: 0.44, tag: 'Chapter 03 — Advanced Warehouse Management', h2: 'Warehouse Operations Designed<br><span class="grad">for Speed and Accuracy.</span>', sub: 'Modern warehouses require real-time visibility and operational control. We implement advanced warehouse solutions that optimize put-away, inventory, picking, and shipping.', glow: true, pip: 2 },
+    { start: 0.44, end: 0.62, tag: 'Chapter 04 — Finance Transformation', h2: 'Turn Financial Data Into<br><span class="grad">Strategic Intelligence.</span>', sub: 'Automate statutory compliance, period-end closes, and multi-entity consolidation. Connect operational ledger accounts in real-time.', glow: false, pip: 3 },
+    { start: 0.62, end: 0.80, tag: 'Chapter 05 — Business Intelligence & AI', h2: 'Transform Data Into<br><span class="grad">Actionable Insights.</span>', sub: 'Leverage custom AI agents to automate purchase orders and invoice processing. Stream routes and supply chain intelligence.', glow: false, pip: 4 },
+    { start: 0.80, end: 1.00, tag: 'Chapter 06 — Integrated Enterprise', h2: 'Every Major ERP Platform.<br><span class="grad">One Trusted Partner.</span>', sub: 'Certified experts across Microsoft Dynamics 365, SAP, ERPNext, Odoo, and custom ERP software, delivering localized compliance.', glow: false, pip: 5 }
+  ];
+
+  /* ── STATE ── */
+  let loadedImages   = {};
+  let loadedCount    = 0;
+  let currentChapter = 0;
+  let currentFrame   = 1;
+  let mouseX = window.innerWidth / 2;
+  let mouseY = window.innerHeight / 2;
+  let chartsInited   = false;
+  let currentPage    = null;
+  let submittedContact = false;
+  let submittedJob     = false;
+
+  /* ── HELPERS ── */
+  function frameSrc(n) {
+    return FRAME_BASE + String(n).padStart(3, '0') + '.jpg';
+  }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+  /* ── LOADING SCREEN ── */
+  const loaderEl = document.getElementById('loader');
+  const barEl    = document.getElementById('ld-bar');
+  const pctEl    = document.getElementById('ld-pct');
+
+  function updateLoader(p) {
+    const pct = Math.floor(p * 100);
+    if(barEl) barEl.style.width = pct + '%';
+    if(pctEl) pctEl.textContent = pct + '%';
+  }
+
+  function hideLoader() {
+    if(loaderEl) {
+      loaderEl.classList.add('gone');
+      setTimeout(() => { loaderEl.style.display = 'none'; }, 1000);
+    }
+    startApp();
+  }
+
+  function preloadFrames() {
+    const KEY_FRAMES = [1,15,30,50,70,90,100,110,120,140,150,165,180,200,210,225,240,250,265,280,297];
+    let phase2Started = false;
+
+    function phaseTwo() {
+      for (let i = 1; i <= TOTAL_FRAMES; i++) {
+        if (!loadedImages[i]) loadOne(i);
+      }
+    }
+
+    function loadOne(i) {
+      const img = new Image();
+      img.onload = img.onerror = () => {
+        loadedImages[i] = img;
+        loadedCount++;
+        updateLoader(loadedCount / TOTAL_FRAMES);
+        if (loadedCount >= KEY_FRAMES.length && !phase2Started) {
+          phase2Started = true;
+          hideLoader();
+          phaseTwo();
+        }
+      };
+      img.src = frameSrc(i);
+    }
+
+    KEY_FRAMES.forEach(i => loadOne(i));
+  }
+
+  /* ── START APP ── */
+  function startApp() {
+    initLenis();
+    initGSAP();
+    initParticles();
+    initNav();
+    initCursor();
+    initProgressBar();
+    initFAQ();
+    initMagneticButtons();
+    initHeroParallax();
+  }
+
+  /* ── LENIS SMOOTH SCROLL ── */
+  let lenis;
+  function initLenis() {
+    try {
+      if (window.Lenis) {
+        lenis = new Lenis({ lerp: 0.08, smoothWheel: true });
+        function raf(time) {
+          lenis.raf(time);
+          if (typeof gsap !== 'undefined') ScrollTrigger.update();
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      }
+    } catch(e) {}
+  }
+
+  /* ── GSAP ANIMATIONS ── */
+  function initGSAP() {
+    if (typeof gsap === 'undefined') { fallbackAnimate(); return; }
+    gsap.registerPlugin(ScrollTrigger);
+
+    /* Hero entrance */
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.to('#hero-badge', { opacity:1, y:0, duration:.8 }, .3)
+      .to('.hero-h1',    { opacity:1, y:0, duration:.9 }, .5)
+      .to('.hero-sub',   { opacity:1, y:0, duration:.8 }, .7)
+      .to('.hero-btns',  { opacity:1, y:0, duration:.7 }, .85)
+      .to('.hero-chips', { opacity:1, y:0, duration:.7 }, .95);
+
+    /* Scroll-driven Image Sequence */
+    const seqEl  = document.getElementById('cseq');
+    const seqImg = document.getElementById('seq-img');
+    const seqGlow= document.getElementById('seq-glow');
+    const seqFn  = document.getElementById('seq-fn');
+
+    if(seqEl) {
+      seqEl.style.height = (TOTAL_FRAMES * 18) + 'px'; // ~5346px for smooth scrub
+    }
+
+    ScrollTrigger.create({
+      trigger: '#cseq',
+      start: 'top top',
+      end: 'bottom bottom',
+      pin: '#cpin',
+      anticipatePin: 1,
+      scrub: 0.3,
+      onUpdate(self) {
+        const p = self.progress;
+        const frameNum = clamp(Math.round(p * (TOTAL_FRAMES - 1)) + 1, 1, TOTAL_FRAMES);
+
+        if (frameNum !== currentFrame) {
+          currentFrame = frameNum;
+          const imgObj = loadedImages[frameNum];
+          if (imgObj && seqImg) seqImg.src = imgObj.src;
+          else if(seqImg) seqImg.src = frameSrc(frameNum);
+          if (seqFn) seqFn.textContent = String(frameNum).padStart(3,'0') + ' / 297';
+        }
+
+        const ch = CHAPTERS.findIndex(c => p >= c.start && p < c.end);
+        const idx = ch === -1 ? CHAPTERS.length - 1 : ch;
+
+        if (idx !== currentChapter) {
+          currentChapter = idx;
+          updateChapter(CHAPTERS[idx]);
+        }
+
+        if (seqGlow) {
+          if (p > 0.28 && p < 0.44) seqGlow.classList.add('active');
+          else seqGlow.classList.remove('active');
+        }
+      }
+    });
+
+    /* Fade-up elements */
+    document.querySelectorAll('.fade-up').forEach(el => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 88%',
+        onEnter() {
+          gsap.to(el, { opacity:1, y:0, duration:.8, ease:'power3.out' });
+        }
+      });
+    });
+
+    /* Fade-in elements */
+    document.querySelectorAll('.fade-in').forEach(el => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 85%',
+        onEnter() {
+          gsap.to(el, { opacity:1, duration:1, ease:'power2.out' });
+        }
+      });
+    });
+
+    /* Package AI cards stagger */
+    ScrollTrigger.create({
+      trigger: '#ai-cards',
+      start: 'top 75%',
+      onEnter() {
+        document.querySelectorAll('.ai-card').forEach((card) => {
+          const delay = parseInt(card.dataset.delay || 0);
+          setTimeout(() => card.classList.add('vis'), delay);
+        });
+      }
+    });
+
+    /* Counter animations */
+    document.querySelectorAll('.counter').forEach(el => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 85%',
+        once: true,
+        onEnter() { animateCounter(el); }
+      });
+    });
+
+    /* Charts init on scroll */
+    ScrollTrigger.create({
+      trigger: '#analytics',
+      start: 'top 80%',
+      once: true,
+      onEnter() {
+        if (!chartsInited) { chartsInited = true; initCharts(); }
+      }
+    });
+  }
+
+  /* ── CHAPTER TRANSITION ── */
+  function updateChapter(ch) {
+    const tagEl = document.getElementById('seq-ch-tag');
+    const h2El  = document.getElementById('seq-h2');
+    const subEl = document.getElementById('seq-sub');
+    const textWrap = document.getElementById('seq-text');
+
+    if(textWrap) textWrap.classList.remove('visible');
+
+    setTimeout(() => {
+      if (tagEl) tagEl.textContent = ch.tag;
+      if (h2El)  h2El.innerHTML   = ch.h2;
+      if (subEl) subEl.textContent = ch.sub;
+      if (textWrap) textWrap.classList.add('visible');
+    }, 180);
+
+    for (let i = 0; i < 6; i++) {
+      const pip = document.getElementById('pip' + i);
+      if (pip) pip.classList.toggle('active', i === ch.pip);
+    }
+  }
+
+  /* ── COUNTER ANIMATION ── */
+  function animateCounter(el) {
+    const target = parseFloat(el.dataset.target);
+    const dur = 2000;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / dur, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = target % 1 === 0
+        ? Math.round(ease * target).toLocaleString()
+        : (ease * target).toFixed(1);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  /* ── THREE.JS PARTICLES ── */
+  function initParticles() {
+    if (typeof THREE === 'undefined') return;
+    const canvas = document.getElementById('hero-canvas');
+    if (!canvas) return;
+
+    const scene    = new THREE.Scene();
+    const camera   = new THREE.PerspectiveCamera(60, canvas.offsetWidth / canvas.offsetHeight || 1, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(canvas.offsetWidth, canvas.offsetHeight);
+    camera.position.z = 6;
+
+    const COUNT = 1200;
+    const pos   = new Float32Array(COUNT * 3);
+    const col   = new Float32Array(COUNT * 3);
+    const vel   = new Float32Array(COUNT * 3);
+
+    for (let i = 0; i < COUNT; i++) {
+      pos[i*3]   = (Math.random() - .5) * 24;
+      pos[i*3+1] = (Math.random() - .5) * 14;
+      pos[i*3+2] = (Math.random() - .5) * 8;
+      vel[i*3]   = (Math.random() - .5) * .002;
+      vel[i*3+1] = (Math.random() - .5) * .002;
+      vel[i*3+2] = (Math.random() - .5) * .001;
+      const t = Math.random();
+      if (t < .5) { col[i*3]=0; col[i*3+1]=.78; col[i*3+2]=1; }
+      else if (t < .75) { col[i*3]=.29; col[i*3+1]=.36; col[i*3+2]=1; }
+      else { col[i*3]=.49; col[i*3+1]=.36; col[i*3+2]=1; }
+    }
+
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('color',    new THREE.BufferAttribute(col, 3));
+
+    const mat = new THREE.PointsMaterial({
+      size: .035, vertexColors: true,
+      transparent: true, opacity: .55,
+      blending: THREE.AdditiveBlending, depthWrite: false
+    });
+
+    const points = new THREE.Points(geo, mat);
+    scene.add(points);
+
+    let mx = 0, my = 0;
+    window.addEventListener('mousemove', e => {
+      mx = (e.clientX / window.innerWidth  - .5) * 2;
+      my = (e.clientY / window.innerHeight - .5) * 2;
+    });
+
+    function animate() {
+      if (!document.getElementById('hero')) return;
+      requestAnimationFrame(animate);
+      const p = geo.attributes.position;
+      for (let i = 0; i < COUNT; i++) {
+        p.array[i*3]   += vel[i*3];
+        p.array[i*3+1] += vel[i*3+1];
+        p.array[i*3+2] += vel[i*3+2];
+        if (Math.abs(p.array[i*3])   > 12) vel[i*3]   *= -1;
+        if (Math.abs(p.array[i*3+1]) > 7)  vel[i*3+1] *= -1;
+        if (Math.abs(p.array[i*3+2]) > 4)  vel[i*3+2] *= -1;
+      }
+      p.needsUpdate = true;
+      points.rotation.y += .00015 + mx * .00008;
+      points.rotation.x += .00008 + my * .00005;
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = canvas.offsetWidth / canvas.offsetHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(canvas.offsetWidth, canvas.offsetHeight);
+    });
+  }
+
+  /* ── NAV BEHAVIOR ── */
+  function initNav() {
+    const nav = document.getElementById('nav');
+    const ham = document.getElementById('hamburger');
+    const mob = document.getElementById('mob-menu');
+
+    window.addEventListener('scroll', () => {
+      if(nav) nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    if (ham) {
+      ham.addEventListener('click', () => {
+        if(mob) mob.classList.toggle('open');
+        ham.classList.toggle('active');
+        const expanded = ham.classList.contains('active');
+        ham.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      });
+    }
+
+    if(mob) {
+      mob.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          mob.classList.remove('open');
+          if(ham) ham.classList.remove('active');
+        });
+      });
+    }
+  }
+
+  /* ── CUSTOM CURSOR ── */
+  function initCursor() {
+    const cg = document.getElementById('cg');
+    const cd = document.getElementById('cd');
+    if (!cg || !cd) return;
+
+    let cgX = mouseX, cgY = mouseY;
+    let cdX = mouseX, cdY = mouseY;
+
+    function moveCursor() {
+      cgX += (mouseX - cgX) * .08;
+      cgY += (mouseY - cgY) * .08;
+      cdX += (mouseX - cdX) * .18;
+      cdY += (mouseY - cdY) * .18;
+      cg.style.left = cgX + 'px';
+      cg.style.top  = cgY + 'px';
+      cd.style.left = cdX + 'px';
+      cd.style.top  = cdY + 'px';
+      requestAnimationFrame(moveCursor);
+    }
+    moveCursor();
+
+    window.addEventListener('mousemove', e => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+    });
+
+    document.querySelectorAll('a, button, .btn-p, .btn-g, .nav-cta, .mc, .sys-node, .m-card, .stat-row, .faq-q, .ov-tab, .rfab, .jc').forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('btn-hover'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('btn-hover'));
+    });
+  }
+
+  /* ── PROGRESS BAR ── */
+  function initProgressBar() {
+    const pb = document.getElementById('pb');
+    if (!pb) return;
+    window.addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      pb.style.width = (window.scrollY / max * 100) + '%';
+    });
+  }
+
+  /* ── HERO PARALLAX ── */
+  function initHeroParallax() {
+    const heroImg = document.getElementById('hero-img');
+    if (!heroImg) return;
+    window.addEventListener('mousemove', e => {
+      const x = (e.clientX / window.innerWidth  - .5) * 12;
+      const y = (e.clientY / window.innerHeight - .5) * 8;
+      heroImg.style.transform = `scale(1.08) translate(${x}px,${y}px)`;
+    });
+  }
+
+  /* ── FAQ ACCORDION ── */
+  function initFAQ() {
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const ans   = btn.nextElementSibling;
+        const isOpen = btn.classList.contains('open');
+        document.querySelectorAll('.faq-q.open').forEach(b => {
+          b.classList.remove('open');
+          b.setAttribute('aria-expanded','false');
+          if(b.nextElementSibling) b.nextElementSibling.style.maxHeight = '0';
+        });
+        if (!isOpen && ans) {
+          btn.classList.add('open');
+          btn.setAttribute('aria-expanded','true');
+          ans.style.maxHeight = ans.scrollHeight + 'px';
+        }
+      });
+    });
+  }
+
+  /* ── MAGNETIC BUTTONS ── */
+  function initMagneticButtons() {
+    document.querySelectorAll('.btn-p, .btn-g, .nav-cta, .cf-submit').forEach(btn => {
+      btn.addEventListener('mousemove', e => {
+        const r = btn.getBoundingClientRect();
+        const x = (e.clientX - r.left - r.width  / 2) * .25;
+        const y = (e.clientY - r.top  - r.height / 2) * .25;
+        btn.style.transform = `translate(${x}px,${y}px)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+  }
+
+  /* ── CHART.JS DASHBOARDS ── */
+  function initCharts() {
+    if (typeof Chart === 'undefined') return;
+
+    Chart.defaults.color = 'rgba(255,255,255,.5)';
+    Chart.defaults.borderColor = 'rgba(255,255,255,.06)';
+    const P = '#00C8FF', S = '#4B7BFF', A = '#7E5CFF', G2 = '#22c55e';
+
+    /* OEE Line Chart */
+    new Chart(document.getElementById('chart-oee'), {
+      type: 'line',
+      data: {
+        labels: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+        datasets: [{
+          label: 'OEE %', data: [78,81,80,84,86,85,89,90,88,92,93,94],
+          borderColor: P, backgroundColor: 'rgba(0,200,255,.08)',
+          fill: true, tension: .4, borderWidth: 2, pointRadius: 3, pointBackgroundColor: P
+        }]
+      },
+      options: { ...chartBase(), scales: { y: { min: 70, max: 100, ticks: { color: 'rgba(255,255,255,.4)', callback: v => v+'%' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+
+    /* Throughput Bar */
+    new Chart(document.getElementById('chart-tp'), {
+      type: 'bar',
+      data: {
+        labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+        datasets: [
+          { label: 'Actual Units', data: [2900,3100,2850,3200,3150,2700,3000], backgroundColor: 'rgba(0,200,255,.6)', borderRadius: 4 },
+          { label: 'Forecast Units', data: [3000,3050,3000,3100,3200,2800,3100], backgroundColor: 'rgba(126,92,255,.4)', borderRadius: 4 }
+        ]
+      },
+      options: { ...chartBase(), scales: { y: { ticks: { color: 'rgba(255,255,255,.4)' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+
+    /* Inventory Donut */
+    new Chart(document.getElementById('chart-inv'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Raw Materials','WIP','Finished Goods','Spare Parts'],
+        datasets: [{ data: [30,20,38,12], backgroundColor: [P, S, A, G2], borderWidth: 0, hoverOffset: 6 }]
+      },
+      options: { ...chartBase(), cutout: '68%', plugins: { legend: { display: true, position: 'bottom', labels: { color: 'rgba(255,255,255,.5)', padding: 14, font: { size: 11 } } } } }
+    });
+
+    /* Machine Health Radar */
+    new Chart(document.getElementById('chart-mh'), {
+      type: 'radar',
+      data: {
+        labels: ['Vibration','Temp','Pressure','Speed','Lubrication','Power'],
+        datasets: [
+          { label: 'Actual', data: [92,88,95,91,87,94], backgroundColor: 'rgba(0,200,255,.15)', borderColor: P, borderWidth: 2, pointBackgroundColor: P },
+          { label: 'Baseline', data: [80,80,80,80,80,80], backgroundColor: 'rgba(255,255,255,.04)', borderColor: 'rgba(255,255,255,.2)', borderWidth: 1, borderDash: [4,4], pointRadius: 0 }
+        ]
+      },
+      options: { ...chartBase(), scales: { r: { grid: { color: 'rgba(255,255,255,.07)' }, ticks: { display: false }, pointLabels: { color: 'rgba(255,255,255,.5)', font: { size: 11 } } } } }
+    });
+
+    /* Fulfillment Line */
+    new Chart(document.getElementById('chart-fl'), {
+      type: 'line',
+      data: {
+        labels: ['Q1 23','Q2 23','Q3 23','Q4 23','Q1 24','Q2 24'],
+        datasets: [{
+          label: 'On-Time %', data: [94,95.5,96,97,98.2,99.7],
+          borderColor: G2, backgroundColor: 'rgba(34,197,94,.08)',
+          fill: true, tension: .4, borderWidth: 2, pointRadius: 4, pointBackgroundColor: G2
+        }]
+      },
+      options: { ...chartBase(), scales: { y: { min: 90, max: 100, ticks: { color: 'rgba(255,255,255,.4)', callback: v => v+'%' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+
+    /* Carbon Bar */
+    new Chart(document.getElementById('chart-co'), {
+      type: 'bar',
+      data: {
+        labels: ['Logistics','Factory','Packaging','Data Ctrs','Office','Offset'],
+        datasets: [{
+          label: 'CO₂ tonnes',
+          data: [420, 380, 95, 65, 30, -180],
+          backgroundColor: ctx => ctx.raw < 0 ? 'rgba(34,197,94,.7)' : 'rgba(0,200,255,.5)',
+          borderRadius: 4
+        }]
+      },
+      options: { ...chartBase(), scales: { y: { ticks: { color: 'rgba(255,255,255,.4)' } }, x: { ticks: { color: 'rgba(255,255,255,.4)' } } } }
+    });
+  }
+
+  function chartBase() {
+    return {
+      responsive: true,
+      maintainAspectRatio: false,
+      animation: { duration: 1400, easing: 'easeOutQuart' },
+      plugins: { legend: { display: false } }
+    };
+  }
+
+  /* ── FALLBACK (no GSAP) ── */
+  function fallbackAnimate() {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.transition = 'opacity .8s ease, transform .8s ease';
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: .1 });
+    document.querySelectorAll('.fade-up, .fade-in').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(40px)';
+      obs.observe(el);
+    });
+    document.querySelectorAll('.hero-badge, .hero-h1, .hero-sub, .hero-btns, .hero-chips').forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+    });
+  }
+
+  /* ── BOOT ── */
+  preloadFrames();
+
+  /* ── OVERLAYS EXPOSED TO GLOBAL SCOPE ── */
+  window.showPage = function(name) {
+    if(currentPage) {
+      const activeOv = document.getElementById('overlay-' + currentPage);
+      if(activeOv) activeOv.classList.remove('active');
+    }
+    const ov = document.getElementById('overlay-' + name);
+    if(ov) {
+      ov.classList.add('active');
+      currentPage = name;
+      document.body.style.overflow = 'hidden';
+      // Animate slide items
+      setTimeout(() => {
+        ov.querySelectorAll('.ov-fade').forEach(item => item.classList.add('vis'));
+      }, 100);
+    }
+  };
+
+  window.closePage = function() {
+    if(currentPage) {
+      const activeOv = document.getElementById('overlay-' + currentPage);
+      if(activeOv) {
+        activeOv.classList.remove('active');
+        activeOv.querySelectorAll('.ov-fade').forEach(item => item.classList.remove('vis'));
+      }
+      currentPage = null;
+      document.body.style.overflow = '';
+    }
+  };
+
+  /* ── OVERLAY DATA STRUCTURES ── */
+  const CASE_STUDIES = {
+    cs1: {
+      tag: '🏭 Manufacturing', bg: 'linear-gradient(135deg,#0f2040,#1a3a6b)', color: '#93c5fd', bgColor: 'rgba(37,99,235,.18)',
+      company: 'Mumbai Manufacturing Co.',
+      title: 'Odoo ERP Across 3 Operations Facilities',
+      results: [
+        { num: '65%', lbl: 'Inventory Error Reduction' },
+        { num: '₹12 Lakhs', lbl: 'Annual Carrying Cost Saved' },
+        { num: '3', lbl: 'Production Sites Unified' },
+        { num: '2 Hours', lbl: 'Period Ledger Reconciliation' }
+      ],
+      desc: 'Mumbai Manufacturing Co. had multiple sites running local databases with 850+ SKUs managed on manual ledgers, causing raw material shortages and reconciliations that took 2 weeks. We deployed Odoo Enterprise on AWS, connecting purchase plans directly with shop floors. Native GST APIs resolved invoicing mismatches immediately.'
+    },
+    cs2: {
+      tag: '🛒 Retail & Distribution', bg: 'linear-gradient(135deg,#0f2a1a,#1a4a2e)', color: '#86efac', bgColor: 'rgba(34,197,94,.18)',
+      company: 'Retail Chain XYZ',
+      title: 'ERPNext Full Retail & Inventory Implementation',
+      results: [
+        { num: '70%', lbl: 'Reduced Store Stockouts' },
+        { num: '₹8 Lakhs', lbl: 'Inventory Overhead Saved' },
+        { num: '45', lbl: 'Active Stores Synced' },
+        { num: 'Real-time', lbl: 'Multi-store Stock Ledger' }
+      ],
+      desc: 'Our client faced constant stock imbalances: high-demand products were out of stock in core stores while excess quantities sat idle in local hubs. We deployed ERPNext across 45 active stores, implementing automated stock-transfer alerts based on daily POS rates.'
+    },
+    cs4: {
+      tag: '🚚 Logistics & 3PL', bg: 'linear-gradient(135deg,#0f2020,#1a3d3d)', color: '#7dd3fc', bgColor: 'rgba(14,165,233,.18)',
+      company: 'Regional 3PL Provider',
+      title: 'Microsoft Dynamics 365 Finance & SCM Advanced WMS',
+      results: [
+        { num: '-45%', lbl: 'Billing Disputes Resolved' },
+        { num: '+28%', lbl: 'Bin space efficiency' },
+        { num: '99.8%', lbl: 'Pick Accuracy Rate' },
+        { num: 'Live', lbl: 'Client Tracking Nodes' }
+      ],
+      desc: 'The logistics client struggled with manual billing spreadsheets, which caused invoice matching disputes, and poor spatial tracking in warehouses. We implemented Microsoft Dynamics 365 SCM, configuring advanced bin capacity checks and automated dispatch invoicing.'
+    },
+    cs5: {
+      tag: '🔌 Electronics', bg: 'linear-gradient(135deg,#0a1a30,#0f3060)', color: '#93c5fd', bgColor: 'rgba(37,99,235,.18)',
+      company: 'PCB Manufacturing Ltd.',
+      title: 'Dynamics 365 F&amp;O Advanced Manufacturing &amp; Traceability',
+      results: [
+        { num: '100%', lbl: 'Serial Traceability' },
+        { num: '-52%', lbl: 'Quality Audit Incidents' },
+        { num: '30%', lbl: 'Cycle Time Reduction' },
+        { num: '4.8★', lbl: 'Client Quality Score' }
+      ],
+      desc: 'Faced strict statutory requirements for component-level quality tracking. We deployed Dynamics 365 F&amp;O, implementing advanced serial routing. Every PCB layer is now registered with active quality telemetry gates during production.'
+    },
+    cs6: {
+      tag: '💹 Finance', bg: 'linear-gradient(135deg,#0a1e0a,#1a3a20)', color: '#86efac', bgColor: 'rgba(34,197,94,.18)',
+      company: 'Multi-Entity Enterprise Group',
+      title: 'Dynamics 365 Finance — 5 Entity Ledger Unification',
+      results: [
+        { num: '3 Hours', lbl: 'Period Consolidated Close' },
+        { num: '5', lbl: 'Legal Entities Unified' },
+        { num: '100%', lbl: 'TDS/GST Reconciled' },
+        { num: 'Live', lbl: 'Executive KPI Dashboard' }
+      ],
+      desc: 'Five sister concerns ran isolated database cores, requiring manual journal adjustments and two weeks of finance reviews to consolidate. We unified ledger charts under D365 Finance with multi-currency routing.'
+    }
+  };
+
+  const ARTICLES = {
+    a1: {
+      cat: '🏭 ERP Guide', catC: 'rgba(37,99,235,.18)', catT: '#93c5fd', bg: 'linear-gradient(135deg,#0f2040,#1a4fd6)',
+      title: 'The Complete ERP Selection Guide for Indian Manufacturers in 2025',
+      author: 'Arun Rajendran', date: 'June 2025',
+      content: `<h2>Introduction</h2><p>Choosing the right ERP is the most important technology decision a manufacturing business makes. Get it right and your entire operation runs with unprecedented efficiency. Get it wrong and you're looking at expensive rework, disruption to operations, and a frustrated workforce.</p><h2>The Five ERP Platforms Worth Considering</h2><h3>Microsoft Dynamics 365 Finance & Operations</h3><p>The gold standard for mid-market to enterprise manufacturers. Exceptional for multi-entity businesses, complex manufacturing (discrete, process, and batch), and organisations that need deep financial controls. India-specific modules for GST, TDS, and e-invoicing are mature and certified. Ideal for businesses with ₹50 crore+ revenue.</p><h3>SAP S/4HANA</h3><p>The enterprise benchmark. Unmatched depth for complex manufacturing, global operations, and regulatory compliance. High implementation cost and complexity means it's best suited for larger enterprises (₹200 crore+) or businesses with international operations where SAP's global presence is essential.</p><h3>ERPNext</h3><p>The best open-source option for Indian SMBs. Excellent India compliance (GST, e-invoicing, TDS, payroll), strong manufacturing modules, and significantly lower total cost. Ideal for businesses between ₹5–50 crore revenue that want powerful ERP without enterprise licensing costs.</p><h3>Odoo</h3><p>The most modular and flexible option. Start with 2–3 modules and expand as your business grows. Strong for businesses that need CRM + ERP + eCommerce in one platform. The India GST module has matured significantly in versions 16 and 17.</p><h2>Key Selection Criteria</h2><ul><li><strong>India Compliance:</strong> GST, e-invoicing, TDS, TCS, payroll compliance must be native — not add-ons</li><li><strong>Total Cost of Ownership:</strong> Include licensing, implementation, customisation, support, and upgrades over 5 years</li><li><strong>Scalability:</strong> Will it handle 3× your current transaction volume in 3 years?</li><li><strong>Integration Capability:</strong> API support for banking, logistics, payment gateways, government portals</li><li><strong>Vendor Ecosystem:</strong> Local implementation partners who understand Indian manufacturing</li></ul><h2>Our Recommendation Framework</h2><p>Choose <strong>ERPNext</strong> if you're ₹5–50 crore, want open-source freedom, and need strong India compliance. Choose <strong>Odoo</strong> if you need modular flexibility and want to start small and grow. Choose <strong>Dynamics 365</strong> if you're ₹50 crore+, need deep financial controls, or operate across multiple entities. Choose <strong>SAP</strong> if you're enterprise-scale or have complex global operations.</p>`
+    },
+    a2: {
+      cat: '⚡ ERP Comparison', catC: 'rgba(37,99,235,.1)', catT: '#93c5fd', bg: 'linear-gradient(135deg,#0f2040,#1a4fd6)',
+      title: 'Microsoft Dynamics 365 vs SAP S/4HANA: Which Is Right for Your Business in India?',
+      author: 'Arun Rajendran', date: 'May 2025',
+      content: `<h2>Dynamics 365 vs SAP S/4HANA</h2><p>For mid-to-large enterprises in India, the choice between Microsoft Dynamics 365 and SAP S/4HANA is crucial. Both offer world-class functionalities, but their deployment curves, customisation profiles, and cost structures differ significantly.</p><h3>Deployment Complexity &amp; Timelines</h3><p>D365 generally offers a faster implementation cycle due to modular interfaces and out-of-the-box business templates. SAP implementations require extensive blueprinting and process analysis, making the deployment cycle longer but extremely robust for highly complex manufacturing setups.</p><h3>Statutory Localizations</h3><p>Both platforms support localized compliance for Indian GST, TDS/TCS, and e-invoicing. Microsoft manages localizations via native localization configurations, while SAP uses statutory ledger localizations. We support migration and mapping for both architectures.</p>`
+    },
+    a3: {
+      cat: '📦 Supply Chain', catC: 'rgba(34,197,94,.1)', catT: '#86efac', bg: 'linear-gradient(135deg,#0f2a1a,#166534)',
+      title: '5 Supply Chain KPIs Every Manufacturing CFO Should Track in Real-Time',
+      author: 'Suresh Kumar', date: 'May 2025',
+      content: `<h2>Key Supply Chain KPIs</h2><p>Manufacturing profitability is closely linked to supply chain efficiency. CFOs must move away from retrospective reports and look at real-time dashboards to optimize cash flow.</p><h3>1. Inventory Turnover Ratio</h3><p>Measures how many times inventory is sold and replaced over a period. High turnover indicates efficient stock management; low turnover indicates capital tied up in slow-moving items.</p><h3>2. Days Inventory Outstanding (DIO)</h3><p>The average number of days inventory is held. Reducing DIO frees up working capital. Advanced ERP systems optimize reorder parameters dynamically to lower DIO without stockout risk.</p><h3>3. Perfect Order Rate</h3><p>The percentage of orders delivered without damage, delay, or billing errors. A low rate leads to customer disputes and return shipping costs.</p>`
+    },
+    a4: {
+      cat: '🧾 Compliance', catC: 'rgba(245,158,11,.1)', catT: '#fde047', bg: 'linear-gradient(135deg,#1c1008,#7c2d12)',
+      title: 'GST E-Invoicing for Manufacturers: A Complete Implementation Checklist for 2025',
+      author: 'Priya Menon', date: 'April 2025',
+      content: `<h2>E-Invoicing Compliance Checklist</h2><p>Under GST guidelines, e-invoicing is mandatory for registered businesses. Integrating your ERP directly with the government's Invoice Registration Portal (IRP) is crucial for smooth invoicing.</p><h3>Key Checklist Items</h3><ul><li><strong>Direct API Sandbox Testing:</strong> Verify invoice payloads (JSON) against NIC/IRP schemas.</li><li><strong>IRN &amp; QR Code Generation:</strong> Ensure generated IRNs and QR codes print correctly on tax invoices.</li><li><strong>E-Way Bill Auto-Generation:</strong> Link invoice creation to Part A and Part B e-way bill generation in your ERP.</li><li><strong>Cancellation Handling:</strong> Standardise workflow for canceling e-invoices within the statutory 24-hour window.</li></ul>`
+    },
+    a5: {
+      cat: '🤖 AI &amp; Automation', catC: 'rgba(139,92,246,.18)', catT: '#c4b5fd', bg: 'linear-gradient(135deg,#1c0f2a,#5b21b6)',
+      title: 'How AI Agents Are Transforming ERP Workflows: Real Use Cases for Indian SMBs',
+      author: 'Vijay Nair', date: 'April 2025',
+      content: `<h2>AI Agents in ERP</h2><p>AI agents are autonomous systems that execute multi-step processes, interact with ERP databases, and make routing decisions within defined parameters without human intervention.</p><h3>Core Use Cases</h3><ul><li><strong>Accounts Payable Automation:</strong> AI agents read vendor invoices, extract fields (OCR), match them against purchase orders and receipts (3-way match), and route them for approval.</li><li><strong>Automated Procurement Sourcing:</strong> Reorder triggers generate draft POs, evaluate vendor quotes, and assign items automatically.</li><li><strong>Demand Analysis:</strong> Forecast SKU demand by matching sales histories with seasonal patterns.</li></ul>`
+    }
+  };
+
+  const JOBS = {
+    j1: {
+      title: 'Microsoft Dynamics 365 F&amp;O Functional Consultant — Finance',
+      dept: 'ERP Consulting', location: 'Chennai (Hybrid)',
+      exp: '3–6 Years',
+      about: 'We are looking for a certified Dynamics 365 Finance Consultant to lead implementation, configuration, and support sprints for our manufacturing clients. You will build financial blue prints, handle multi-entity ledger configurations, and map GST/TDS tax configurations.',
+      resp: [
+        'Conduct discovery workshops to document clients financial processes.',
+        'Configure General Ledger, AP, AR, Fixed Assets, Cash and Bank modules in D365.',
+        'Design localized GST, TDS, and statutory financial reporting architectures.',
+        'Coordinate with technical teams on data migration, ledger uploads, and custom reporting.'
+      ],
+      req: [
+        'Certified in Microsoft Dynamics 365 Finance (MB-310).',
+        'Min 3 years of hands-on configuration experience in enterprise setups.',
+        'Deep understanding of Indian accounting guidelines, TDS, GST, and statutory reporting.'
+      ],
+      nth: [
+        'Knowledge of D365 SCM integration nodes.',
+        'Experience with Power BI and financial dashboard design.'
+      ]
+    },
+    j2: {
+      title: 'Microsoft Dynamics 365 F&amp;O Consultant — Supply Chain &amp; Manufacturing',
+      dept: 'ERP Consulting', location: 'Chennai (Hybrid)',
+      exp: '4–8 Years',
+      about: 'Lead D365 SCM, Production, and Advanced WMS modules configuration. Design capacity-aware scheduling, bin allocations, and multi-carrier dispatch integrations.',
+      resp: [
+        'Configure Product Information, Procurement, Inventory, Production, and WMS modules.',
+        'Implement production route cards, BOM structures, and material planning (MRP).',
+        'Design barcode scanning flows for warehouse picking and bin sorting.'
+      ],
+      req: [
+        'Certified in D365 Supply Chain Management.',
+        'Experience with discrete or process manufacturing shop-floor setups.'
+      ],
+      nth: [
+        'Experience with Azure Logic Apps and external WMS integrations.'
+      ]
+    },
+    j3: {
+      title: 'ERPNext / Frappe Developer &amp; Functional Consultant',
+      dept: 'ERP Consulting', location: 'Chennai (Hybrid)',
+      exp: '2–5 Years',
+      about: 'Develop and customize ERPNext modules using the Frappe Framework. Design Python scripts, build custom reports, and map GST compliance configurations.',
+      resp: [
+        'Develop custom apps, DocTypes, scripts, and server scripts in Frappe.',
+        'Build custom prints, invoice designs, and GST reports.',
+        'Configure accounts, supply chain, and production planning modules.'
+      ],
+      req: [
+        'Strong proficiency in Python, JS, MariaDB, and Frappe framework.',
+        'Experience with Git version control and deploying on Frappe Cloud.'
+      ],
+      nth: [
+        'Experience with Razorpay, Delhivery, or WhatsApp API integrations.'
+      ]
+    },
+    j4: {
+      title: 'Odoo Functional Consultant &amp; Developer',
+      dept: 'ERP Consulting', location: 'Chennai (Hybrid)',
+      exp: '2–5 Years',
+      about: 'Configure and customize Odoo Enterprise apps. Implement accounting, manufacturing, inventory, and sales modules for SMB clients.',
+      resp: [
+        'Develop Odoo custom modules (Python, OWL, XML).',
+        'Configure multi-warehouse inventory paths, routes, and billing.',
+        'Assist with data migrations and Odoo version upgrades (v16 &amp; v17).'
+      ],
+      req: [
+        'Strong Odoo customization experience.',
+        'Proficient in Python, PostgreSQL, and JavaScript.'
+      ],
+      nth: [
+        'Experience with Indian GST localization configurations in Odoo.'
+      ]
+    }
+  };
+
+  /* ── OPEN CASE STUDY MODAL ── */
+  window.openCsModal = function(id) {
+    const cs = CASE_STUDIES[id];
+    if(!cs) return;
+    const header = document.getElementById('omHeader');
+    const content = document.getElementById('omHeaderContent');
+    const body = document.getElementById('omBody');
+    const modal = document.getElementById('ovModal');
+
+    if(header) header.style.background = cs.bg;
+    if(content) {
+      content.innerHTML = `
+        <span class="om-tag" style="background:${cs.bgColor};color:${cs.color}">${cs.tag}</span>
+        <div style="font-size:.8rem;color:rgba(255,255,255,.6);margin-bottom:.3rem">${cs.company}</div>
+        <h3 class="omh-title">${cs.title}</h3>
+      `;
+    }
+    if(body) {
+      body.innerHTML = `
+        <div class="om-sec">
+          <div class="om-sec-title">Operational Results</div>
+          <div class="om-results-grid">
+            ${cs.results.map(r => `
+              <div class="om-res">
+                <div class="om-res-num">${r.num}</div>
+                <div class="om-res-lbl">${r.lbl}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+        <div class="om-sec">
+          <div class="om-sec-title">Implementation Blueprint</div>
+          <p style="font-size:.86rem;color:var(--text2);line-height:1.75">${cs.desc}</p>
+        </div>
+        <div style="text-align:center;margin-top:1.5rem">
+          <button class="btn-teal-sm" onclick="closeOvModalBtn();closePage();setTimeout(()=>document.querySelector('#contact').scrollIntoView({behavior:'smooth'}),400)">Book Similar Assessment</button>
+        </div>
+      `;
+    }
+    if(modal) modal.classList.add('open');
+  };
+
+  /* ── OPEN ARTICLE MODAL ── */
+  window.openArticleModal = function(id) {
+    const a = ARTICLES[id];
+    if(!a) return;
+    const header = document.getElementById('omHeader');
+    const content = document.getElementById('omHeaderContent');
+    const body = document.getElementById('omBody');
+    const modal = document.getElementById('ovModal');
+
+    if(header) header.style.background = a.bg;
+    if(content) {
+      content.innerHTML = `
+        <span class="om-tag" style="background:${a.catC};color:${a.catT}">${a.cat}</span>
+        <h3 class="omh-title">${a.title}</h3>
+        <div class="omh-meta">
+          <span class="omh-mi">✍️ ${a.author}</span>
+          <span class="omh-mi">📅 ${a.date}</span>
+        </div>
+      `;
+    }
+    if(body) {
+      body.innerHTML = `
+        <div class="article-content-inner">${a.content}</div>
+        <div class="art-cta-box">
+          <p>Need support choosing or migrating your ERP platform?</p>
+          <button class="btn-teal-sm" onclick="closeOvModalBtn();closePage();setTimeout(()=>document.querySelector('#contact').scrollIntoView({behavior:'smooth'}),400)">Consult Our Practice Leads</button>
+        </div>
+      `;
+    }
+    if(modal) modal.classList.add('open');
+  };
+
+  /* ── OPEN JOB APPLICATION MODAL ── */
+  window.openJobModal = function(id) {
+    const j = JOBS[id];
+    if(!j) return;
+    const header = document.getElementById('omHeader');
+    const content = document.getElementById('omHeaderContent');
+    const body = document.getElementById('omBody');
+    const modal = document.getElementById('ovModal');
+
+    if(header) header.style.background = 'linear-gradient(135deg,#0f1e40,#2563eb)';
+    if(content) {
+      content.innerHTML = `
+        <span class="om-tag" style="background:rgba(6,182,212,.15);color:var(--cyan)">${j.dept}</span>
+        <h3 class="omh-title">${j.title}</h3>
+        <div class="omh-meta"><span class="omh-mi">📍 ${j.location}</span><span class="omh-mi">💼 ${j.exp} Experience</span></div>
+      `;
+    }
+    if(body) {
+      body.innerHTML = `
+        <div class="om-sec">
+          <div class="om-sec-title">About This Role</div>
+          <p style="font-size:.86rem;color:var(--text2);line-height:1.75">${j.about}</p>
+        </div>
+        <div class="om-sec">
+          <div class="om-sec-title">Key Responsibilities</div>
+          <ul class="om-list">${j.resp.map(r => `<li>${r}</li>`).join('')}</ul>
+        </div>
+        <div class="om-sec">
+          <div class="om-sec-title">Requirements</div>
+          <ul class="om-list">${j.req.map(r => `<li>${r}</li>`).join('')}</ul>
+        </div>
+        <div class="om-sec">
+          <div class="om-sec-title">Nice to Have</div>
+          <ul class="om-list">${j.nth.map(r => `<li>${r}</li>`).join('')}</ul>
+        </div>
+        <form class="om-apply-form" id="jobForm" action="https://formsubmit.co/sales@innoverse360.com" method="POST" target="hidden_iframe" enctype="multipart/form-data" onsubmit="handleFormSubmit(event,this,this.querySelector('.oaf-submit'),'jobForm')">
+          <input type="hidden" name="_subject" value="Job Application — ${j.title} — Innoverse 360">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="Role Applied For" value="${j.title}">
+          <div class="oaf-title">Apply for This Position</div>
+          <div class="oaf-row">
+            <div class="ofg"><label>First Name</label><input type="text" name="First Name" placeholder="Ravi" required></div>
+            <div class="ofg"><label>Last Name</label><input type="text" name="Last Name" placeholder="Kumar"></div>
+          </div>
+          <div class="ofg"><label>Email</label><input type="email" name="Email" placeholder="ravi@email.com" required></div>
+          <div class="ofg"><label>Phone</label><input type="tel" name="Phone" placeholder="+91 98765 43210" required></div>
+          <div class="ofg"><label>LinkedIn Profile URL</label><input type="url" name="LinkedIn Profile" placeholder="https://linkedin.com/in/yourprofile"></div>
+          <div class="ofg"><label>Upload CV</label>
+            <div class="ofg-file" id="cvFileBox" onclick="document.getElementById('cvFileOv').click()">
+              <div id="cvFilePrompt">
+                <p><strong>Click to upload</strong> or drag and drop</p>
+                <p style="margin-top:3px;font-size:.7rem">PDF, DOC, DOCX — Max 5MB</p>
+              </div>
+              <div id="cvFileUploaded" style="display:none">
+                <div style="display:flex;align-items:center;gap:10px">
+                  <div style="font-size:1.5rem;color:var(--green)">📄</div>
+                  <div style="flex:1;text-align:left;overflow:hidden">
+                    <p id="cvFileName" style="font-weight:600;font-size:.85rem;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;color:var(--text);margin:0"></p>
+                    <p id="cvFileSize" style="font-size:.72rem;color:var(--muted);margin:2px 0 0"></p>
+                  </div>
+                  <button type="button" style="background:none;border:none;color:var(--red);font-size:1.1rem;cursor:pointer;padding:5px" onclick="clearSelectedFile(event)">✕</button>
+                </div>
+                <div style="width:100%;height:4px;background:var(--border);border-radius:2px;margin-top:8px;overflow:hidden">
+                  <div id="cvUploadProgress" style="height:100%;width:0%;background:var(--green);transition:width .6s ease-out"></div>
+                </div>
+              </div>
+            </div>
+            <input type="file" id="cvFileOv" name="attachment" accept=\".pdf,.doc,.docx\" style="display:none" onchange=\"handleFileSelected(this)\">
+          </div>
+          <button type="submit" class="oaf-submit">Submit Application →</button>
+        </form>
+      `;
+    }
+    if(modal) modal.classList.add('open');
+  };
+
+  window.closeOvModal = function(e) {
+    const box = document.getElementById('ovModalBox');
+    if (box && !box.contains(e.target)) {
+      closeOvModalBtn();
+    }
+  };
+
+  window.closeOvModalBtn = function() {
+    const modal = document.getElementById('ovModal');
+    if(modal) modal.classList.remove('open');
+  };
+
+  /* ── FORM HANDLING ── */
+  window.handleFormSubmit = async function(e, form, btn, formType) {
+    e.preventDefault();
+    btnLoading(btn, 'Sending…');
+    if (window.location.protocol !== 'file:') {
+      const formData = new FormData(form);
+      try {
+        const response = await fetch(`https://formsubmit.co/ajax/${SALES_EMAIL}`, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+        const data = await response.json();
+        if (response.ok && (data.success === 'true' || data.success === true)) {
+          btnSuccess(btn, formType === 'jobForm' ? '✓ Application Submitted!' : '✓ Sent! We will respond shortly.');
+          form.reset();
+          if (formType === 'jobForm') clearSelectedFile();
+        } else {
+          btnError(btn, data.message || 'Submission failed.');
+        }
+      } catch (err) {
+        btnError(btn, '⚠ Network error. Please try again.');
+      }
+    } else {
+      if (formType === 'contactForm') submittedContact = true;
+      else if (formType === 'jobForm') submittedJob = true;
+      form.submit();
+    }
+  };
+
+  function btnLoading(btn, txt) {
+    btn.disabled = true;
+    btn.dataset.oldText = btn.textContent;
+    btn.textContent = txt;
+    btn.style.opacity = '0.7';
+  }
+
+  function btnSuccess(btn, txt = '✓ Sent!') {
+    btn.style.background = '#10b981';
+    btn.textContent = txt;
+    btn.style.opacity = '1';
+    setTimeout(() => {
+      btn.disabled = false;
+      btn.style.background = '';
+      btn.textContent = btn.dataset.oldText || 'Submit';
+    }, 4000);
+  }
+
+  function btnError(btn, txt = '⚠ Error') {
+    btn.style.background = '#ef4444';
+    btn.textContent = txt;
+    btn.style.opacity = '1';
+    setTimeout(() => {
+      btn.disabled = false;
+      btn.style.background = '';
+      btn.textContent = btn.dataset.oldText || 'Submit';
+    }, 4000);
+  }
+
+  /* ── FILE SELECTION ── */
+  window.handleFileSelected = function(input) {
+    const file = input.files[0]; if(!file) return;
+    const prompt = document.getElementById('cvFilePrompt'), uploaded = document.getElementById('cvFileUploaded');
+    const fileName = document.getElementById('cvFileName'), fileSize = document.getElementById('cvFileSize');
+    const progress = document.getElementById('cvUploadProgress'), fileBox = document.getElementById('cvFileBox');
+    if(prompt && uploaded && fileName && fileSize && progress && fileBox) {
+      fileName.textContent = file.name;
+      const sizeStr = file.size < 1048576 ? (file.size/1024).toFixed(1)+' KB' : (file.size/1048576).toFixed(1)+' MB';
+      fileSize.textContent = sizeStr + ' · Ready to submit';
+      fileBox.style.borderColor = '#10b981'; fileBox.style.background = 'rgba(16,185,129,.04)';
+      prompt.style.display = 'none'; uploaded.style.display = 'block';
+      progress.style.width = '0%'; setTimeout(() => { progress.style.width = '100%'; }, 50);
+    }
+  };
+
+  window.clearSelectedFile = function(event) {
+    if(event) event.stopPropagation();
+    const input = document.getElementById('cvFileOv'); if(input) input.value = '';
+    const prompt = document.getElementById('cvFilePrompt'), uploaded = document.getElementById('cvFileUploaded');
+    const fileBox = document.getElementById('cvFileBox'), progress = document.getElementById('cvUploadProgress');
+    if(prompt && uploaded && fileBox && progress) {
+      fileBox.style.borderColor = ''; fileBox.style.background = '';
+      prompt.style.display = 'block'; uploaded.style.display = 'none';
+      progress.style.width = '0%';
+    }
+  };
+
+  /* ── IFRAME ONLOAD FALLBACK FOR LOCAL FILE RUNS ── */
+  window.addEventListener('DOMContentLoaded', () => {
+    let iframe = document.getElementById('hidden_iframe');
+    if(!iframe) {
+      iframe = document.createElement('iframe');
+      iframe.name = 'hidden_iframe'; iframe.id = 'hidden_iframe';
+      iframe.style.display = 'none'; document.body.appendChild(iframe);
+    }
+    iframe.onload = () => {
+      if(submittedContact) {
+        const btn = document.getElementById('contactSubmitBtn');
+        if(btn) btnSuccess(btn);
+        const form = document.getElementById('contactForm');
+        if(form) form.reset();
+        submittedContact = false;
+      }
+      if(submittedJob) {
+        const form = document.getElementById('jobForm');
+        if(form) {
+          const btn = form.querySelector('.oaf-submit');
+          if(btn) btnSuccess(btn, '✓ Application Submitted!');
+          form.reset(); clearSelectedFile();
+        }
+        submittedJob = false;
+      }
+    };
+  });
+
+  /* ── OVERLAY FILTER TABS ── */
+  window.addEventListener('load', () => {
+    // Case studies tabs
+    const csTabs = document.querySelectorAll('#csTabs .ov-tab');
+    csTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        csTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        const cards = document.querySelectorAll('#csCardsGrid .cs-card');
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.csCat === filter) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Blog tabs
+    const blogTabs = document.querySelectorAll('#blogTabs .ov-tab');
+    blogTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        blogTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.blogCat;
+        const cards = document.querySelectorAll('#postsGrid .blog-card');
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.blogCat === filter) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Careers departments filter
+    const roleTabs = document.querySelectorAll('#rolesFilter .rfab');
+    roleTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        roleTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.dept;
+        const jobs = document.querySelectorAll('#jobsList .jc');
+        let visibleCount = 0;
+        jobs.forEach(job => {
+          if (filter === 'all' || job.dataset.dept === filter) {
+            job.style.display = '';
+            visibleCount++;
+          } else {
+            job.style.display = 'none';
+          }
+        });
+        const countTxt = document.getElementById('roleCount');
+        if(countTxt) countTxt.textContent = visibleCount;
+      });
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
